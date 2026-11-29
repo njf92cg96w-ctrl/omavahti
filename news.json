@@ -1,11 +1,51 @@
 {
-  "updated": "2026-11-29T18:42:25.353125+00:00",
+  "updated": "2026-11-29T20:43:14.800636+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20259623?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Arsenal hyötyi VAR-tuomareiden päätöksistä huippuottelussa – ”Järkyttävä ratkaisu”",
+      "desc": "Arsenalin ja Manchester Cityn välisessä huippuottelussa päähuomio kiinnittyi kahteen kyseenalaiseen VAR-tuomioon.",
+      "date": "2026-11-29T21:20:48+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259623?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259625?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Ovensuukysely: Espanjan oikeisto voittoon",
+      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "date": "2026-11-29T21:06:58+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259625?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20258835?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Onko tässä vuoden sympaattisin sarja? Maalahtelaisen paikallistelevision tarina päätyi hersyväksi dokumentiksi",
+      "desc": "Uusi kuusiosainen Ylen dokumenttisarja Kyläkanavan valtakunta seuraa yli 40-vuotiaan Malax TV:n tekijöiden arjen haasteita.",
+      "date": "2026-11-29T21:01:35+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20258835?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259622?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Näin Susijengi voi edetä MM-kisoihin jo maanantaina – yhdelle pelaajalle Viro-ottelu on erityisen merkityksellinen",
+      "desc": "Susijengin pelaajista Severi Kaukiainen odottaa erityisen innolla Viron kohtaamista maanantaina koripallon MM-karsinnoissa.",
+      "date": "2026-11-29T20:58:23+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259622?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20259617?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Joulutoreja ja -tapahtumia avautui eri puolilla Suomea – katso tapahtumat kartalta",
+      "title": "Saunomista, poroja, jouluherkkuja – listasimme kartalle joulutoreja ja -tapahtumia eri puolilla Suomea",
       "desc": "Joulutoreja ja -tapahtumia on runsaasti eri puolilla Suomea. Tänä viikonloppuna avajaisia vietettiin muun muassa pääkaupunkiseudulla, Tampereella ja Turussa.",
       "date": "2026-11-29T20:30:32+02:00",
       "source": "Yle",
@@ -15,7 +55,7 @@
       "id": "https://yle.fi/a/74-20259611?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Lisa Vitozzi saapui Kontiolahdelle kipeänä – ampumahiihdon olympiavoittaja innostui hehkuttamaan Kimi Antonellia",
+      "title": "Lisa Vittozzi saapui Kontiolahdelle kipeänä – ampumahiihdon olympiavoittaja innostui hehkuttamaan Kimi Antonellia",
       "desc": "Italian ampumahiihtotähti ei saanut itsestään parasta irti maailmancupin avauksessa.",
       "date": "2026-11-29T20:19:31+02:00",
       "source": "Yle",
@@ -202,16 +242,6 @@
       "url": "https://yle.fi/a/74-20259604?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20258712?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Valtionyhtiö puskee turbovaihteella kaivosta Sokliin, vaikka lupa puuttuu ja moni vastustaa",
-      "desc": "Valtion omistama Sokli oy vie Savukoskella vauhdilla eteenpäin kokeilevaa kaivosta, jolle ei ole vielä saatu ympäristölupia. Kunnan ennakkokanta on kielteinen.",
-      "date": "2026-11-29T15:03:30+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20258712?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20259603?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -325,11 +355,21 @@
       "id": "https://yle.fi/a/74-20259582?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Öberg kukisti Braisaz-Bouchet'n sekuntikamppailussa, Minkkinen 17:s",
+      "title": "Mikaela Shiffrinille uran 100:s pujottelun palkintokorokesija",
       "desc": "Yle Urheilu seuraa tässä artikkelissa sunnuntain vilkasta talviurheilupäivää.",
       "date": "2026-11-29T09:49:26+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259582?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBaWVJFajlEdXZmLXJaTkp2eHhBY2NnVkFTM0Y3M05VVXhqZzFWSGduQ0tzbXVwbG4tTkFIU2xzekhzdw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Yksi Jyväskylän yliopiston koulutusala palaa ensi vuonna pääsykokeissa takaisin kynään ja paperiin - Yle",
+      "desc": "Yksi Jyväskylän yliopiston koulutusala palaa ensi vuonna pääsykokeissa takaisin kynään ja paperiin &nbsp;&nbsp; Yle",
+      "date": "2026-11-29T09:03:57+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBaWVJFajlEdXZmLXJaTkp2eHhBY2NnVkFTM0Y3M05VVXhqZzFWSGduQ0tzbXVwbG4tTkFIU2xzekhzdw?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20259360?origin=rss",
@@ -350,16 +390,6 @@
       "date": "2026-11-29T06:51:13+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259575?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20259393?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Kuvat paljastavat mönkijän ajourat – näin energiayhtiö tuhosi tunturia, jonne se haluaa rakentaa",
-      "desc": "Kemijoki oy hakee lupaa perustaa pumppuvoimala Ailangantunturiin lähteistä huolimatta. Enemmistö paikallisista vastustaa hanketta.",
-      "date": "2026-11-29T05:30:35+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259393?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20258649?origin=rss",
@@ -412,6 +442,16 @@
       "url": "https://yle.fi/a/74-20259572?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1hHdlVreGJ1VVBVUk5tQXJyQ0kzcWY1NDdhS1ZGaVNVdWVhSG0wbHQzRmdBMU80VW0tejRpanU5cHNxT2VHaUNVTGZENUJJTThVQzZkS1lvR3ZCTW1nUVNzelg4dm9MbDVOUHp2OEtQMl8zS0sxN29NYmtYRmZPS0IxaUhMNVQ2V2Iw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI Content Creation: 5 Vendors, 0 Adoption Figures - shattered.io",
+      "desc": "AI Content Creation: 5 Vendors, 0 Adoption Figures &nbsp;&nbsp; shattered.io",
+      "date": "2026-11-29T01:45:09+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1hHdlVreGJ1VVBVUk5tQXJyQ0kzcWY1NDdhS1ZGaVNVdWVhSG0wbHQzRmdBMU80VW0tejRpanU5cHNxT2VHaUNVTGZENUJJTThVQzZkS1lvR3ZCTW1nUVNzelg4dm9MbDVOUHp2OEtQMl8zS0sxN29NYmtYRmZPS0IxaUhMNVQ2V2Iw?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20259571?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -442,16 +482,6 @@
       "url": "https://yle.fi/a/74-20259569?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20259567?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Mercedes-kuljettajat eturiviin Qatarin F1-aika-ajossa",
-      "desc": "George Russell ja maailmanmestaruuden varmistanut Kimi Antonelli toivat Mercedekselle eturivin paikat formula ykkösten Qatarin osakilpailuun.",
-      "date": "2026-11-28T21:54:30+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259567?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20259566?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -470,16 +500,6 @@
       "date": "2026-11-28T20:58:38+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259564?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20259563?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "KalPa katkaisi seitsemän pelin tappioputkensa, Ilves kesytti HIFK:n",
-      "desc": "Alavireisesti alkukaudesta pelannut KalPa kaatoi JYPin 4-2 ja katkaisi pitkän tappioputkensa. Ilves löi HIFK:n 3-1 hyvävireisten joukkueiden kamppailussa.",
-      "date": "2026-11-28T19:58:36+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259563?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtKMzBwVERQWE1EWS1URXdGZktSdmVLTXk3czk3WkRNR1Q3TGxGZkRvcmg5bk0tUlV1Z0FHYm5aemhXazc5THFwem5YTjFrQnhDSlNBMEFGNThWYWFPVEpiakJNR0JOSmlRQkhZNnJ2SFNkWEtsc25LbkRtVWNCZlZoaERMYUdldU1z?oc=5",
@@ -592,16 +612,6 @@
       "url": "https://yle.fi/a/74-20259519?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20259526?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Räjähdys afganistanilaiskoulussa: 10 kuoli ja yli sata haavoittui",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
-      "date": "2026-11-28T11:33:28+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259526?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNalV2SHZTOXY0TzZYa1lpR3J5UW1IQm04Z0NLajViUVdWc2Jpc24xWXpVOTZndm5xQlUySWhSOGRDbWJqXzBpRENtOF9tSVRQWG5rakZ5YXE1bnVIV01DRjBZc2lkMVlPbGlJNzRfT2hFVFpOcEF3RXU2ek9abUVDQkRzejBpS0pxSWxtZUZqc0hqTGJXYlNSWGZfc3U1b0lf?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -642,26 +652,6 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xR0lrZHQtUmF2S3JwRXBnUzNWWUd6emVhbDFhdGQzeDhSMGd4Q2JCcEVpcWF6N1pVQWctbVVlVnN0Zm1mLTF3YWxyYklMMFFkWXhKem5jeUxleGNXaUFhckNQNGl6cXZGaGZRLWhIbHdENzlCUnBXcXlmWV94Zw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Vieraskolumni / Tekoäly tekee noviisistakin vakuuttavan – Kuka huomaa virheet? - Talouselämä",
-      "desc": "Vieraskolumni / Tekoäly tekee noviisistakin vakuuttavan – Kuka huomaa virheet? &nbsp;&nbsp; Talouselämä",
-      "date": "2026-11-28T07:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xR0lrZHQtUmF2S3JwRXBnUzNWWUd6emVhbDFhdGQzeDhSMGd4Q2JCcEVpcWF6N1pVQWctbVVlVnN0Zm1mLTF3YWxyYklMMFFkWXhKem5jeUxleGNXaUFhckNQNGl6cXZGaGZRLWhIbHdENzlCUnBXcXlmWV94Zw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian",
-      "desc": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe &nbsp;&nbsp; The Guardian",
-      "date": "2026-11-28T05:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwaVAxZDJ3cFBCT0w1V2d4bDhhWU0yVUdEWk1VT2xtUTBtMFBQMHBPZ2VaY0F4cWY1dnFqM0I3U2tGcHJrMG1kMkI4X0pYUzFldHVaOHozeURkbkt3U00w?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -670,6 +660,16 @@
       "date": "2026-11-28T04:40:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwaVAxZDJ3cFBCT0w1V2d4bDhhWU0yVUdEWk1VT2xtUTBtMFBQMHBPZ2VaY0F4cWY1dnFqM0I3U2tGcHJrMG1kMkI4X0pYUzFldHVaOHozeURkbkt3U00w?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUpqeEVuZWJ1TW1pN192X0Jpc0J2NUw1bkRCSzZtay12NTY0Y3hZcUZHblljR0R0VVZSWWN4NTNBOWM3Z0FvREdIRkQxbkdLcUFULUNfY0NmSk9CeTJSSExQT1ZtMjhBdUh3YWpuR2N3cE84QS01SHdiOGQyZ0tOQW1icm85cFJCNDVIR01R?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "LAUSD Blocks Google AI Overviews as 1-Year Ban Holds - shattered.io",
+      "desc": "LAUSD Blocks Google AI Overviews as 1-Year Ban Holds &nbsp;&nbsp; shattered.io",
+      "date": "2026-11-28T03:50:07+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUpqeEVuZWJ1TW1pN192X0Jpc0J2NUw1bkRCSzZtay12NTY0Y3hZcUZHblljR0R0VVZSWWN4NTNBOWM3Z0FvREdIRkQxbkdLcUFULUNfY0NmSk9CeTJSSExQT1ZtMjhBdUh3YWpuR2N3cE84QS01SHdiOGQyZ0tOQW1icm85cFJCNDVIR01R?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpRWs0aFlxbFVLMm1RU0FlTWZpWFo5UFRxNnJFZ29EZ2QyWmljNGYzRHlRR0NoZnlVdEV3ZU1TUE1CQQ?oc=5",
@@ -720,6 +720,16 @@
       "date": "2026-11-27T20:00:50+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259362?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkxzVDhzQldQcHJ6X1dTclVrVTdweG9zbnBxWEdWZXNEMEVTQXdwV3haM0h1Rl8xcXM5S0kxRlJERUNiSXZ5ZDB6WmJYanRybDZtRzlPTWg3TVlsaWhNeW5FMkVibUtQQjl3MWUzQi1MNTRSLVZmcjFjbUJiQ3NWZnNoSG8zSnVPSE5MZHFsSW9IVVpSY0c5dEpoTXg4V3c1cWhGYkFycDZoTkNiYmtObmw0OVJSZkZlMXdkeWdoY0Y3OGFCNTRQWVFKOHI2b05IUWFOenlYTU15TVZR?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+      "desc": "BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027? &nbsp;&nbsp; The Motley Fool",
+      "date": "2026-11-27T18:51:04+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkxzVDhzQldQcHJ6X1dTclVrVTdweG9zbnBxWEdWZXNEMEVTQXdwV3haM0h1Rl8xcXM5S0kxRlJERUNiSXZ5ZDB6WmJYanRybDZtRzlPTWg3TVlsaWhNeW5FMkVibUtQQjl3MWUzQi1MNTRSLVZmcjFjbUJiQ3NWZnNoSG8zSnVPSE5MZHFsSW9IVVpSY0c5dEpoTXg4V3c1cWhGYkFycDZoTkNiYmtObmw0OVJSZkZlMXdkeWdoY0Y3OGFCNTRQWVFKOHI2b05IUWFOenlYTU15TVZR?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanlkSmRVbkVEWmdFOUpmVmY3X2FMcktOSlVGalRmRDdncW5IV09IMFVVdHNxcFRPdDM3TF9UTUx6UVNjeXN0bGczSzdSbVliT1pGdDJPSkZYTzBJQXRlNzE0eVRMaVk4Qk1OUTRFRTIzRVNmcEI2al82OHhaYmEwZk1peEI?oc=5",
@@ -972,14 +982,14 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OcjFIa0RRdHU3cWZMNkVnTGxYVnlHOUJpbWwxRXZrWjBIUGw5Qk9Qb2dhclhZbkRRNUQyOHY0dzNVWDhGVmtyZTB0b0ZDZHJkWTFNWDhHbw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWThsQ0VhWThObHVYbUdpdXRxNXdtMlVrNWNYcUIyQjVnWC02MlZQeWN1VE81ZkVLcmdYTUJiZy1ROTMtc1A1VG9kM2JnWlZRajdRVEZKRUphN05wOGZLb3dycWVFT3FnUDNMb3lTRWIwVjVESjEzdzN2X1JQU1BhZnZHOA?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVzZwbDRLZWxHbFVTVEpNbDdiM0h6SmRKVS1MblZXbHFwT1J4U3lhSEhZbklRMjBfZ2FIbzdqcEhvVVFKNWQwdjhRb2NSeGhpRDV1eGcxQ3NPZkxFeWxaMVZESkYtM0tZN0U5cGNGMGx3WVVQY2N2dUxNWU5nQXJrQXhnMmFjTm1wbURLR1pHNno4c2xwSUl3?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "Voiko tiedettä julkaista ilman tekoälyä? - Lääkärilehti",
-      "desc": "Voiko tiedettä julkaista ilman tekoälyä? &nbsp;&nbsp; Lääkärilehti",
-      "date": "2026-11-27T06:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWThsQ0VhWThObHVYbUdpdXRxNXdtMlVrNWNYcUIyQjVnWC02MlZQeWN1VE81ZkVLcmdYTUJiZy1ROTMtc1A1VG9kM2JnWlZRajdRVEZKRUphN05wOGZLb3dycWVFT3FnUDNMb3lTRWIwVjVESjEzdzN2X1JQU1BhZnZHOA?oc=5"
+      "title": "Tech Stocks 20% Off Highs, Nvidia at 9x Earnings - shattered.io",
+      "desc": "Tech Stocks 20% Off Highs, Nvidia at 9x Earnings &nbsp;&nbsp; shattered.io",
+      "date": "2026-11-27T04:49:59+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVzZwbDRLZWxHbFVTVEpNbDdiM0h6SmRKVS1MblZXbHFwT1J4U3lhSEhZbklRMjBfZ2FIbzdqcEhvVVFKNWQwdjhRb2NSeGhpRDV1eGcxQ3NPZkxFeWxaMVZESkYtM0tZN0U5cGNGMGx3WVVQY2N2dUxNWU5nQXJrQXhnMmFjTm1wbURLR1pHNno4c2xwSUl3?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1NETHR2NWYzOXVxVzUzTTZPYzlHd3Y1SXEwWHVJUURDSWVSQmtSd1JiX1RaRm1Rb0xuY3JoSnlqR19HRUcxSVVhUXQtSWpDNHVPNHJhZlBxUHFHcFhya21uazE1ZTNYQThVVVZkZzRHdTA5X0tCa3dSSzVXeUt4Z3pJZDFoRTF6REE?oc=5",
@@ -1140,16 +1150,6 @@
       "date": "2026-11-26T13:37:03+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259113?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlFYd3U2NlZNZzl5VnAweElTakhZTTZieFpmNHhSMXRhazdvUjZfV1JKcjBXMVFfakxZREllY2YycUVTdUNFREpFRFpiRGdSNVhNNlRSYWs0N2RVYlF6V21faEFRcEpBRE1oZDllekhRVkpmUkx6Y2oyMlI1ZWpKUEZzdllWa3JfMXZSSUJPX1BZVFBnMUxjZUI1ZURxLVk?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Trump Rejects AI Integration as China Eyes 10M Chips - shattered.io",
-      "desc": "Trump Rejects AI Integration as China Eyes 10M Chips &nbsp;&nbsp; shattered.io",
-      "date": "2026-11-26T12:19:58+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlFYd3U2NlZNZzl5VnAweElTakhZTTZieFpmNHhSMXRhazdvUjZfV1JKcjBXMVFfakxZREllY2YycUVTdUNFREpFRFpiRGdSNVhNNlRSYWs0N2RVYlF6V21faEFRcEpBRE1oZDllekhRVkpmUkx6Y2oyMlI1ZWpKUEZzdllWa3JfMXZSSUJPX1BZVFBnMUxjZUI1ZURxLVk?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzJzTENnQU9sbTNwNWRhb1VvXzhiV0F3ODhhdjNWU083eXNPckwya1QxaWxxVEU0ekNrUm5yUHA1NUtFaVdoZ0xIVm5hWFJsLW9oZy0xM1JlRkd5OHY4RG5Jd2dKenMtNV9XNmJtRFZrZjRZc0VKSUp4d05WX2hFXzRxQmp1RURVYm5KU25VNENrZFVMOEtWSEhYN0Zlb21OSURYQjNrYjMwTG12LUtpQ3UyU1E1Ylp6UFBLMllCYWZuTWxyS1R2WUR0MXg1VndJcWNYLTJEUE8zOVpOalJXU181b21uaTh1QjVkY3d4VmdvUQ?oc=5",
@@ -1462,16 +1462,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmQtUGFlTGZnSXZmOWJtTVpoaUdWTkRyNDNrSlU5SXh3TWVMUk9XRGUyOUVOYjlmV19Oelc3VmVNVER2eHhHckJ2Rnh6MXByTGdUbm1YMlMtcUQ4T24xM2luVEZKZzQ5NUl1SFlZUmRxWng2X3ZKRlU0bHdsLWtXZ0xHaEtpOEo0T010bklVeUU4NjM5ZFVFZUtKWQ?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUmtHS1NMeFRXMUpFZDkwVERnSnV6VHA5ZjhvZWZnZnRoSnV5RFd0V3hlNnFXZmxHUzYtWFdlRERVMjUxNExjSW56Ync2RnpaRDJMODhwbTVZX2lhLXBMbHZMaWs0eWVIUWZONDBMTzQyWWdtUjAtMjgzcFFOUFdpM3VIdFR4RFZRUHNhZ2VrVnQtR2dZSExKcTBmbTBXZDZQTFVqUUNlTlJpMTgxYUp5WHNJaEQxU3dLMlU3T1J2VG8?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Callaway Epic Flash, Epic Flash Sub Zero are built with machine learning, artificial intelligence - GolfWRX",
-      "desc": "Callaway Epic Flash, Epic Flash Sub Zero are built with machine learning, artificial intelligence &nbsp;&nbsp; GolfWRX",
-      "date": "2026-11-25T09:32:59+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUmtHS1NMeFRXMUpFZDkwVERnSnV6VHA5ZjhvZWZnZnRoSnV5RFd0V3hlNnFXZmxHUzYtWFdlRERVMjUxNExjSW56Ync2RnpaRDJMODhwbTVZX2lhLXBMbHZMaWs0eWVIUWZONDBMTzQyWWdtUjAtMjgzcFFOUFdpM3VIdFR4RFZRUHNhZ2VrVnQtR2dZSExKcTBmbTBXZDZQTFVqUUNlTlJpMTgxYUp5WHNJaEQxU3dLMlU3T1J2VG8?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1JCT2FJU19Fam9rRmh3d1RmZ0l5Nks0VE1nNHpIZy1MV0F5ZnZZQVN4UGhDZTBMYk1CTHZpLVRLVzhSNGh3TFJNdml3X1VfNXdvekM5T1VGbWVsd3kwWmZqV0RPaDJmMS1MaVlYSmZVOF9Sclo0VTlBYXBFZTlDTnZLMFB5LXBjczNHUnhNOTIxWi03Zng2c1hsSU1QNlNQWVhRUGo3ZWtuYW1WVjVTeEZOZkJjazUxcGFZ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1580,6 +1570,16 @@
       "date": "2026-11-24T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QV3ZWN3hfR0JGVjg1eGx3bjM2UXlMQWtXVGh5UWpXU3E1Q1YyTU9tYmNTVHRhNzRvakxjLTV0aEc5dHcxd2g4U1NrUk0tTjF3V09rNVo2WXZpZzNHZWpacmNhbzlGdS03N0hHUVRtaGlCeEpxdWpNcjFtaWlMbkU?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1paY0FEYkpiOEVUcUM5Z3NPbnVwVFlXQVJaVGM3RkExNmVyMHhGaGNNRFJqbHhWV2hwS29HQVhCWTNxOFE5bXVya2hCY2xWOGJaYUc1Q2MxbXJDS3d3RGZ3Z3JZY3k1dERybE1rWGd3ZGZDRFV0S2xYcjlwMkFNUzhRMzJjSlloT1NIRVFWc3ZkX0xuM1JKcFVTb0JQOFFmRjZadEVmYw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Mitä kannattaa opiskella, jotta tekoäly ei vie töitä? 11 min 24 s - MTV Katsomo",
+      "desc": "Mitä kannattaa opiskella, jotta tekoäly ei vie töitä? 11 min 24 s &nbsp;&nbsp; MTV Katsomo",
+      "date": "2026-11-24T05:15:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1paY0FEYkpiOEVUcUM5Z3NPbnVwVFlXQVJaVGM3RkExNmVyMHhGaGNNRFJqbHhWV2hwS29HQVhCWTNxOFE5bXVya2hCY2xWOGJaYUc1Q2MxbXJDS3d3RGZ3Z3JZY3k1dERybE1rWGd3ZGZDRFV0S2xYcjlwMkFNUzhRMzJjSlloT1NIRVFWc3ZkX0xuM1JKcFVTb0JQOFFmRjZadEVmYw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcHN2amZpWndZRmNNaDhzVEFtRmFDZlc0OTRoSThGZXhOcm9rdVUwcmxlXzljNjllTU5XZXlQd1F3cFl1Z2dEc1d0eFByTXRqWkFJaTF1QUN1VXdoclYydGowNVRwY21lWUFEbkE1ZUVUWVFld1kyY1VwQlNSamplWGNjUU9tX1NxZVpVUHdsZFl6S1B2R3c?oc=5",
@@ -1750,16 +1750,6 @@
       "date": "2026-11-23T07:29:56+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBbUhjZmplTlc0SU52NFJfeE9TaVhBTWxxbHRINU5qZ3VzSWNiX3ZYQzA3TVBFc0FZemtxelF6VmpqN1A0TkJIY1dxUnpYVnQ0RWVINlRQVVVfRWFDRWZSeDFnRVhvLTRQNFdmNjg2WnZXRzY2?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Perplexity and Intelligence - OpenAI",
-      "desc": "Perplexity and Intelligence &nbsp;&nbsp; OpenAI",
-      "date": "2026-11-22T19:12:41+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tcmRsdjBHa2E2Vi1pNnN4VmJnbUdkN01UMHlKN3U4SEZDeXM1RlRQSDVEaWtSM1UwbkZRSE1BWnAwNDBqeWhzWU5tZ0JLUERLRzFaMXJqQTAwallhZGlFUVpzbzZXeEtLRTE2LXg4akZ3MEhtdjYzYmdaMS0?oc=5",
@@ -2500,6 +2490,16 @@
       "date": "2026-11-04T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wd0lNWEVtMTJrWGltMmRPb3Q1M0VOLVUyLUU0a1BhYkhmZWl6Qm1HOUVtRFdXWkg5WWRwSDRXVmJyOGNmNm0tcG5DNVhDRVBoZkl5TmlhTktrNmRFNi1UV1FRazVfSXpDZFFCQ1RTUFc?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WX1VCWGY4ZEw5a2xKMXFpcmFqeWluekJILTVhUkpXNURyTlBUOWRMLXpzSnp0WWhCNjA5ZHlBM3JGZy1GdUN5NHY4TmNMdF9yQmJ1RnpUV2tZVlQ0T0JSREdJWHRkQWR4dXFyenpSUGhsUUw2?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Physical activity - World Health Organization (WHO)",
+      "desc": "Physical activity &nbsp;&nbsp; World Health Organization (WHO)",
+      "date": "2026-11-04T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WX1VCWGY4ZEw5a2xKMXFpcmFqeWluekJILTVhUkpXNURyTlBUOWRMLXpzSnp0WWhCNjA5ZHlBM3JGZy1GdUN5NHY4TmNMdF9yQmJ1RnpUV2tZVlQ0T0JSREdJWHRkQWR4dXFyenpSUGhsUUw2?oc=5"
     }
   ],
   "sources": [
