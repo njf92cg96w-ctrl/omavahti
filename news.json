@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-01T01:20:27.971891+00:00",
+  "updated": "2026-12-01T03:50:03.148068+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20259000?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Seurasimme kuukauden, miten luotettavia sääennusteet ovat – katso oman alueesi tilanne",
+      "desc": "Yle tutki 100 000 sääennustetta kuukauden ajalta ja analysoi Ilmatieteen laitoksen, Forecan ja Yr:n luotettavuuden. Tästä jutusta näet oman maakuntasi ennusteiden tarkkuuden.",
+      "date": "2026-12-01T05:30:35+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259000?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259843?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Joulukuu alkaa lauhassa ja sateisessa säässä",
+      "desc": "Lämpötila kohoaa plussalle myös Lapissa keskiviikkona.",
+      "date": "2026-12-01T05:15:17+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259843?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259842?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Kanada havaitsi verkoissaan tekoälyavusteista hakkerointia – saattaa sulkea sivustoja",
+      "desc": "Tekoälypohjainen hakkerointi on kiihtynyt viime viikkoina ympäri maailmaa.",
+      "date": "2026-12-01T04:57:24+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259842?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80bk40WnNENFpmaE5PMTQ0Q1duMnlyUU1zN0YyTVBCamN4TmMwRTUzTVFzZU55MmdGZ2VWbzRDR3E4TmRMQmpFTDhnSXowOWxnVmpPTjJmUlRYZGFLMlE?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Menovinkki | Kynttiläkävely kutsuu karkkilalaiset liikkumaan kaupungintalon ympäristöön joulukuussa - Karkkilalainen",
+      "desc": "Menovinkki | Kynttiläkävely kutsuu karkkilalaiset liikkumaan kaupungintalon ympäristöön joulukuussa &nbsp;&nbsp; Karkkilalainen",
+      "date": "2026-12-01T03:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80bk40WnNENFpmaE5PMTQ0Q1duMnlyUU1zN0YyTVBCamN4TmMwRTUzTVFzZU55MmdGZ2VWbzRDR3E4TmRMQmpFTDhnSXowOWxnVmpPTjJmUlRYZGFLMlE?oc=5"
+    },
     {
       "id": "https://yle.fi/a/74-20259841?origin=rss",
       "cat": "Suomi ja maailma",
@@ -10,6 +50,16 @@
       "date": "2026-12-01T02:55:15+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259841?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13TC1FMS1wQlBFUkFWM0toTEpZdWxodXNtNW1GNWxCaTJhRVhmTDhxcmhoVUNSWDFKTTUzUzJzZTBJOFViU29WVmdLQXZlUHluM3FHTHZpTDNCdGFyMUxUdGNMNkxHcW1GUmRxWjBjazQ0Y3Fndjl3?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "8 Hobbies Neuroscientists Recommend to Keep Your Brain Sharp - Real Simple",
+      "desc": "8 Hobbies Neuroscientists Recommend to Keep Your Brain Sharp &nbsp;&nbsp; Real Simple",
+      "date": "2026-12-01T02:36:46+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13TC1FMS1wQlBFUkFWM0toTEpZdWxodXNtNW1GNWxCaTJhRVhmTDhxcmhoVUNSWDFKTTUzUzJzZTBJOFViU29WVmdLQXZlUHluM3FHTHZpTDNCdGFyMUxUdGNMNkxHcW1GUmRxWjBjazQ0Y3Fndjl3?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20259824?origin=rss",
@@ -43,8 +93,8 @@
     },
     {
       "id": "https://yle.fi/a/74-20259835?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
+      "cat": "Urheilu",
+      "icon": "🏒",
       "title": "Venäjä uhkaa Münchenin olympiahaun kaatumisella – MM-jääkiekko kiistojen keskellä",
       "desc": "Kreml varoittaa, että jos Venäjän joukkue suljetaan pois jääkiekon MM-kilpailuista, Münchenin olympiahakemus voi kaatua.",
       "date": "2026-12-01T00:50:54+02:00",
@@ -76,7 +126,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Pohjois-Korean johtaja Kim on lähtenyt junalla Kiinaan, kertoo valtionmedia",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "desc": "Kim matkustaa Kiinaan presidentti Xi Jinpingin kutsumana.",
       "date": "2026-11-30T23:45:39+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259838?origin=rss"
@@ -182,6 +232,16 @@
       "url": "https://yle.fi/a/74-20259808?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSThVOURVSmFfeXAteS1zWjZlZ1lMZ3hRa3hvZlU1Nk5UUWt3Q2cxSGh0dUg0VXRJSTlocjhLVlNXZXFoMHpGMVhickxZUm9YV0Rtd2d5UDVrRXNReThZR3ZkNTRuR1QtT2lsblVGS2h0bm95c0lFeWhGRDdGd0dFVGc5d2J3M3dIYTlPZ2ZMdlRUb1NOb08zMzJBQWx4QVE4b0tNZmQwdEwycjA3bUhzRw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "CIOs: The AI model you validated is already scheduled to die - Information Week",
+      "desc": "CIOs: The AI model you validated is already scheduled to die &nbsp;&nbsp; Information Week",
+      "date": "2026-11-30T20:17:50+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSThVOURVSmFfeXAteS1zWjZlZ1lMZ3hRa3hvZlU1Nk5UUWt3Q2cxSGh0dUg0VXRJSTlocjhLVlNXZXFoMHpGMVhickxZUm9YV0Rtd2d5UDVrRXNReThZR3ZkNTRuR1QtT2lsblVGS2h0bm95c0lFeWhGRDdGd0dFVGc5d2J3M3dIYTlPZ2ZMdlRUb1NOb08zMzJBQWx4QVE4b0tNZmQwdEwycjA3bUhzRw?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20259821?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -210,16 +270,6 @@
       "date": "2026-11-30T19:20:10+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259820?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zemlRRGt5Mm9uOGpWejhCcWRVV0tZT2JVTnI4UzBvX1dxZGhYdEpJVGJYbkNscEo5VmtKQmQzekp6TVI0RjcwVXhrcFZfVTltbEFneFR5NGhxNGNZdGZnNg?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Uusi raportti: Tekoälyn kanssa pitää edetä niin nopeasti, että yhteisymmärrystä ei tarvita - HS.fi",
-      "desc": "Uusi raportti: Tekoälyn kanssa pitää edetä niin nopeasti, että yhteisymmärrystä ei tarvita &nbsp;&nbsp; HS.fi",
-      "date": "2026-11-30T19:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zemlRRGt5Mm9uOGpWejhCcWRVV0tZT2JVTnI4UzBvX1dxZGhYdEpJVGJYbkNscEo5VmtKQmQzekp6TVI0RjcwVXhrcFZfVTltbEFneFR5NGhxNGNZdGZnNg?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3VoREZsRklISVpZSDJGanZuR1E3TFNTT0dXR2RYZkphckViMk1NbjgxUVRGN2lWeUlNSnNxTXZPWDBzdENXNGZadmVka20zclAzTFQ4WF8tUUdXdVNrVW9IcFZQUXdLN0xyUVhYM2dhUTdQdTNwMl9iSVVfcFFfY1hpSkpqTC1NZDZtZDZXalo5cElPaW9pT01CNnEwRnRTcnZWT3dvcTFONDZxek5VZng1NWM3MEJNbGtOb2p2dW4?oc=5",
@@ -260,6 +310,26 @@
       "date": "2026-11-30T18:27:55+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259817?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3V5MF9OaTJjbG0ydlJMTll5TDhFQTRoVElqNEhLeVhpbTVNc1BkQWdSNE9aUzZvVHRPbFhUZUpwZlZwZnVxc01Sd3lCQzYtUFhCUzZzT3B5UUZlSmJzSTFfSnJfenZwdlN0UWVCSm1WcWNQaUk3MzZOMGtjaEdxNnJSVDJYYlhUNE9WemFFLXJBQ0dUc2JRdGV3SW9aWDVzT0h4TC10V3VpOE56ckhqNVVCMGRoOE5TMzhiVnFYNjUxdw?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Movement-Based Mindfulness Yields Modest Mental Health Improvements Across Adolescent Interventions - Bioengineer.org",
+      "desc": "Movement-Based Mindfulness Yields Modest Mental Health Improvements Across Adolescent Interventions &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-11-30T18:16:38+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3V5MF9OaTJjbG0ydlJMTll5TDhFQTRoVElqNEhLeVhpbTVNc1BkQWdSNE9aUzZvVHRPbFhUZUpwZlZwZnVxc01Sd3lCQzYtUFhCUzZzT3B5UUZlSmJzSTFfSnJfenZwdlN0UWVCSm1WcWNQaUk3MzZOMGtjaEdxNnJSVDJYYlhUNE9WemFFLXJBQ0dUc2JRdGV3SW9aWDVzT0h4TC10V3VpOE56ckhqNVVCMGRoOE5TMzhiVnFYNjUxdw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40V0JvSTVDU2lWVlRSR2xrak5Vc2RObkJ5Z0J2dXpIVVpqRV9hbG85QXJ5TzFtYlNOdEFNeTNmRWo3STI5M3VnOHpYdWg2MkpGZ0FGSkloajJ5ZHl5QlZpVGgzMDduNC10OGc?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Exercise or Diet? One Is More Important for Living Longer, New Research Finds - Health.com",
+      "desc": "Exercise or Diet? One Is More Important for Living Longer, New Research Finds &nbsp;&nbsp; Health.com",
+      "date": "2026-11-30T18:16:15+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40V0JvSTVDU2lWVlRSR2xrak5Vc2RObkJ5Z0J2dXpIVVpqRV9hbG85QXJ5TzFtYlNOdEFNeTNmRWo3STI5M3VnOHpYdWg2MkpGZ0FGSkloajJ5ZHl5QlZpVGgzMDduNC10OGc?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20259816?origin=rss",
@@ -372,6 +442,16 @@
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51MC1vcmZqSXI5bU13WHQxbEc1SzEtRnRyOHYxTjI4d2RRamNqNjc2dGpkaFBfM3dhaHU5MTJhVGVkQQ?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3ZmZUpvSGkyR1lsbXRsWGxDR2ZUa0FkVV9sQ0thYkdIaTljOEJHR1NSaWlVcUVHdkdDemhtckxaX0RXUTFsTWFBRGthVUFiRmZjdkFuQkF6ZGo5TVJDS0Y2QVhORlVvS0U5aV9yOGt3ZnVqdHRpOHFYRzJxSU53Y0VmWHpMczhWeUFSLXdWNHdIb29jc3RLNEp5Q01tZGQtdkE0RmJ5YW9TM2gyeWVZTWZWWXVJUTJBXzNObnBR?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Review Finds Aerobic Exercise Offers Inconsistent Cognitive Protection Against Sleep Deprivation - Bioengineer.org",
+      "desc": "Review Finds Aerobic Exercise Offers Inconsistent Cognitive Protection Against Sleep Deprivation &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-11-30T16:34:19+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3ZmZUpvSGkyR1lsbXRsWGxDR2ZUa0FkVV9sQ0thYkdIaTljOEJHR1NSaWlVcUVHdkdDemhtckxaX0RXUTFsTWFBRGthVUFiRmZjdkFuQkF6ZGo5TVJDS0Y2QVhORlVvS0U5aV9yOGt3ZnVqdHRpOHFYRzJxSU53Y0VmWHpMczhWeUFSLXdWNHdIb29jc3RLNEp5Q01tZGQtdkE0RmJ5YW9TM2gyeWVZTWZWWXVJUTJBXzNObnBR?oc=5"
+    },
+    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/30/tiedesparrausta-harjoittelupaikkoja-ja-opinnaytetoita-tampereen",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -472,14 +552,14 @@
       "url": "https://yle.fi/a/74-20259773?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZFVkdC1OckJWa3YwdHF0dTh5MXR1SFprekxIRjU3SHdKT3BsM2hGNHJhRXlyTW96ajUyTUR2eU00WXlLRUY0U1N6MENvTXZ5Tzh6NWNaZjBDSUk4cXFVX0Q2cHk1aHhzWEpwMFh4dWRkMUY1Q0RpamVuRlhPUGJlb0xybHVacWV6WXRCR2pn?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Hamdan bin Mohammed visits JA Sports & Shooting Club, tours its newly developed sports facilities - www.wam.ae",
-      "desc": "Hamdan bin Mohammed visits JA Sports & Shooting Club, tours its newly developed sports facilities &nbsp;&nbsp; www.wam.ae",
-      "date": "2026-11-30T14:42:24+00:00",
+      "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUpwel8tOGVTR1hOWF9yRE5LbERlNXVJbnpFclM2YXZJaHNvRzV1SjcxcG1WZnFJcmRIOG4tWUVhOU5ZLUxvVHFtUHNYYkU0QVFIUmNYaGhIbmdIUjI3NExvVm82UGpYdTdPOWlUNnM3bDNtR19zTGtnZnBnQ0k3NmlhRE5taFVmY1JMQkRNeW91WkJfa3hycEh3M2N5bllIa2pMTGIwZ2g3U0lCTU9Ucm1OZy1VdUlMOF84YUV1UmdxUEVGeTlkQkdTRVRCS1FvTk9vMDZUY9IB1wFBVV95cUxNbHdTaVVBMnpYN0NKM1pqZ09lYzVibXJJODlmSkJfdk1qMFcxcUdSSFVvem5qTERvOGhDUGI0QUgzcFBsRzVraGZMODlTR1VRRmxJcVRyaDJ2UXdTQzVzZkl0OXhCX0FhX2JHd0tjWkhpRHJsVGVxNzAyNjZNV2prb1VrblRBdkVaRDdiM0pOTGd2SGozZGlSeFlZcG8zcVF4Q0RudVE1U3V4UWoyTEZHRS1ybWRoNFdFYnYzMTlOak1QX09GZWdUbjdkZEZpYWl5YzZ6bjN5MA?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Hong Kong youngsters get D-minus for physical activity, lagging Singapore: study - South China Morning Post",
+      "desc": "Hong Kong youngsters get D-minus for physical activity, lagging Singapore: study &nbsp;&nbsp; South China Morning Post",
+      "date": "2026-11-30T14:35:59+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZFVkdC1OckJWa3YwdHF0dTh5MXR1SFprekxIRjU3SHdKT3BsM2hGNHJhRXlyTW96ajUyTUR2eU00WXlLRUY0U1N6MENvTXZ5Tzh6NWNaZjBDSUk4cXFVX0Q2cHk1aHhzWEpwMFh4dWRkMUY1Q0RpamVuRlhPUGJlb0xybHVacWV6WXRCR2pn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUpwel8tOGVTR1hOWF9yRE5LbERlNXVJbnpFclM2YXZJaHNvRzV1SjcxcG1WZnFJcmRIOG4tWUVhOU5ZLUxvVHFtUHNYYkU0QVFIUmNYaGhIbmdIUjI3NExvVm82UGpYdTdPOWlUNnM3bDNtR19zTGtnZnBnQ0k3NmlhRE5taFVmY1JMQkRNeW91WkJfa3hycEh3M2N5bllIa2pMTGIwZ2g3U0lCTU9Ucm1OZy1VdUlMOF84YUV1UmdxUEVGeTlkQkdTRVRCS1FvTk9vMDZUY9IB1wFBVV95cUxNbHdTaVVBMnpYN0NKM1pqZ09lYzVibXJJODlmSkJfdk1qMFcxcUdSSFVvem5qTERvOGhDUGI0QUgzcFBsRzVraGZMODlTR1VRRmxJcVRyaDJ2UXdTQzVzZkl0OXhCX0FhX2JHd0tjWkhpRHJsVGVxNzAyNjZNV2prb1VrblRBdkVaRDdiM0pOTGd2SGozZGlSeFlZcG8zcVF4Q0RudVE1U3V4UWoyTEZHRS1ybWRoNFdFYnYzMTlOak1QX09GZWdUbjdkZEZpYWl5YzZ6bjN5MA?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGdKbDNJWkpVdjFEZ3VPNkNIdE9ZaFVoSGpXc19NUGpwdTBvbENGNzdCTGxzT0Rfb19VNXdQV1dSdXRZMlBPT1VEQ2dPU3JCSEZlUTluUGVveWpFYzZ3OENLeC1adjJBeVFtN2RDQV9WZjliS2NvcG9MUV9hYk5jVk53Zw?oc=5",
@@ -522,26 +602,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rNm1TLTZUNHRjdi0zak10UkRxM0taWHZua0dsWHZ6NVp4d3J2ZEhhNjZxbGxRd1dYNXlKTjN1aXNHbWMzbFMzSnl2bkMzVXBPX2hZMHVkRmh1Vkxtd1NXS3V6TVRwN0lZS1gtZ0RiQnd1aW05?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20259737?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Ruotsin valtiopäivät hyväksyi Kristerssonin vähemmistöhallituksen",
-      "desc": "Äänestys repi keskustapuoluetta.",
-      "date": "2026-11-30T13:50:24+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259737?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVTlGOXNZSmFsbWFDU19saFhqZmlxZ2dTQ2JIYi1pNlFOMTJ2MWJOazB6UFo0aWwxMnNzS3FJcU9KWWhpUmtJX2FLcU90X2pDRmFoLTd1cFhZa19MVjkxZEpNRHUxcGZDQzRCR19mZkJLYmlHWlVwMHVVWGhFaExHdnJ2Vmp2Z1E2TGpDQnpRX3RqUQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Omilia Achieves the AWS Generative AI Competency - AiThority",
-      "desc": "Omilia Achieves the AWS Generative AI Competency &nbsp;&nbsp; AiThority",
-      "date": "2026-11-30T13:24:25+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVTlGOXNZSmFsbWFDU19saFhqZmlxZ2dTQ2JIYi1pNlFOMTJ2MWJOazB6UFo0aWwxMnNzS3FJcU9KWWhpUmtJX2FLcU90X2pDRmFoLTd1cFhZa19MVjkxZEpNRHUxcGZDQzRCR19mZkJLYmlHWlVwMHVVWGhFaExHdnJ2Vmp2Z1E2TGpDQnpRX3RqUQ?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/30/lasten-pirkkaset-kulttuurikuukauden-tapahtumailmoittautuminen-avautuu",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -582,6 +642,16 @@
       "url": "https://yle.fi/a/74-20259724?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRVJLLUVFRHRWZ2lrMndRdXNiTzg4ZF9sLW9MTmZHWEdLZHBTSGduQ2V3Y2ZKVnlpUkpCbTRVWEpLYm5pdmk0X09OUWJZLUFwQnpCUUhBcXJxUQ?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "HS-analyysi | Internet romahtaa, jos tekoäly todistaa matemaattisen väitteen P=NP todeksi - HS.fi",
+      "desc": "HS-analyysi | Internet romahtaa, jos tekoäly todistaa matemaattisen väitteen P=NP todeksi &nbsp;&nbsp; HS.fi",
+      "date": "2026-11-30T12:17:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRVJLLUVFRHRWZ2lrMndRdXNiTzg4ZF9sLW9MTmZHWEdLZHBTSGduQ2V3Y2ZKVnlpUkpCbTRVWEpLYm5pdmk0X09OUWJZLUFwQnpCUUhBcXJxUQ?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20259632?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -590,6 +660,16 @@
       "date": "2026-11-30T11:45:35+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259632?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDVDemNSUWNuZjlWc3dnUlV4d2FjMVIzV3hmcnRSUUM4TDZ6REVsUTlycUo1R0F0VVdtbjBvTlNhVW5IcDVma0d2Ul9VY08xRFFnd1J1OXNUTHZvVTRlYXY4Z0g4OU5nOENCZHJiSUdlMDlGNGk3QlJtOEZPM05pTFJjWW5MX1FLcW91X0tZX2x0d2lVWUNBemNlMGpuNHdjR1RacWRidWZYZGVFMzZKMHZacFJZTTg?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Clinical Trial Tests Remotely Delivered Cardiac Rehabilitation for Teens With Heart Defects - Bioengineer.org",
+      "desc": "Clinical Trial Tests Remotely Delivered Cardiac Rehabilitation for Teens With Heart Defects &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-11-30T11:39:11+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDVDemNSUWNuZjlWc3dnUlV4d2FjMVIzV3hmcnRSUUM4TDZ6REVsUTlycUo1R0F0VVdtbjBvTlNhVW5IcDVma0d2Ul9VY08xRFFnd1J1OXNUTHZvVTRlYXY4Z0g4OU5nOENCZHJiSUdlMDlGNGk3QlJtOEZPM05pTFJjWW5MX1FLcW91X0tZX2x0d2lVWUNBemNlMGpuNHdjR1RacWRidWZYZGVFMzZKMHZacFJZTTg?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20259702?origin=rss",
@@ -622,6 +702,16 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeVJrZDNQM3A4a3Q0TDNROGRLaDJhYjU2R2NIQjNIbkhGWmpNOVhvUlpxUnhtY0h4cktLU1FrQy15SEY1dWxBSWZmc1J1VkJDdTlwdDJwVENQV3RXNENxZlFPaTBNMjNmWURmQ29ya2w3T01rS1FMTExtMmJja2JNSnItcFI3RENVLWsyMFVCZTBHLXZtQzJaZ3RZM3dsblNIeG4tek80X2M0RWVaZThFZFU1TE1ldw?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16NEkyX25IS0NHMGZvNVM2TDVMWFB2cnlOczFITEwxMTVOa01KRTFVb19PQUlVTGpsSUgwZEZqdDAtQQ?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Vaasa hakee ehdollista purkamislupaa puukatsomolle – suojelu on yhä voimassa valituksen vuoksi - Yle",
+      "desc": "Vaasa hakee ehdollista purkamislupaa puukatsomolle – suojelu on yhä voimassa valituksen vuoksi &nbsp;&nbsp; Yle",
+      "date": "2026-11-30T10:14:24+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16NEkyX25IS0NHMGZvNVM2TDVMWFB2cnlOczFITEwxMTVOa01KRTFVb19PQUlVTGpsSUgwZEZqdDAtQQ?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20259673?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -630,6 +720,26 @@
       "date": "2026-11-30T10:07:22+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259673?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxY25UbkxTc0FVUjFIYzJXaEtFSzluU2JCd0U5WGFHWV9iMHpSTFFvaXlieHJ3TmsyUmpjMWt4cnllbzR6aTljNzB6dXZPU1IwTW9KbEFKRDljcWRjSHhSWm1QRlQtSVBnRkpGa1p0TThwLVE?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "'Exercise snacks' throughout the day can help meet fitness goals - PhillyVoice",
+      "desc": "'Exercise snacks' throughout the day can help meet fitness goals &nbsp;&nbsp; PhillyVoice",
+      "date": "2026-11-30T10:01:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxY25UbkxTc0FVUjFIYzJXaEtFSzluU2JCd0U5WGFHWV9iMHpSTFFvaXlieHJ3TmsyUmpjMWt4cnllbzR6aTljNzB6dXZPU1IwTW9KbEFKRDljcWRjSHhSWm1QRlQtSVBnRkpGa1p0TThwLVE?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwSkNyZGJEVmJ0a0wtdXlQdFI2QXlTTnllblliNW5STHNCTzNyOVZjRW9hczdEcndRVkM0bHhVaUxBbm1Eay02WFNTWGczanNUV3JsbFNlQllfWmlCR3JBUHZjd2M2aXpzd0lheTFDc0dFQmd6S2lJ?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Alexandria Unveils $117 Million Sports Complex Plan to Boost Economy and Expand Youth Opportunities - The Zebra",
+      "desc": "Alexandria Unveils $117 Million Sports Complex Plan to Boost Economy and Expand Youth Opportunities &nbsp;&nbsp; The Zebra",
+      "date": "2026-11-30T09:57:12+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwSkNyZGJEVmJ0a0wtdXlQdFI2QXlTTnllblliNW5STHNCTzNyOVZjRW9hczdEcndRVkM0bHhVaUxBbm1Eay02WFNTWGczanNUV3JsbFNlQllfWmlCR3JBUHZjd2M2aXpzd0lheTFDc0dFQmd6S2lJ?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20258929?origin=rss",
@@ -692,14 +802,14 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmZuZERTcHNGQ1hXWUV0TXBBU1Z6bEVaX0R3SEVmdUFNNXFEU3ZHLUpfZUI4UFV2dnhYNjZVRDY3MUd0djdMZkcxODhPR2hBdWdqWS1PX1gwQS11Q3ozNmxtdC1CTXVpSW15eTIyb3U3WS1YakhMQzIwcXMzUGFoemhmUWFBNUdVQ1VzQmZwVjBweUlEdFJaQlZjY1VkLUsxQUJjZDNKQXM4OHZrdVhMd2ZqUmVsZw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXJMd0FFNEN2Nk1laHBlN2c1THRGQVRUZTJXQzU0UkR2OWhMNTJGMkdFdkVhbkVWclJvQXRIMzdnNDAxcVJtZkV5M3hnbk96eWhsTXZ2VXBraUxvVTlwLWR2d3VzY3NBaFZHTVZBQ3hlVVdoRENxNkNMdy02b296ekRUQTFrcEpMZTUzWjN3N3FFSDRTYmJDamtsSEJKWXV0YmtoUUtpVVhabTRSZjhIV3M1ZkVrdXp0bzY4?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Cellular AI Noise Scaling Law Published in Nature - CASRAI",
-      "desc": "Cellular AI Noise Scaling Law Published in Nature &nbsp;&nbsp; CASRAI",
-      "date": "2026-11-30T07:28:22+00:00",
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcURkd0dLZVJHOUdhT2FBdkFZMEY0NTU2TU92SFlMNmxuajdzeFBSQVJ0QnM0QVc0eFdtdnRBVUx1eDh0S3owcV9iMVRPMGo5elZwTTlTUGU1b2tOTWE1SmxoVVY3OVhZb0JuUXBjQVNTNDRyVmpXTXRTMW42eVByYklqNDR4cXVWZ3d0NXUtMVJ3Wm9xWmtlOFZfbkFXRXlEUmhNLU5xRUZKbzhyUkctYnR6V2F0b2R6S2NMR1lhQTMxX3pt?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Sit less, walk more often: Five-minute walks may help stabilize blood sugar, study finds - Philippine Canadian Inquirer",
+      "desc": "Sit less, walk more often: Five-minute walks may help stabilize blood sugar, study finds &nbsp;&nbsp; Philippine Canadian Inquirer",
+      "date": "2026-11-30T07:27:53+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXJMd0FFNEN2Nk1laHBlN2c1THRGQVRUZTJXQzU0UkR2OWhMNTJGMkdFdkVhbkVWclJvQXRIMzdnNDAxcVJtZkV5M3hnbk96eWhsTXZ2VXBraUxvVTlwLWR2d3VzY3NBaFZHTVZBQ3hlVVdoRENxNkNMdy02b296ekRUQTFrcEpMZTUzWjN3N3FFSDRTYmJDamtsSEJKWXV0YmtoUUtpVVhabTRSZjhIV3M1ZkVrdXp0bzY4?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcURkd0dLZVJHOUdhT2FBdkFZMEY0NTU2TU92SFlMNmxuajdzeFBSQVJ0QnM0QVc0eFdtdnRBVUx1eDh0S3owcV9iMVRPMGo5elZwTTlTUGU1b2tOTWE1SmxoVVY3OVhZb0JuUXBjQVNTNDRyVmpXTXRTMW42eVByYklqNDR4cXVWZ3d0NXUtMVJ3Wm9xWmtlOFZfbkFXRXlEUmhNLU5xRUZKbzhyUkctYnR6V2F0b2R6S2NMR1lhQTMxX3pt?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0pkd19qS0FEQUhhUjB0ZmJRTUtpQXU5SjhfaDBpNDIydXNCYlpGMjRibmV1d1JWUjVwNThXbDFmbGZiMmN1Q3pNTkZxZzRmdFlYUTZ2dVJjVjVHb1pBemI4bXFDamg0cEY0YkxWbUUyZk1Oc182YThKaEtkU3FyM0tSNF9xU3hXNXhsSEZnTkJFcEZHRXZZZ0t6QkxqaWw0NjFZbTBraC1zRWN3TlpUb3NyMFd3NU96dGc?oc=5",
@@ -740,6 +850,16 @@
       "date": "2026-11-30T06:20:31+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259640?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMjRRREtobkFwZlpUTGZydTFEWUxnNTRZMi1PZWFCdVliblVBYWJrek9TbWx1TDBDOG5OeUVBOGZ5enRUWDFpTlVSNnp6bGxtTkI2NGpDYmlXTGRtUVhFV2dDclRKcU9uaF9JUTIySGxMTzUxSDNTYXJqYjBWdFp1cVJEWmp3X09fRjNIWnd3VGhmOW0tVXZ3?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Tekoäly kannustaa tyttöjä hoiva-alalle - Maailman Kuvalehti",
+      "desc": "Tekoäly kannustaa tyttöjä hoiva-alalle &nbsp;&nbsp; Maailman Kuvalehti",
+      "date": "2026-11-30T06:14:41+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMjRRREtobkFwZlpUTGZydTFEWUxnNTRZMi1PZWFCdVliblVBYWJrek9TbWx1TDBDOG5OeUVBOGZ5enRUWDFpTlVSNnp6bGxtTkI2NGpDYmlXTGRtUVhFV2dDclRKcU9uaF9JUTIySGxMTzUxSDNTYXJqYjBWdFp1cVJEWmp3X09fRjNIWnd3VGhmOW0tVXZ3?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jTEFZcmpXSHhiQkd5eUtqNXM3Sm04SUpoTmZVUldodGZLT2txTko1UURWWk5Lbk9QS0R2VGlrakZvY0RoWXRWVjNuRWZBcTQwUHVCNVRDLVVXeGVRTHBIU1FyVm1kOHViSGNIdWhUUXY3Q3c?oc=5",
@@ -1262,6 +1382,16 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2szMG1Eai0wY2IxdXg2ZGJsY213dFgwcTdJUUwxcGlSUWhDU3JTMGMxeDF0VWI0WUs3dVhYWU1ScHhJa2ROa3BBVzlldlhaYkcxbGdMMmlPaldZcURWcjJmbUVHTTZKVlQ5ZlB1bmVxaWpRWERwaGM1YkxaSHl2TGlsTmV5STU2R1k4ZDlTSk1KU0tYT0U3b3ZiXzA4ZzhUU1NwM0VpRzNpMHhm?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13dUU5ZHE1ZWNPckJyN1YwU2VrRnVsZm5RVUhCU2FyVGtrZEFPVDVWNlBUYnN5ZGliMDRtbHBYaUdUTzhxR01RZG9xWV80SFlhWXk4QUo1QTZQRkZZSVA2Zi1hdnBHcnByNnFDUjVWM1k?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Participation in line dancing among female college students in China and its relationship with mental health: a mixed-methods study - Frontiers",
+      "desc": "Participation in line dancing among female college students in China and its relationship with mental health: a mixed-methods study &nbsp;&nbsp; Frontiers",
+      "date": "2026-11-29T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13dUU5ZHE1ZWNPckJyN1YwU2VrRnVsZm5RVUhCU2FyVGtrZEFPVDVWNlBUYnN5ZGliMDRtbHBYaUdUTzhxR01RZG9xWV80SFlhWXk4QUo1QTZQRkZZSVA2Zi1hdnBHcnByNnFDUjVWM1k?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON3VqbUZpVHp0WnB1cDNBYjhKeHMyNlFYYmZPVGlQWmQxdUJRUlhIbkFSaFJwVWxnSWJ5SHdVNFBaYTdKcGx1RFlPV2xrWmdIVEtNUDhEalNpUHNwUExLSkdKSmJpS2FKLTM1d2lnaXlMSV9kMUZOelE5c3QxTl9VZHo2bXlPeEkxTWRHY3lBRDJUaDhkVEFSd3ZR?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1282,14 +1412,14 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQUF2d0Z0ZkdqWHNQdXJUSFllNm1ZaXU1YUVtc3VMS0dEWTVUQnFJZHEwc0t4WE5PQlpPQVZqRFBDU1JMaVdwd1VFT3BxNjUtcGo1Um1EVm9JdkNlVmxENWg0VHVOSWo2azQ3dG5kZGdSMHNQVk1lMmo5VEpvSUl4emN0VQ?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGhGc0loUnFFWDVuMXNMQ3ZHMl9CRTQ3UTBxTWgzSkNZeFJacXMwN2dNZUQyUVU3ZzV6NXJYSTJlUlU2QzBtV3Y2MUhteExYRVRCbFlhenBCRmV3UWxkbjEzZE9IVU9Mb1VtcEpFV2xnRGFqN2lUNGJnTGtoTUI0Z2F1cVdJMXFEckctbDgzc21SckN2R2l2d3ZMMEdHdndXdmF6dWtZalNQUzdlRFJld1hfQzlmRVFPVW5HdA?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Short-Bout Accumulated Exercise May Improve Adult Cardiorespiratory Fitness, Meta-Analysis Finds - Bioengineer.org",
-      "desc": "Short-Bout Accumulated Exercise May Improve Adult Cardiorespiratory Fitness, Meta-Analysis Finds &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-28T13:53:26+00:00",
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtKMzBwVERQWE1EWS1URXdGZktSdmVLTXk3czk3WkRNR1Q3TGxGZkRvcmg5bk0tUlV1Z0FHYm5aemhXazc5THFwem5YTjFrQnhDSlNBMEFGNThWYWFPVEpiakJNR0JOSmlRQkhZNnJ2SFNkWEtsc25LbkRtVWNCZlZoaERMYUdldU1z?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI is changing F1. But the teams only want it supporting their human endeavor stories - The Athletic - The New York Times",
+      "desc": "AI is changing F1. But the teams only want it supporting their human endeavor stories - The Athletic &nbsp;&nbsp; The New York Times",
+      "date": "2026-11-28T18:47:37+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGhGc0loUnFFWDVuMXNMQ3ZHMl9CRTQ3UTBxTWgzSkNZeFJacXMwN2dNZUQyUVU3ZzV6NXJYSTJlUlU2QzBtV3Y2MUhteExYRVRCbFlhenBCRmV3UWxkbjEzZE9IVU9Mb1VtcEpFV2xnRGFqN2lUNGJnTGtoTUI0Z2F1cVdJMXFEckctbDgzc21SckN2R2l2d3ZMMEdHdndXdmF6dWtZalNQUzdlRFJld1hfQzlmRVFPVW5HdA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtKMzBwVERQWE1EWS1URXdGZktSdmVLTXk3czk3WkRNR1Q3TGxGZkRvcmg5bk0tUlV1Z0FHYm5aemhXazc5THFwem5YTjFrQnhDSlNBMEFGNThWYWFPVEpiakJNR0JOSmlRQkhZNnJ2SFNkWEtsc25LbkRtVWNCZlZoaERMYUdldU1z?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFJ2a08wTm9LWmtMTmxTQXJIVzllbk1YOUJSU1daaHlRVWFORUV1bkF0ZDBKZE9ONTVJWllMX3JDcnJXU3ZwNlA2a2JLZmxJbnIwdVRBekZtY01YbHQ5TFpIMW1kbnQ0Y3pNQlloSy12a2RROFZRWWlnTERraFU5dUFBZlhKd2FDRmlmLU4zVTFPNDc0alMzTkpCSElvdzA?oc=5",
@@ -1342,14 +1472,24 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmVpcGpENzZjcjB6dFVUR0JLLTVqb28wc2RWUnJzUVFfWlpxWE9Jd3ljdDdPUTFLVVhzUk9kMzVZcko5OVJSTDRUcXlDVzJkUjZ4WldicUl2eEw5SHdEVjRYZklKN0sxbWpPUzZSSGNxc0ZFallWQV8zS1JfUVJJOTdHSUdfVU5HX21RRXFtQzN6aFZWTDJiUmtBMVFwdGZGNkY5Xy1ZbVhaU0wtU2lPZU9UMA?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtKMzBwVERQWE1EWS1URXdGZktSdmVLTXk3czk3WkRNR1Q3TGxGZkRvcmg5bk0tUlV1Z0FHYm5aemhXazc5THFwem5YTjFrQnhDSlNBMEFGNThWYWFPVEpiakJNR0JOSmlRQkhZNnJ2SFNkWEtsc25LbkRtVWNCZlZoaERMYUdldU1z?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "AI is changing F1. But the teams only want it supporting their human endeavor stories - The Athletic - The New York Times",
-      "desc": "AI is changing F1. But the teams only want it supporting their human endeavor stories - The Athletic &nbsp;&nbsp; The New York Times",
-      "date": "2026-11-28T10:00:00+00:00",
+      "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa0NyYmthcjJZT0tQTHFHSW0yaDRqSGFIU3MwX2w2c1Yzdks0YlpKeU5lRnZuTzN6RFB5Yy12Y0dsOTR3a3FVV2owQVk2bjZmMlZFNnBMQTB2T2Q4N1FCaDBqaWNDZ0kxdFJyWVEyMThqbXl0M1lqN3Q5cVFqSDNKRFBIallfUFVpdVNvZTJoWXA3ZlBQM1pZNUlQd3J2X2kxVGwtWTQyVlpJREhiZTVqdzViVE13dGx2Qmt2T3Y2WHNINXBuOWNVQk1yZmdnR2UzQUJSbVhCYVdZOVhI?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Moving more could help people with diabetes manage blood sugar and reduce heart risks, study finds - IOL",
+      "desc": "Moving more could help people with diabetes manage blood sugar and reduce heart risks, study finds &nbsp;&nbsp; IOL",
+      "date": "2026-11-28T09:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtKMzBwVERQWE1EWS1URXdGZktSdmVLTXk3czk3WkRNR1Q3TGxGZkRvcmg5bk0tUlV1Z0FHYm5aemhXazc5THFwem5YTjFrQnhDSlNBMEFGNThWYWFPVEpiakJNR0JOSmlRQkhZNnJ2SFNkWEtsc25LbkRtVWNCZlZoaERMYUdldU1z?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa0NyYmthcjJZT0tQTHFHSW0yaDRqSGFIU3MwX2w2c1Yzdks0YlpKeU5lRnZuTzN6RFB5Yy12Y0dsOTR3a3FVV2owQVk2bjZmMlZFNnBMQTB2T2Q4N1FCaDBqaWNDZ0kxdFJyWVEyMThqbXl0M1lqN3Q5cVFqSDNKRFBIallfUFVpdVNvZTJoWXA3ZlBQM1pZNUlQd3J2X2kxVGwtWTQyVlpJREhiZTVqdzViVE13dGx2Qmt2T3Y2WHNINXBuOWNVQk1yZmdnR2UzQUJSbVhCYVdZOVhI?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwaVAxZDJ3cFBCT0w1V2d4bDhhWU0yVUdEWk1VT2xtUTBtMFBQMHBPZ2VaY0F4cWY1dnFqM0I3U2tGcHJrMG1kMkI4X0pYUzFldHVaOHozeURkbkt3U00w?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Ylhäistentielle uusi esteetön kuntosali - Salonjokilaakso",
+      "desc": "Ylhäistentielle uusi esteetön kuntosali &nbsp;&nbsp; Salonjokilaakso",
+      "date": "2026-11-28T04:40:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwaVAxZDJ3cFBCT0w1V2d4bDhhWU0yVUdEWk1VT2xtUTBtMFBQMHBPZ2VaY0F4cWY1dnFqM0I3U2tGcHJrMG1kMkI4X0pYUzFldHVaOHozeURkbkt3U00w?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpRWs0aFlxbFVLMm1RU0FlTWZpWFo5UFRxNnJFZ29EZ2QyWmljNGYzRHlRR0NoZnlVdEV3ZU1TUE1CQQ?oc=5",
@@ -1360,6 +1500,16 @@
       "date": "2026-11-28T03:30:35+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpRWs0aFlxbFVLMm1RU0FlTWZpWFo5UFRxNnJFZ29EZ2QyWmljNGYzRHlRR0NoZnlVdEV3ZU1TUE1CQQ?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGpJMVBYbFBYazNpdjN2b3l2Q3N6WGVjcFFxc0NnV21ZR2laSm5kdmJPZE5GT2o1XzNEY1hyLXFMOUZJdXJqV3RJekJhVlRQT0xlODMyWjBwMlg3R3pFTEJqQi1DLWtMdm42NFQ3bTJVOVpwZ09UdlJfa0k4RG03YzV0ek5JNW9tV3V4d3hRdXJQVlNZMlU0cjVtZnNzeDRMS2JjWWEtWnFkUC1nTllUUHNudEJXS1JkbmtTaU1MZ29jZw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Metal fabrication navigates the uncertainties of the AI boom - The Fabricator",
+      "desc": "Metal fabrication navigates the uncertainties of the AI boom &nbsp;&nbsp; The Fabricator",
+      "date": "2026-11-27T21:04:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGpJMVBYbFBYazNpdjN2b3l2Q3N6WGVjcFFxc0NnV21ZR2laSm5kdmJPZE5GT2o1XzNEY1hyLXFMOUZJdXJqV3RJekJhVlRQT0xlODMyWjBwMlg3R3pFTEJqQi1DLWtMdm42NFQ3bTJVOVpwZ09UdlJfa0k4RG03YzV0ek5JNW9tV3V4d3hRdXJQVlNZMlU0cjVtZnNzeDRMS2JjWWEtWnFkUC1nTllUUHNudEJXS1JkbmtTaU1MZ29jZw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJUzhXUlJ6NHI2WFRSelFmWG5qNksyenlvZEN2RHI1eU5jZXhzcG5LRzY3eUFpWTRfT2N5WTJ2R05YZ0dBTjE2Nm9YRzhTVm0yVXRGU3hkNUl6RDQ2MGc?oc=5",
@@ -1382,16 +1532,6 @@
       "url": "https://yle.fi/a/74-20259362?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRVJLLUVFRHRWZ2lrMndRdXNiTzg4ZF9sLW9MTmZHWEdLZHBTSGduQ2V3Y2ZKVnlpUkpCbTRVWEpLYm5pdmk0X09OUWJZLUFwQnpCUUhBcXJxUQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "HS-analyysi | Internet romahtaa, jos tekoäly todistaa matemaattisen väitteen P=NP todeksi - HS.fi",
-      "desc": "HS-analyysi | Internet romahtaa, jos tekoäly todistaa matemaattisen väitteen P=NP todeksi &nbsp;&nbsp; HS.fi",
-      "date": "2026-11-27T19:13:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRVJLLUVFRHRWZ2lrMndRdXNiTzg4ZF9sLW9MTmZHWEdLZHBTSGduQ2V3Y2ZKVnlpUkpCbTRVWEpLYm5pdmk0X09OUWJZLUFwQnpCUUhBcXJxUQ?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanlkSmRVbkVEWmdFOUpmVmY3X2FMcktOSlVGalRmRDdncW5IV09IMFVVdHNxcFRPdDM3TF9UTUx6UVNjeXN0bGczSzdSbVliT1pGdDJPSkZYTzBJQXRlNzE0eVRMaVk4Qk1OUTRFRTIzRVNmcEI2al82OHhaYmEwZk1peEI?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -1400,6 +1540,16 @@
       "date": "2026-11-27T18:33:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanlkSmRVbkVEWmdFOUpmVmY3X2FMcktOSlVGalRmRDdncW5IV09IMFVVdHNxcFRPdDM3TF9UTUx6UVNjeXN0bGczSzdSbVliT1pGdDJPSkZYTzBJQXRlNzE0eVRMaVk4Qk1OUTRFRTIzRVNmcEI2al82OHhaYmEwZk1peEI?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlQzRzVDcFRGQ0pDTUExY0VISTJVNUxUanE0cDlQT2F3YThteDFwRUlkcGZ3cExTOEtSS2FpcjF1c2l0MlNJaTZWcXg5ZWdVU2tMM1B1Yjd5TFRkMzZreGtQTTRkTEZfb0RyY0xnSXhEakoyMEdCOXhaUlh0VVc2ZGtveGVKcDVjWWxMZGxoQVZ5TzIzVWxWc2Y2Z0s4c3FyU2kyNkkxUnQ4NDI0bWNzMw?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Not All Physical Activity Protects Against Dementia, Study Finds - Yahoo Health",
+      "desc": "Not All Physical Activity Protects Against Dementia, Study Finds &nbsp;&nbsp; Yahoo Health",
+      "date": "2026-11-27T18:14:28+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlQzRzVDcFRGQ0pDTUExY0VISTJVNUxUanE0cDlQT2F3YThteDFwRUlkcGZ3cExTOEtSS2FpcjF1c2l0MlNJaTZWcXg5ZWdVU2tMM1B1Yjd5TFRkMzZreGtQTTRkTEZfb0RyY0xnSXhEakoyMEdCOXhaUlh0VVc2ZGtveGVKcDVjWWxMZGxoQVZ5TzIzVWxWc2Y2Z0s4c3FyU2kyNkkxUnQ4NDI0bWNzMw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44aDJBYnRvOXFTM0pMTXU5NkhfLUxKV2xWRnd0VkxaY2JNREJDd0RhUWV2TmJsZzg4LW92RnYzY29jaHZrM0VpajBMR2FYUUxCbTdIV0d1a2ROcDk0bGpOYQ?oc=5",
@@ -1462,16 +1612,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/27/suomi-109-vuotta-tampere-juhlistaa-itsenaisyyspaivaa"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmhtOFlVSDl6djhfQXFzUHEyYXRYUzNOcVhibVJkNGpoNVRIMmhtWnZHWl85ZkxFTFI4RmFNM3dyVF9PX1NvY0RpOXhpM2pwX18xeEJfc1FWTE5SdGJ0MTF0V2h0eUVYdTE0SFNiR1h6VWdfanpJODIwV2pnek03bWdiaUZPb21HRmVTU2FuUUhJaGFJYkVGX1pmTGNBRGN1Wkg0bFlJc2p6dVpq?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Five Interconnected Mechanisms Shape Neighbourhood Physical Activity in Dutch Study - Bioengineer.org",
-      "desc": "Five Interconnected Mechanisms Shape Neighbourhood Physical Activity in Dutch Study &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-27T13:57:10+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmhtOFlVSDl6djhfQXFzUHEyYXRYUzNOcVhibVJkNGpoNVRIMmhtWnZHWl85ZkxFTFI4RmFNM3dyVF9PX1NvY0RpOXhpM2pwX18xeEJfc1FWTE5SdGJ0MTF0V2h0eUVYdTE0SFNiR1h6VWdfanpJODIwV2pnek03bWdiaUZPb21HRmVTU2FuUUhJaGFJYkVGX1pmTGNBRGN1Wkg0bFlJc2p6dVpq?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/27/viela-ehtii-mukaan-pyorailyagentiksi-ilmoittaudu-mukaan-312-mennessa",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -1512,6 +1652,26 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/27/tampereen-joulutorin-avajaisia-juhlitaan-lauantaina-28-marraskuuta"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU1F4U1hKcFNzOUNabVdKQk5BdGZJazNKc19pdEVjZHpMUHNJcWdUd3pOb1VJREhveEthWkYzMXVyNWhEOWhxaDRMTW9peEpmQTNQb0pYVlRDN0tMbTRHdUZOelRLemlteHRubmlSYUJoQnlIX1AtaVBZbG1BMHo0ZnZNTlNRY3ZhdE9Hc2JtbUd2X0ZKMmRZOVpxQWlCZjRncGo4ZlpJOXhvUVZ5TFFteVJyc2VXRXl5WWREeEVsMGYtWEJDLWh5SnYtWG1rUE0?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "New sports facilities key to Buncombe tourism authority strategy - The Asheville Citizen Times",
+      "desc": "New sports facilities key to Buncombe tourism authority strategy &nbsp;&nbsp; The Asheville Citizen Times",
+      "date": "2026-11-27T10:01:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU1F4U1hKcFNzOUNabVdKQk5BdGZJazNKc19pdEVjZHpMUHNJcWdUd3pOb1VJREhveEthWkYzMXVyNWhEOWhxaDRMTW9peEpmQTNQb0pYVlRDN0tMbTRHdUZOelRLemlteHRubmlSYUJoQnlIX1AtaVBZbG1BMHo0ZnZNTlNRY3ZhdE9Hc2JtbUd2X0ZKMmRZOVpxQWlCZjRncGo4ZlpJOXhvUVZ5TFFteVJyc2VXRXl5WWREeEVsMGYtWEJDLWh5SnYtWG1rUE0?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU1QeW0zWUs5ay1yNnJtcGY5bWxZZmtYRl9Ua0VtTHZNM2d5VkhvR3FWNzFnYkpJdi1XN3ZNbE1kRklhRzEzenk2cTllbEljallDcGpPdGp6bkh4cjVSOUU2bkY3SDBOY3FVclg0Z1NiSlFVMEtUYnFWZC1oRXY4cExibU9IcnQ2eXNZUGdMWGRxdFpxcG1xR1N1V3NkdHZoQWw4UktIeVUzMnNxbGdXR2tYV3NNS3F4ZEdpenlDbw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "London sports groups see big opportunities in planned $80M community centre - CBC",
+      "desc": "London sports groups see big opportunities in planned $80M community centre &nbsp;&nbsp; CBC",
+      "date": "2026-11-27T10:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU1QeW0zWUs5ay1yNnJtcGY5bWxZZmtYRl9Ua0VtTHZNM2d5VkhvR3FWNzFnYkpJdi1XN3ZNbE1kRklhRzEzenk2cTllbEljallDcGpPdGp6bkh4cjVSOUU2bkY3SDBOY3FVclg0Z1NiSlFVMEtUYnFWZC1oRXY4cExibU9IcnQ2eXNZUGdMWGRxdFpxcG1xR1N1V3NkdHZoQWw4UktIeVUzMnNxbGdXR2tYV3NNS3F4ZEdpenlDbw?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMktUVnV3UUNpVEZXMk4waXVUNGNKLUNWbmplUUR4OF80YUZTS0QzcmRWZmtCR09MZ28tNGowSm5lT044ZHZOYkFEVWI1Vnpkay15allINFpZSWNUSkdkTElOMjhXNlY1enAxdHhVeFQ5ekxOamJqVFB6ZndUd2xKaTllYUp4SF9jUWtFV3FiUk92aFBzS2RkYzl2UQ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1542,16 +1702,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2lTeUZ0RmlWLWFmSU5laEFkTmR1NEo4SVZDaTRJZTc0NTlSdGZtVFo1ZHctR0wxSUN0MkM3RlNkNVRzN1V0Sl82RHVXOFRVTlB5dmNHWThzcHZCdVlRS2xJZ0VycVNJNXdqMzBjdnFxa2ljZ2JKeVhWYmItSzhvcTJqczg0ZVRFTXhsV0s2bGptWWp3RU9OYmZKanNOMmY3aHhnbVFBamJzempKRnBLbzEtdHRtMHVF?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Brief Physical Education Module Associated With Improved Adolescent Fitness and Self-Concept - Bioengineer.org",
-      "desc": "Brief Physical Education Module Associated With Improved Adolescent Fitness and Self-Concept &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-27T08:01:24+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb2lTeUZ0RmlWLWFmSU5laEFkTmR1NEo4SVZDaTRJZTc0NTlSdGZtVFo1ZHctR0wxSUN0MkM3RlNkNVRzN1V0Sl82RHVXOFRVTlB5dmNHWThzcHZCdVlRS2xJZ0VycVNJNXdqMzBjdnFxa2ljZ2JKeVhWYmItSzhvcTJqczg0ZVRFTXhsV0s2bGptWWp3RU9OYmZKanNOMmY3aHhnbVFBamJzempKRnBLbzEtdHRtMHVF?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWkt0TzVnbjRvVUk1Qm5wWXFjT084aEp6ZC00ZF9fbW9NdWNObFJwNnZYN0haejFndUdVVVdzTmpxeUhLZWl3VEVZalJSdXEtTFhFQWNGR2ZEUHNfcGs0S3FtakFxX0hXOEpLdFROSzNaLUh3ZUtHTnVTZFU3YkE0ZmR3eWZoRXNmVndHR1E0T2w5Qi1BaF9acFBaV2hXLXF1SDlPQ1ozYk1GODF6VUE?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1572,14 +1722,14 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80akNGSnBMekhvTTNSazd5bEFZRm5pUzZsZF9US082VnhsUnJKbmgyT1BvZFoxa0I0UHJRb25HSHNfV1lqTjl5ajB5QWJLdXFuN2pUb1JOTUNQNm1WV01mTVRYdnlwUDQ?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kRUVMcUJrVmZCNUk1VXB2NUpfamtjQkJFUm9qbXhqekhidnpBb3NMOENyN2xxcjVTUE1LV1g0NndSa0JTdlQwU1J0QzFiMW9xejBLSDhHSXFhNmZIMV9XRjh1STlNdzJfNXozZlFSTnAta1BXdldj?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhM010RmJWMF9uSk1ncDQxalZHYkZLQVQ5R1RSNm1icExlUDJIMENMTzFIeEk5c1Uxb3F2N2otTGlIcUVvT3pXdHU1S1NBYmNYclY3NEtFdTdUODJIaERz?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
-      "title": "Washington, D.C. - Sports, Recreation, Parks - Britannica",
-      "desc": "Washington, D.C. - Sports, Recreation, Parks &nbsp;&nbsp; Britannica",
+      "title": "Walter Alston | Los Angeles Dodgers, Hall of Fame, Manager - Britannica",
+      "desc": "Walter Alston | Los Angeles Dodgers, Hall of Fame, Manager &nbsp;&nbsp; Britannica",
       "date": "2026-11-27T08:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kRUVMcUJrVmZCNUk1VXB2NUpfamtjQkJFUm9qbXhqekhidnpBb3NMOENyN2xxcjVTUE1LV1g0NndSa0JTdlQwU1J0QzFiMW9xejBLSDhHSXFhNmZIMV9XRjh1STlNdzJfNXozZlFSTnAta1BXdldj?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhM010RmJWMF9uSk1ncDQxalZHYkZLQVQ5R1RSNm1icExlUDJIMENMTzFIeEk5c1Uxb3F2N2otTGlIcUVvT3pXdHU1S1NBYmNYclY3NEtFdTdUODJIaERz?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXgwaTZOMXd3MlZDREJMZkNEVUlmZTVTWVFfMmN4cVpaSkZVSU9kQU5fZ0VCendGVEhwckNiRC1Pb3dmY0xUUUk4R3NZZXAwTEM1QUZlVXVyeDR2anQ5RUdfR2F0amVWX0JJQjgwUmF3WXl6TWNhbFJkQkhka3ZfRXZKajRISS1HWTc4?oc=5",
@@ -1612,6 +1762,16 @@
       "url": "https://yle.fi/a/74-20259185?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZkRnNTFNRkU0VkpaSG4xOGNZa0xhNlNOYlpSemZ4VHFRNVJKSzFRLWJyUHZrVjhZQmU4NGxEWGs5UUkyQ3VaS1dIWVZyVVA3MlBpTjM0UTZSdTB0SXFFc2xrSjFaMzAzMHRaRHFTZURkQnJy?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Pekka Lundmark ja Ilkka Paananen löivät 3,5 miljoonaa lupaavien nuorten tekoäly-yhtiöön - Tivi",
+      "desc": "Pekka Lundmark ja Ilkka Paananen löivät 3,5 miljoonaa lupaavien nuorten tekoäly-yhtiöön &nbsp;&nbsp; Tivi",
+      "date": "2026-11-27T07:03:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZkRnNTFNRkU0VkpaSG4xOGNZa0xhNlNOYlpSemZ4VHFRNVJKSzFRLWJyUHZrVjhZQmU4NGxEWGs5UUkyQ3VaS1dIWVZyVVA3MlBpTjM0UTZSdTB0SXFFc2xrSjFaMzAzMHRaRHFTZURkQnJy?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVVLNUkxdkxRSUE0b1lES0VDYklzWXVMZTJnYXUzNWd5VzZKWWdxQnFaZjFqWXdFdnd6b0N5bVZONjlIX2xGRko0V3hWMmoteng5TEpZYklqU1I1OEhrWnlyeWRqSUF6RnRkek5lU0VycGJvT1UtNzVqekFsM0pDemFfV1lzd2tCbmlMOWYtSmEtUnZhZnZzVno1UFdjX0JWS0dURm56MnplSk9FYlZRbzNaQQ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1630,16 +1790,6 @@
       "date": "2026-11-27T06:13:12+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OcjFIa0RRdHU3cWZMNkVnTGxYVnlHOUJpbWwxRXZrWjBIUGw5Qk9Qb2dhclhZbkRRNUQyOHY0dzNVWDhGVmtyZTB0b0ZDZHJkWTFNWDhHbw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWThsQ0VhWThObHVYbUdpdXRxNXdtMlVrNWNYcUIyQjVnWC02MlZQeWN1VE81ZkVLcmdYTUJiZy1ROTMtc1A1VG9kM2JnWlZRajdRVEZKRUphN05wOGZLb3dycWVFT3FnUDNMb3lTRWIwVjVESjEzdzN2X1JQU1BhZnZHOA?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Voiko tiedettä julkaista ilman tekoälyä? - Lääkärilehti",
-      "desc": "Voiko tiedettä julkaista ilman tekoälyä? &nbsp;&nbsp; Lääkärilehti",
-      "date": "2026-11-27T06:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWThsQ0VhWThObHVYbUdpdXRxNXdtMlVrNWNYcUIyQjVnWC02MlZQeWN1VE81ZkVLcmdYTUJiZy1ROTMtc1A1VG9kM2JnWlZRajdRVEZKRUphN05wOGZLb3dycWVFT3FnUDNMb3lTRWIwVjVESjEzdzN2X1JQU1BhZnZHOA?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VcUJkUWFRYWM1dkhtanJ4OHZzQ25jQUdlaDBoNGFpT3FFYTduZlVTTEExWjJpWl92SERudEVoTUljc1JKWHR4dmk1enJpUFdCdDVtUGNTRko3eExZQndzRU9MaE4zZXBSdmtLc0N0QXdabVUw?oc=5",
@@ -1682,16 +1832,6 @@
       "url": "https://yle.fi/a/74-20258942?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjNZbzNfcXVBUFdmMkVWS2hSSFZqQklTYi1JR2lZNXVhX0JtT2M4dHdIWVlwSWE3VGtvT29EV2I4V29KUmVqZmtuZms4YnlXcmpVbkVDRTcwbHo3cXBLSHdpS3V5RWllLUw2VDRSelR6X3F0YkxZQXIzS0w2NzBldmVKaUd3bklNb2xLS1B1cWVsS01sT3pmcW93?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Study Traces Five Decades of Adult Physical Activity in United States - Bioengineer.org",
-      "desc": "Study Traces Five Decades of Adult Physical Activity in United States &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-26T17:41:33+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUjNZbzNfcXVBUFdmMkVWS2hSSFZqQklTYi1JR2lZNXVhX0JtT2M4dHdIWVlwSWE3VGtvT29EV2I4V29KUmVqZmtuZms4YnlXcmpVbkVDRTcwbHo3cXBLSHdpS3V5RWllLUw2VDRSelR6X3F0YkxZQXIzS0w2NzBldmVKaUd3bklNb2xLS1B1cWVsS01sT3pmcW93?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/26/liikuntapalvelujen-hintoihin-esitetaan-korotuksia-vuodelle-2027",
       "cat": "Päätöksenteko",
       "icon": "🏛️",
@@ -1702,16 +1842,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/26/liikuntapalvelujen-hintoihin-esitetaan-korotuksia-vuodelle-2027"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjlNaXN1dnNIb3d3Y2xXeG5NVEVZSTVJYVVXdXdkMFpmSzI4LTExMEFOT3kzODdWRWNNWUpyNmkzR3ZxdEVJbW9lS3pHdUpJY0pXaWNqVU5GRXI5U3lwYk5oa0V1eEI2c2o2MEtsX2l2Vmd1RXNqLVlqS1EwSHBoX3JGeUc1Z0gyd0xjSkl4ZGF0bDhnLTluWC1kTDRadUhVekxvVFlqVmphUnNCNHZfZ19ieW5mUTU1NmRncjRXZkM1Zw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Community Study Identifies Multilevel Factors Shaping Older Adults Baduanjin Exercise Participation - Bioengineer.org",
-      "desc": "Community Study Identifies Multilevel Factors Shaping Older Adults Baduanjin Exercise Participation &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-26T16:36:11+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjlNaXN1dnNIb3d3Y2xXeG5NVEVZSTVJYVVXdXdkMFpmSzI4LTExMEFOT3kzODdWRWNNWUpyNmkzR3ZxdEVJbW9lS3pHdUpJY0pXaWNqVU5GRXI5U3lwYk5oa0V1eEI2c2o2MEtsX2l2Vmd1RXNqLVlqS1EwSHBoX3JGeUc1Z0gyd0xjSkl4ZGF0bDhnLTluWC1kTDRadUhVekxvVFlqVmphUnNCNHZfZ19ieW5mUTU1NmRncjRXZkM1Zw?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MemRzZVQwejVkNXh0QWhJMUt5bmZzZTI2ZFRWX0c1ODc3WkQ0X29QdE5SdGdkTXJIMTJrOFVfdkVGcmVVUHFpc055cXhQYXljRDZOdFRFaWtWdWNkNVJR?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1720,16 +1850,6 @@
       "date": "2026-11-26T16:28:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MemRzZVQwejVkNXh0QWhJMUt5bmZzZTI2ZFRWX0c1ODc3WkQ0X29QdE5SdGdkTXJIMTJrOFVfdkVGcmVVUHFpc055cXhQYXljRDZOdFRFaWtWdWNkNVJR?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2J2ejZoS1dSOXdtVmpOZWw5b3N1NjZkLWJTVkRpWDR4eGdOS05uLW94RjVDUXJkLW1Qd2h2dk1iQnpvdUI2MVl6YjNwTEZYZDhBdnNic1h4UVk1UGR4c3pubWV2MjhWRUJpOVBJT0s4RHRFWjJCVmgwMmF5VkJOc0QzLWN2UVAxQ2E0T1B6M0w3c3EyM1RxaklGRG9kbkdXMzdCZmdFaE9QRDdzdkE?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Combined Exercise Training Optimizes Balance in Residential Care, Meta-Analysis Shows - Bioengineer.org",
-      "desc": "Combined Exercise Training Optimizes Balance in Residential Care, Meta-Analysis Shows &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-26T16:17:13+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2J2ejZoS1dSOXdtVmpOZWw5b3N1NjZkLWJTVkRpWDR4eGdOS05uLW94RjVDUXJkLW1Qd2h2dk1iQnpvdUI2MVl6YjNwTEZYZDhBdnNic1h4UVk1UGR4c3pubWV2MjhWRUJpOVBJT0s4RHRFWjJCVmgwMmF5VkJOc0QzLWN2UVAxQ2E0T1B6M0w3c3EyM1RxaklGRG9kbkdXMzdCZmdFaE9QRDdzdkE?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lRXdLRUs4dzBXNHNrMDhQU2loelBUbDZYN3NqYmc3enA4ckdnWWx4RnY0Q3lBNlBaZVExMmZZdDhic1VZUWNjZGZFQTBMQlY3T0tHd2NUSUtPM2hwYUVnUw?oc=5",
@@ -1780,6 +1900,16 @@
       "date": "2026-11-26T12:01:03+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/26/nyssen-linjastosuunnitelma-vuodelle-2028-valmistui-ratikka-laajenee-ja"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYkJTcWdMUGNPcVkzTFFNRDJqWDR2NXhuaGoxaFZiNTdUWTc0TzdGdnRVb3gzTnNwQk5fLTRabXZXWTVWNTVqSWlpeDdzUGdKekowb0VWdHJ2WXBwaktabGZhemY1LWxENzRFcnhfQlB0T25LZ2dxTGMyTHYyZURtRnpuazdsLXdWYjM3REFsak00aXlGOXJrdlkwR0JLMkV4a2V0eFoyS0w4QVlUSE1PSkpnQU1ZdFhRMENyQllnclJnOUdSRDE2d0Jvcm5DWG9zWEh6c0l6QktBZi1CWHN6OEh5aVA?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "SRV starts construction of the first phase of the Kokonniemi Sports Centre new construction project – new ice arena to open in Porvoo in autumn 2028 - Cision News",
+      "desc": "SRV starts construction of the first phase of the Kokonniemi Sports Centre new construction project – new ice arena to open in Porvoo in autumn 2028 &nbsp;&nbsp; Cision News",
+      "date": "2026-11-26T12:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYkJTcWdMUGNPcVkzTFFNRDJqWDR2NXhuaGoxaFZiNTdUWTc0TzdGdnRVb3gzTnNwQk5fLTRabXZXWTVWNTVqSWlpeDdzUGdKekowb0VWdHJ2WXBwaktabGZhemY1LWxENzRFcnhfQlB0T25LZ2dxTGMyTHYyZURtRnpuazdsLXdWYjM3REFsak00aXlGOXJrdlkwR0JLMkV4a2V0eFoyS0w4QVlUSE1PSkpnQU1ZdFhRMENyQllnclJnOUdSRDE2d0Jvcm5DWG9zWEh6c0l6QktBZi1CWHN6OEh5aVA?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkhmRmdOektPcE9GaFVuS2RnTTFlSVh4ZERla1VsTThuLXVNd3lMRnE1bDNZUGh5LW9WRkh5WUNRX2pLajFKN2pQVTRjOGcya2ptYlVoRzVTTG92VFhyakh3ckJaV3I2UVcxaGE3TUxDMnY5aXNCcjZ3Rm9IZnVXb3dkMy1PbjRTcGxsTFBfWnN4bVJjeUxJVDd4Zk8tZ2hD?oc=5",
@@ -1842,16 +1972,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/26/yhdeksan-kunnan-yhteisesti-hankkimat-ict-palvelut-kayttoon-tampereen"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYVJwOG5tb0dfcE9Cdm42WHczUXVfdlRoQ0JtaEZUdU5laWE5VmxjcEFqZGMtQ09QcWhhdGxmZ2Q3NnJ3Q2VjNl9pNmJuTjM5TnFydzdMT3pkdF9WcjFWcndpRFBrYTZGOFU1V3k0M1VZRlkwRXpaMUVjeVF5RzBhdkNFQXFiLWVsbDRVX1ByOEdacHhVNkllSWlMN0wxRnEtTzlSbHZkSXJ0M2l0LXREd2pwNjZmZ3pLVXNfRW1ES0JtSkxqdldrbHdaa2N5bHBKWWlUQVhlZzlqRHRxYjd6ektPdHdXbHk2aEZvT0RaUXRHMENLMF9tNlMtSWVFaEZYSGV6UlNDRVllVDhH?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Tekoäly muuttaa oppimista ja työelämää – mediakasvatuksen asiantuntijat keskustelevat seminaarissa tulevaisuuden osaamisesta - ePressi",
-      "desc": "Tekoäly muuttaa oppimista ja työelämää – mediakasvatuksen asiantuntijat keskustelevat seminaarissa tulevaisuuden osaamisesta &nbsp;&nbsp; ePressi",
-      "date": "2026-11-26T05:46:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYVJwOG5tb0dfcE9Cdm42WHczUXVfdlRoQ0JtaEZUdU5laWE5VmxjcEFqZGMtQ09QcWhhdGxmZ2Q3NnJ3Q2VjNl9pNmJuTjM5TnFydzdMT3pkdF9WcjFWcndpRFBrYTZGOFU1V3k0M1VZRlkwRXpaMUVjeVF5RzBhdkNFQXFiLWVsbDRVX1ByOEdacHhVNkllSWlMN0wxRnEtTzlSbHZkSXJ0M2l0LXREd2pwNjZmZ3pLVXNfRW1ES0JtSkxqdldrbHdaa2N5bHBKWWlUQVhlZzlqRHRxYjd6ektPdHdXbHk2aEZvT0RaUXRHMENLMF9tNlMtSWVFaEZYSGV6UlNDRVllVDhH?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHVzWF8xQnJ2eDFQSlZKbjdYYWJNN1JpR1M5ZG5pWTgyMXFUazhPOU4wUmhLZEFTWHo4M1BCdWlzME5lM1VDa01SR2J4bUJsQXUydTdzZXdJZjFfby1hQkJ0blV6QTREZW1lU0M4WVVFVEFvZk43YVhzdGNpVkpoTzlrSXNCb0Ntek9xTW92eHJBYWJleHpabkl6WXA1TGtwZlltOTByTklKVzRpempRLWczTmRPOFpOOHc?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1860,6 +1980,16 @@
       "date": "2026-11-26T05:00:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHVzWF8xQnJ2eDFQSlZKbjdYYWJNN1JpR1M5ZG5pWTgyMXFUazhPOU4wUmhLZEFTWHo4M1BCdWlzME5lM1VDa01SR2J4bUJsQXUydTdzZXdJZjFfby1hQkJ0blV6QTREZW1lU0M4WVVFVEFvZk43YVhzdGNpVkpoTzlrSXNCb0Ntek9xTW92eHJBYWJleHpabkl6WXA1TGtwZlltOTByTklKVzRpempRLWczTmRPOFpOOHc?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOX2JzTnZFZWJ1c2U0SFVubnFzNUs5V1JfZmw4ZmEtcUlXNmJaMFJSQkRsQVZmWURFRS1GSnJraHkxVW5CclFSa2J6Rlp2ZnU0TTlBcHNZQ3pSeUV0V21OQ3BacFk5a2RUSVNTaFMyVWJLSkVjYTRvYk9CTFd5OEw1cXNtd1c1ZGFKOTlFUUl0NlppRW5BNS1pYUp1WkRXaHVrMWhMYUJmYjlSSjU4eUR6NVRpX1RGSEhsdDhJR2MwYkkzNTdFMC1NRG1UUmVZWjN4VHhKZGRma25ud1lHYXFyb0w1OGdBLUwtaVBiX3U3WFFfMWM1ZzBaTWE5S3JPSmNJY2xoZ0M3NEtQVEljdndlcUNzOA?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Miten tekoäly voi tukea aktiivista ajattelua ja oppimista? Suomen Akatemialta miljoonarahoitus Jyväskylän yliopistoon - STT Info",
+      "desc": "Miten tekoäly voi tukea aktiivista ajattelua ja oppimista? Suomen Akatemialta miljoonarahoitus Jyväskylän yliopistoon &nbsp;&nbsp; STT Info",
+      "date": "2026-11-26T04:50:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOX2JzTnZFZWJ1c2U0SFVubnFzNUs5V1JfZmw4ZmEtcUlXNmJaMFJSQkRsQVZmWURFRS1GSnJraHkxVW5CclFSa2J6Rlp2ZnU0TTlBcHNZQ3pSeUV0V21OQ3BacFk5a2RUSVNTaFMyVWJLSkVjYTRvYk9CTFd5OEw1cXNtd1c1ZGFKOTlFUUl0NlppRW5BNS1pYUp1WkRXaHVrMWhMYUJmYjlSSjU4eUR6NVRpX1RGSEhsdDhJR2MwYkkzNTdFMC1NRG1UUmVZWjN4VHhKZGRma25ud1lHYXFyb0w1OGdBLUwtaVBiX3U3WFFfMWM1ZzBaTWE5S3JPSmNJY2xoZ0M3NEtQVEljdndlcUNzOA?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzVZbHZwRDRsczFHVFQ3a1hNNk5BQkJGZnFweXpfaGFZekYySkM5U0xRRGR6Y2xvTTRkcDJPVkpsWXlnSjlXS1hWM3hyUjczS25LdGFhS3E5WFgzTm0zOHhJZ0YxWG9GcmVmVDJfZ2gwS3Iza2JYdjJKUm9pMkdaTFNodERjOW1vX2gxR2ozX1dTNGtkNXJrZFMxLXl6TDEyaWlPN29jM29BSG45MEduNmZSYnhTeW1Yb2lZYUZn?oc=5",
@@ -1872,6 +2002,16 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzVZbHZwRDRsczFHVFQ3a1hNNk5BQkJGZnFweXpfaGFZekYySkM5U0xRRGR6Y2xvTTRkcDJPVkpsWXlnSjlXS1hWM3hyUjczS25LdGFhS3E5WFgzTm0zOHhJZ0YxWG9GcmVmVDJfZ2gwS3Iza2JYdjJKUm9pMkdaTFNodERjOW1vX2gxR2ozX1dTNGtkNXJrZFMxLXl6TDEyaWlPN29jM29BSG45MEduNmZSYnhTeW1Yb2lZYUZn?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3A4ZV81NWMyeFJnM29taVQ2NjNiZXJqQ1ZkODV3emRJQ1FJVk0zVmEzcTdrTUFIcWJSZG5PRHZ2ZmtTLTRSOWh5bVFzcWpFTno2YmtsZ3lPbjJpNG1NWmNPWjA3MW1peXlFdUFFb1ppRjBvaHJ1bnJhVS1JeGVsUTVoSEhTOS02cmhSNnI4M0ZZdEZFdVo5UGlKR2JSbzN5bVdfZjJXeFo?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Latino Back Pain Study Finds Physical Activity Links Are Entirely Individualized - Bioengineer.org",
+      "desc": "Latino Back Pain Study Finds Physical Activity Links Are Entirely Individualized &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-11-26T02:04:32+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3A4ZV81NWMyeFJnM29taVQ2NjNiZXJqQ1ZkODV3emRJQ1FJVk0zVmEzcTdrTUFIcWJSZG5PRHZ2ZmtTLTRSOWh5bVFzcWpFTno2YmtsZ3lPbjJpNG1NWmNPWjA3MW1peXlFdUFFb1ppRjBvaHJ1bnJhVS1JeGVsUTVoSEhTOS02cmhSNnI4M0ZZdEZFdVo5UGlKR2JSbzN5bVdfZjJXeFo?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcG5IM1FfdXdKeEN2VHVjS3hKU1FIczZpZ0dFR0pLb2hPT2MtZHdaN3RXNWlsMVplMmJ0UGhyZTI1aEsyTGx6czZTdGVPcGpkLWRrQjZ2aTU5RE1rejUtWVhjQWk4bVo3VWhmbjk5X3JoYUgwemJxcEVxM21JODBrM18wdjZZbHBObjhnaWJn?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1882,6 +2022,16 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcG5IM1FfdXdKeEN2VHVjS3hKU1FIczZpZ0dFR0pLb2hPT2MtZHdaN3RXNWlsMVplMmJ0UGhyZTI1aEsyTGx6czZTdGVPcGpkLWRrQjZ2aTU5RE1rejUtWVhjQWk4bVo3VWhmbjk5X3JoYUgwemJxcEVxM21JODBrM18wdjZZbHBObjhnaWJn?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0VKWTBKM2xCOHBzdEl5OTRGWGRybUEyWGlxSWhfWUljNkQ3QkVzUFoyQUxBVk56RW5hNWVjVm5Xak9CaUh3NWJPejgwQy1obS1zSVlrUWVnTzVST2JCNTlaV2lJZ3l4VXUzMmwyVTB6Y1UtTWRrNmZiYkRJQ3RyUWF2NmxwNHJQYzk0?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Sport, recreation stakeholders call for more funding as budget public hearing drags on - Calgary Herald",
+      "desc": "Sport, recreation stakeholders call for more funding as budget public hearing drags on &nbsp;&nbsp; Calgary Herald",
+      "date": "2026-11-25T22:12:58+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0VKWTBKM2xCOHBzdEl5OTRGWGRybUEyWGlxSWhfWUljNkQ3QkVzUFoyQUxBVk56RW5hNWVjVm5Xak9CaUh3NWJPejgwQy1obS1zSVlrUWVnTzVST2JCNTlaV2lJZ3l4VXUzMmwyVTB6Y1UtTWRrNmZiYkRJQ3RyUWF2NmxwNHJQYzk0?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ERkZfRHZYMnM2VkRiV2NHR0lfdmltVnlFNGdWRlFiWGJnTTNzQVMwYTFSbG4xQmxHQmhZV0ZjTkNodw?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1890,6 +2040,16 @@
       "date": "2026-11-25T20:19:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ERkZfRHZYMnM2VkRiV2NHR0lfdmltVnlFNGdWRlFiWGJnTTNzQVMwYTFSbG4xQmxHQmhZV0ZjTkNodw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTVzRUU5NE40akd1Z3lGXy1MNGllSVpISXQ5Q2JUalExZWItMC1MQ1Q0VlpTcGVtM0lQTDFEVnV2dFRoLUV3LUFTallBNXNBV2w2VHQyaVdwdTFDcGRxU1JHTXROb1A3UzM2cUJzMHdwZFR5dkhRbWpOLXo5TU1GY043SmdBamU4YkRPSWQyc1IwYVlWWHdrZnVpczJqZWVQUEtYZEJxVEI0blhzTUZJOWw4QVM?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Exercise Interventions Show Modest Mental Health Benefits for China’s Left-Behind Children - Bioengineer.org",
+      "desc": "Exercise Interventions Show Modest Mental Health Benefits for China’s Left-Behind Children &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-11-25T19:56:57+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTVzRUU5NE40akd1Z3lGXy1MNGllSVpISXQ5Q2JUalExZWItMC1MQ1Q0VlpTcGVtM0lQTDFEVnV2dFRoLUV3LUFTallBNXNBV2w2VHQyaVdwdTFDcGRxU1JHTXROb1A3UzM2cUJzMHdwZFR5dkhRbWpOLXo5TU1GY043SmdBamU4YkRPSWQyc1IwYVlWWHdrZnVpczJqZWVQUEtYZEJxVEI0blhzTUZJOWw4QVM?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFZQW0zOUM3ZVhtZy1HVEZmbXBSdlFubi1OYWFjSktBMEdlaks0NU84UmJaSTlyMF9tZkU0dERkdURhTzN2VVd0RkFhem15Q21POEpacUllc3p2cnZpRjdMRzV4ell1WGx0enhHc29IaVdHNE9hWjFoRDczY1l6ckwzLUJ0WFp2aGx1SGJOTkpycVRReVN0YVA5c2ZDMGxT?oc=5",
@@ -1982,6 +2142,26 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmQtUGFlTGZnSXZmOWJtTVpoaUdWTkRyNDNrSlU5SXh3TWVMUk9XRGUyOUVOYjlmV19Oelc3VmVNVER2eHhHckJ2Rnh6MXByTGdUbm1YMlMtcUQ4T24xM2luVEZKZzQ5NUl1SFlZUmRxWng2X3ZKRlU0bHdsLWtXZ0xHaEtpOEo0T010bklVeUU4NjM5ZFVFZUtKWQ?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZV9XZTYtOHFaaUlveFdtc1VZNi1hSTRLR2FiY3ZtX2dMcEpicXNSQTloZ1NISjhPN0pqMnRqWTBzbkNMd3FJNURXbHlEaWJ3ZGcyb1pqeVZVbTZjelIzckkzSl9sX3FGTTE3ZFNyNkdXMW9NVDU5Z3hn?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Suomalaistähden firmassa tapahtuu jotain outoa – Valtava määrä maksuhäiriöitä - Iltalehti",
+      "desc": "Suomalaistähden firmassa tapahtuu jotain outoa – Valtava määrä maksuhäiriöitä &nbsp;&nbsp; Iltalehti",
+      "date": "2026-11-25T04:04:38+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZV9XZTYtOHFaaUlveFdtc1VZNi1hSTRLR2FiY3ZtX2dMcEpicXNSQTloZ1NISjhPN0pqMnRqWTBzbkNMd3FJNURXbHlEaWJ3ZGcyb1pqeVZVbTZjelIzckkzSl9sX3FGTTE3ZFNyNkdXMW9NVDU5Z3hn?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTAtWnVUMV9MS2pnNDhTYkpMOWVwMVlQT3l3VlE1cEdYTG5TZkdIOVdqWWFVVUIzY2JOOVpFdWl2SnZOOXV1VFR1UlpDQjNPRFF3Z254LVo0Y2RMS3c1R0h6enh5TjRzbmd5OUptTWxIYjIwWXNTckNJNkN4Zm1nVHZxLTYzWHpTN01FU0N0MjVTcGlvVVQySVJVdU9MS2JKeVM5MTV5bDE?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Developer seeks TIF incentives as $6 million youth sports hub targets downtown Alton - The Business Journals",
+      "desc": "Developer seeks TIF incentives as $6 million youth sports hub targets downtown Alton &nbsp;&nbsp; The Business Journals",
+      "date": "2026-11-24T21:15:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQTAtWnVUMV9MS2pnNDhTYkpMOWVwMVlQT3l3VlE1cEdYTG5TZkdIOVdqWWFVVUIzY2JOOVpFdWl2SnZOOXV1VFR1UlpDQjNPRFF3Z254LVo0Y2RMS3c1R0h6enh5TjRzbmd5OUptTWxIYjIwWXNTckNJNkN4Zm1nVHZxLTYzWHpTN01FU0N0MjVTcGlvVVQySVJVdU9MS2JKeVM5MTV5bDE?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmJLS1JTMkJjVVVKeEo1ZHgzS09kN1Q3b3pTc2IwVUdld1VQTEREQUJjb29uODdnTXVBNkFmekRJVVFINXNOZXB2eS1uQjAwVzJwX0dDSUtWa3NIaEtuT25UcE5qUk1MYmU2WUtGV0VSUlNNZFVwbFRDOFVvQVNNcGlEbDBHcHNVWm1ScUNkczd0dk00UDNz?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -2032,6 +2212,16 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/24/rantaperkiossa-muutoksia-kulkureitteihin-2711-pyorailyn-seudullinen"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVloa1BZQ3paUGtCMVE3blRzUDliTGtLLUQxZmxzeEJlY0NGUnN4WGljLXBJMGZXRkg5RVc3bFZvdjAtOG1waDlWYWlaZzE1YTZZYU9ZUlQwZ2xnaHlZNnRweUxrVVlmaFNCQUVpbkFSajc3OHRzMi1ISkJneHYtb294QmtjTkdocDVVc2JUWHF2a29rTXdjR2ozeFdzWDlP?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "They are studying the effects of physical activity on people with Parkinson's disease. - Universidad de Talca",
+      "desc": "They are studying the effects of physical activity on people with Parkinson's disease. &nbsp;&nbsp; Universidad de Talca",
+      "date": "2026-11-24T13:54:17+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVloa1BZQ3paUGtCMVE3blRzUDliTGtLLUQxZmxzeEJlY0NGUnN4WGljLXBJMGZXRkg5RVc3bFZvdjAtOG1waDlWYWlaZzE1YTZZYU9ZUlQwZ2xnaHlZNnRweUxrVVlmaFNCQUVpbkFSajc3OHRzMi1ISkJneHYtb294QmtjTkdocDVVc2JUWHF2a29rTXdjR2ozeFdzWDlP?oc=5"
+    },
+    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/24/mennyt-maailma-tampere-1900-luvun-alussa-nayttelyn-sisalto-on-nyt",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -2062,26 +2252,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RamJDT0FWaG1VVThWWjB3b2lsZHVzRGZWbzNhU2V3MWpWNkh2VzNKSWJCWXJ2YW01aUkzcVI1WjZkSGNzaFFaWmV3Wk1fc2lROG16SEFXTkU0THAtSUlrWDdPcTN2YUE?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QV3ZWN3hfR0JGVjg1eGx3bjM2UXlMQWtXVGh5UWpXU3E1Q1YyTU9tYmNTVHRhNzRvakxjLTV0aEc5dHcxd2g4U1NrUk0tTjF3V09rNVo2WXZpZzNHZWpacmNhbzlGdS03N0hHUVRtaGlCeEpxdWpNcjFtaWlMbkU?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "7 Ways Hosting the Olympics Impacts a City - Britannica",
-      "desc": "7 Ways Hosting the Olympics Impacts a City &nbsp;&nbsp; Britannica",
-      "date": "2026-11-24T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QV3ZWN3hfR0JGVjg1eGx3bjM2UXlMQWtXVGh5UWpXU3E1Q1YyTU9tYmNTVHRhNzRvakxjLTV0aEc5dHcxd2g4U1NrUk0tTjF3V09rNVo2WXZpZzNHZWpacmNhbzlGdS03N0hHUVRtaGlCeEpxdWpNcjFtaWlMbkU?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzFDdWxvS1N3Y1lMS3V2Y0ZBZnBTamxteVZMUU5YVXZfYkR5UGYzMGxTbml1Q0x1cWxKR0Q5eEp6VVZOa0g1RFJjdmdzMl9HN3pocWE5bTdsZFV2MjZGR3JVeDFLbkViTmpVbUdyQ05qU2tKREZTOTNxamV5OFNLY2M0UHZUbDhTNnZuU2JhWmRzazBZeHBmblM2OE5mZXBSWE9CcUVXRkNOUE5lLVRCRnhwZWlEcjhOTkl1RFk5d0ZpZE1IbjJJbWpxNENlSFEyM0VtN3NNejNqSHBEcjVBNjZWSHRlMjQ?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Ramsden Park Community Recreation Centre - City of Toronto",
-      "desc": "Ramsden Park Community Recreation Centre &nbsp;&nbsp; City of Toronto",
-      "date": "2026-11-24T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzFDdWxvS1N3Y1lMS3V2Y0ZBZnBTamxteVZMUU5YVXZfYkR5UGYzMGxTbml1Q0x1cWxKR0Q5eEp6VVZOa0g1RFJjdmdzMl9HN3pocWE5bTdsZFV2MjZGR3JVeDFLbkViTmpVbUdyQ05qU2tKREZTOTNxamV5OFNLY2M0UHZUbDhTNnZuU2JhWmRzazBZeHBmblM2OE5mZXBSWE9CcUVXRkNOUE5lLVRCRnhwZWlEcjhOTkl1RFk5d0ZpZE1IbjJJbWpxNENlSFEyM0VtN3NNejNqSHBEcjVBNjZWSHRlMjQ?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0TlV2Wi05X1NpRVFWY2tvTzdfbjJkcE85aHFmUUhFT0V3VjJ5MjdqdG9BT05OcDQyRlVaODZBMDF6bExBOHFQQkNUYktNM0RvV2VEaGh0eEFFUGxnbDJNdE5ndkNiZ0JiV0dPSG94Z0Fwcm4z?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -2090,6 +2260,16 @@
       "date": "2026-11-24T07:46:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0TlV2Wi05X1NpRVFWY2tvTzdfbjJkcE85aHFmUUhFT0V3VjJ5MjdqdG9BT05OcDQyRlVaODZBMDF6bExBOHFQQkNUYktNM0RvV2VEaGh0eEFFUGxnbDJNdE5ndkNiZ0JiV0dPSG94Z0Fwcm4z?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2t4N0NoMHRVMldoRGR2dGJQaUFLSGpOMnRqQmtwN3E4V3k0dE1ILUYtRjR1eUFIX215OHlRTmZRTEZHd0tXdWd6aHByd3FHWHlYcnhWTWJjSzRlZFk5emNrQVJ5Q243bE93RGprc25vbnRNd0d5Q2FrMG9FcGs5eFY3SXZsbzFLbEczaWFNV0ZQbldpT0VjQjVXOGtuSXlmNjd3TzMxMWttOE5GandEOHNZNGxtbUdVU3NoZWxNMUVpelNXQllHY0RwWTBuMldZc3loa25TbFhpd1lLYWRKWE9sdUxjV01rMWVuZUtmOUhtczZrVDhJOUZzTkVsZlRBbDgyVHZZdw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Paterson Unveils $1.36 Million Little Larry Doby Field Renovation, Connecting Baseball History With New Generation - TAPinto",
+      "desc": "Paterson Unveils $1.36 Million Little Larry Doby Field Renovation, Connecting Baseball History With New Generation &nbsp;&nbsp; TAPinto",
+      "date": "2026-11-23T17:56:34+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ2t4N0NoMHRVMldoRGR2dGJQaUFLSGpOMnRqQmtwN3E4V3k0dE1ILUYtRjR1eUFIX215OHlRTmZRTEZHd0tXdWd6aHByd3FHWHlYcnhWTWJjSzRlZFk5emNrQVJ5Q243bE93RGprc25vbnRNd0d5Q2FrMG9FcGs5eFY3SXZsbzFLbEczaWFNV0ZQbldpT0VjQjVXOGtuSXlmNjd3TzMxMWttOE5GandEOHNZNGxtbUdVU3NoZWxNMUVpelNXQllHY0RwWTBuMldZc3loa25TbFhpd1lLYWRKWE9sdUxjV01rMWVuZUtmOUhtczZrVDhJOUZzTkVsZlRBbDgyVHZZdw?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/23/kanjonin-uuden-koulun-ja-paivakodin-rakentaminen-alkaa-kevaalla",
@@ -2142,34 +2322,14 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/23/pirkanmaalla-otettu-kayttoon-uusi-hyvinvointilahete-ikaantyneille"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tcmRsdjBHa2E2Vi1pNnN4VmJnbUdkN01UMHlKN3U4SEZDeXM1RlRQSDVEaWtSM1UwbkZRSE1BWnAwNDBqeWhzWU5tZ0JLUERLRzFaMXJqQTAwallhZGlFUVpzbzZXeEtLRTE2LXg4akZ3MEhtdjYzYmdaMS0?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHhkM1B6LVN0elk0Z05scXNWcEptWkxQdFVlb0FCOU04ekMzd0Vtazk3by03VGVtcEctbmU1b212MEZtV01ISFhNWi1RRWx2Qy1ELWNVM2I1RTBETjBlYm4xMkoyb2c0S19ubFpFMGJHQkUwQXNHLVRwWjNQWXg2bGR5ejJlai1wSWdVZmkyczEzY2dycUFTN0FzSFcxcVRmcDh6Xw?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
-      "title": "DarkSky Certified Outdoor Sports Lighting - DarkSky International",
-      "desc": "DarkSky Certified Outdoor Sports Lighting &nbsp;&nbsp; DarkSky International",
-      "date": "2026-11-22T18:16:09+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tcmRsdjBHa2E2Vi1pNnN4VmJnbUdkN01UMHlKN3U4SEZDeXM1RlRQSDVEaWtSM1UwbkZRSE1BWnAwNDBqeWhzWU5tZ0JLUERLRzFaMXJqQTAwallhZGlFUVpzbzZXeEtLRTE2LXg4akZ3MEhtdjYzYmdaMS0?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFlyWF8wN0tlNzdLZ0xKTDVvbGQwWVhxeEdsbURIdnVRZVFQVDVUNERSREtvSHg2RHJnTUhmU2drSndoelJMYlVza2V5OVp6cXdEa19UbE00RmphZVY4SzZtN0Zhd256OVZ1bkJMR0F3M3IxWTVGX25ublpYc1F3Ymd0TnotNWhJZDB4OWZQMUJscVZpYmRiS0djaE9HdktRbzBVSl82UkJTZ2hjelNCODRGdzVuRS1wSDZLNndR?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Screen Time in Childhood Is Linked to a Surprising Brain Benefit in Teens, 8-Year Study Finds - ScienceAlert",
-      "desc": "Screen Time in Childhood Is Linked to a Surprising Brain Benefit in Teens, 8-Year Study Finds &nbsp;&nbsp; ScienceAlert",
+      "title": "City of Gulf Shores announces change for Alabama Gulf Coast Sports Center - fox10tv.com",
+      "desc": "City of Gulf Shores announces change for Alabama Gulf Coast Sports Center &nbsp;&nbsp; fox10tv.com",
       "date": "2026-11-22T08:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFlyWF8wN0tlNzdLZ0xKTDVvbGQwWVhxeEdsbURIdnVRZVFQVDVUNERSREtvSHg2RHJnTUhmU2drSndoelJMYlVza2V5OVp6cXdEa19UbE00RmphZVY4SzZtN0Zhd256OVZ1bkJMR0F3M3IxWTVGX25ublpYc1F3Ymd0TnotNWhJZDB4OWZQMUJscVZpYmRiS0djaE9HdktRbzBVSl82UkJTZ2hjelNCODRGdzVuRS1wSDZLNndR?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUk4MGkyZTR5aWx2b2daQkdfT0NhYlhFUUxabERMcG9TaFdMRDFmNGVVNVdhYjN0bTlkOGIzQXZ2M1ViM0RNV042VTlMSGdJYnlJSEVZd1h4dFlReUtoV1VSVkR5OGJwVVUxQUExWDJFa3lJcF9wbzRNUlV2YkVCcXExSUh5WlJVeVJfY0FVOFpMTU11cnRWVVNUdDNnRnRDVU10Z015dXBFVlJrWG5IdA?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Adolescent Physical Activity Review Maps Eleven Psychological Mediators of Self-Injury - Bioengineer.org",
-      "desc": "Adolescent Physical Activity Review Maps Eleven Psychological Mediators of Self-Injury &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-21T23:13:59+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUk4MGkyZTR5aWx2b2daQkdfT0NhYlhFUUxabERMcG9TaFdMRDFmNGVVNVdhYjN0bTlkOGIzQXZ2M1ViM0RNV042VTlMSGdJYnlJSEVZd1h4dFlReUtoV1VSVkR5OGJwVVUxQUExWDJFa3lJcF9wbzRNUlV2YkVCcXExSUh5WlJVeVJfY0FVOFpMTU11cnRWVVNUdDNnRnRDVU10Z015dXBFVlJrWG5IdA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHhkM1B6LVN0elk0Z05scXNWcEptWkxQdFVlb0FCOU04ekMzd0Vtazk3by03VGVtcEctbmU1b212MEZtV01ISFhNWi1RRWx2Qy1ELWNVM2I1RTBETjBlYm4xMkoyb2c0S19ubFpFMGJHQkUwQXNHLVRwWjNQWXg2bGR5ejJlai1wSWdVZmkyczEzY2dycUFTN0FzSFcxcVRmcDh6Xw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVl91V0dzQ2plYXdtMWl6VExld0Yyc1JJVldOSTRsNm9OZzYwTURaVjUyV1NFamd1bU4yQTFZb2V0Z1FqenduX1U1VFJFWGkya3k5UExEV2paWW9jUC1WLVpXT1FtOHNyNWNKdUR6Vm9mTkM0Q1lwa2VrOUJHOEcyZ3dLTV92NjJEd2MzV0hmUzdidDk1YkdEM3JGa1FFdmFnbHQySzd2bGFTR2wtWEtNblNWZDJsMFE?oc=5",
@@ -2182,26 +2342,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVl91V0dzQ2plYXdtMWl6VExld0Yyc1JJVldOSTRsNm9OZzYwTURaVjUyV1NFamd1bU4yQTFZb2V0Z1FqenduX1U1VFJFWGkya3k5UExEV2paWW9jUC1WLVpXT1FtOHNyNWNKdUR6Vm9mTkM0Q1lwa2VrOUJHOEcyZ3dLTV92NjJEd2MzV0hmUzdidDk1YkdEM3JGa1FFdmFnbHQySzd2bGFTR2wtWEtNblNWZDJsMFE?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGt2c1lsNi1OUFFPQTJJQ2djZHVmNnhLSFFsU0doYmlaUXJXemJtY25fMDJ5OE84c0dnZU9yWTRlcWp2Zjd2b1k5RnNIazRGQy15c1ZpT2haUUpCb1oxWkMxRHFwSnJjbnNWQjNFZlJ6THEyeEM5U2t4UnZtT2tsTzNnMmdVUFJvSWdDSVlsRDk5bWtHa0MySHg2MTB3TG9xTFJ6Mkx4Y3JBX1VGSWk2YjczbXdzaUpM?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Exercise Interventions Improve Physical Function and Quality of Life in Frail Multimorbidity - Bioengineer.org",
-      "desc": "Exercise Interventions Improve Physical Function and Quality of Life in Frail Multimorbidity &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-20T22:22:45+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGt2c1lsNi1OUFFPQTJJQ2djZHVmNnhLSFFsU0doYmlaUXJXemJtY25fMDJ5OE84c0dnZU9yWTRlcWp2Zjd2b1k5RnNIazRGQy15c1ZpT2haUUpCb1oxWkMxRHFwSnJjbnNWQjNFZlJ6THEyeEM5U2t4UnZtT2tsTzNnMmdVUFJvSWdDSVlsRDk5bWtHa0MySHg2MTB3TG9xTFJ6Mkx4Y3JBX1VGSWk2YjczbXdzaUpM?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRk43Q1EweVBjTFItYnlHLTVhNzdVMTJoU1BhM3VVT2FtNEJYb2F6VlFyNVRLZTZkS1cyU2U4VEZINldwMjdtOWdQd3ZFeVh1Y1hua2c0b1I1NW5wNmNaWTZXVFRsNWcycDRhTTJfZTI4Z2cwYW93UURoM255dW1yRXV6UzNyZFBDbFHSAZoBQVVfeXFMTWZRaWZiYmU1Q3k5OGlGSVNrM3lyb3MyVkVVLWhjdjVCX0VIOXJpNWpHcTVzSmNCQmhFSTNzUThLS0UyY2JLWS1tTHk4Y1ItRnpBbldyS3VaYU90MWxnbmtLOUhFY0VGdW1XNThMcVpmNWNOQV94MFNobVhhSmdjaVdKRWlwbVRMVjdTai1uclExblhGNjFqbHMtZw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "'Exercise Snacks' Have Lasting Benefits for Blood Sugar, New Study Finds - University of Colorado Anschutz",
-      "desc": "'Exercise Snacks' Have Lasting Benefits for Blood Sugar, New Study Finds &nbsp;&nbsp; University of Colorado Anschutz",
-      "date": "2026-11-20T19:26:44+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRk43Q1EweVBjTFItYnlHLTVhNzdVMTJoU1BhM3VVT2FtNEJYb2F6VlFyNVRLZTZkS1cyU2U4VEZINldwMjdtOWdQd3ZFeVh1Y1hua2c0b1I1NW5wNmNaWTZXVFRsNWcycDRhTTJfZTI4Z2cwYW93UURoM255dW1yRXV6UzNyZFBDbFHSAZoBQVVfeXFMTWZRaWZiYmU1Q3k5OGlGSVNrM3lyb3MyVkVVLWhjdjVCX0VIOXJpNWpHcTVzSmNCQmhFSTNzUThLS0UyY2JLWS1tTHk4Y1ItRnpBbldyS3VaYU90MWxnbmtLOUhFY0VGdW1XNThMcVpmNWNOQV94MFNobVhhSmdjaVdKRWlwbVRMVjdTai1uclExblhGNjFqbHMtZw?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUZPTUhmd1lpOTJ1MHlFallLV2MtakVqUnBjWlBpcmF4RzUwYTlUREU5WDlaV05LODRPdW01N1h6RE1XNndvNnpoWS1BTHJTMGpoMllFVkVEdndiaWs2X1Nwc3Q4OUp3YWVpY3FuZ2FsOUx4b3pKdTIwRmNySDdFOWdQb0FkMFE0b1M1ZVhiV20zTXZXQlFTUGZqajZPLUhxc3k4X3oxQ0JTRDFPcE5tbVpLWXIxYzVtd3BFak1ob3FKSHE3YVpCcw?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2210,6 +2350,16 @@
       "date": "2026-11-20T17:42:51+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUZPTUhmd1lpOTJ1MHlFallLV2MtakVqUnBjWlBpcmF4RzUwYTlUREU5WDlaV05LODRPdW01N1h6RE1XNndvNnpoWS1BTHJTMGpoMllFVkVEdndiaWs2X1Nwc3Q4OUp3YWVpY3FuZ2FsOUx4b3pKdTIwRmNySDdFOWdQb0FkMFE0b1M1ZVhiV20zTXZXQlFTUGZqajZPLUhxc3k4X3oxQ0JTRDFPcE5tbVpLWXIxYzVtd3BFak1ob3FKSHE3YVpCcw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2d3d3BPdVU1bFRENFliNlY0aGtIRkszTXlDamJiRnhjZi14UF8zOFMyTE5RbGxOMGgyTlZqc2xZcG5ydDhWVTFFR003Snd1UUZfV1BaSDlGLU1xWEh5RVhuWXl1a3VMM09OUk9GdEpBS0lxc241VHNGN1M2N2o0ck56ZllCejJKNW92MjBuQjl1Y0p1Xy10aEFTb3ZoaGk5V1gw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "City of Richmond Introduces Official Name, Logo, and Website for RKY Sports Complex - WBONTV",
+      "desc": "City of Richmond Introduces Official Name, Logo, and Website for RKY Sports Complex &nbsp;&nbsp; WBONTV",
+      "date": "2026-11-20T16:21:22+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2d3d3BPdVU1bFRENFliNlY0aGtIRkszTXlDamJiRnhjZi14UF8zOFMyTE5RbGxOMGgyTlZqc2xZcG5ydDhWVTFFR003Snd1UUZfV1BaSDlGLU1xWEh5RVhuWXl1a3VMM09OUk9GdEpBS0lxc241VHNGN1M2N2o0ck56ZllCejJKNW92MjBuQjl1Y0p1Xy10aEFTb3ZoaGk5V1gw?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/11/20/kulttuuritalot-kutsuvat-joulun-elamyksiin-ja-yhteiseen-tekemiseen",
@@ -2232,34 +2382,14 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/11/20/tampere-palkitsi-vuoden-aikuisen-ja-hyvan-haltijan"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnNZc0h0RkQ5VmFXUjdMZnotR3lwUExHSW9VM2x3cTJDOE9JejdNR2Rfb2VBX2ZzZjA2TzVNbTNLTlB1SFBXTHRNQ3hwMmdmSFZNeW53MmdZd0JSUGZfZ2RRYjBWU1Y5LVk4Uld6eXU2SHdjQnJ3Mm1kY05YNFZVckJXUE0zMXgwNlRienItSzRWc1o2VXNtQW5PLUs3TmFwb3VsX1Nkek82aDZDSlcxRw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Swedish Three-Year-Olds Exceed Global Physical Activity Guidelines in Actigraphy Study - Bioengineer.org",
-      "desc": "Swedish Three-Year-Olds Exceed Global Physical Activity Guidelines in Actigraphy Study &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-20T13:11:38+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnNZc0h0RkQ5VmFXUjdMZnotR3lwUExHSW9VM2x3cTJDOE9JejdNR2Rfb2VBX2ZzZjA2TzVNbTNLTlB1SFBXTHRNQ3hwMmdmSFZNeW53MmdZd0JSUGZfZ2RRYjBWU1Y5LVk4Uld6eXU2SHdjQnJ3Mm1kY05YNFZVckJXUE0zMXgwNlRienItSzRWc1o2VXNtQW5PLUs3TmFwb3VsX1Nkek82aDZDSlcxRw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CTkRvdzVfVUxzTzh4c0ZsTXNSZHVEdzR0aGNtYm1vRnlDaVY0MXBnSXVPOXYzTE9fSzNXN3JxRm9YaDhBNDBPby1iQ1JSYS1QQk01ZG5Hel80RzdpLXUw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Social determinants of health, lifestyle factors, and artificial intelligence in cardiovascular risk stratification for systemic lupus erythematosus: a narrative review - Nature",
-      "desc": "Social determinants of health, lifestyle factors, and artificial intelligence in cardiovascular risk stratification for systemic lupus erythematosus: a narrative review &nbsp;&nbsp; Nature",
-      "date": "2026-11-20T09:44:16+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CTkRvdzVfVUxzTzh4c0ZsTXNSZHVEdzR0aGNtYm1vRnlDaVY0MXBnSXVPOXYzTE9fSzNXN3JxRm9YaDhBNDBPby1iQ1JSYS1QQk01ZG5Hel80RzdpLXUw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSHQyNW4zcDZvQ2h5SzgtR1RaZmdtU2NueUxFcFdDVGVqN2pQSGRSdGJuVmVwVWJMNXB3SDBNSkI1RDJtaDdpTWlVOXdMQ3l5a0hfMlRSTjQ2al9DNnlJbVBHZFU1YnlsREhqZ3JNdnFJNkZEbHk1czBNb01JRnhJZGRCb1hLRmR2cWNzcExLNDRPeTZCVU4zM0RkTERobnZxbVBjenVxOVBBOFAtXzlNNmxHaUQwcV9aWGpoZkd0QXlFVDdKakcxcXdTTWFRRHJGVS1TMjlPRHpQSEU?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONmVuQjd0cjZ3N0hHaF9yYk4tRUNndWkzdXIwQnlXVlF2RGdGM0Q0dGE1Z3JLZHVfYTFaOUFMV2YzNUkzeHJrYkpEN1FVbGNFVnc4VUFTaF8xOTNqRFdnUVNDQ1gxOUtEczZDczVaQVJzZmhpTTU3UFhBaVNvRWJ2QUhIeGVhVmlldDBlUTRvc2R5VnBRQzZBN2VBQnVoVWQ0clRJNV9IRWoyZWNtTUE1cDBJdTl6a29pdXozNWFuYlRMMVJpZm5SSDJtZ2M1QzYtYnBXVzJnVkZyMVdvU0RybktKdw?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
-      "title": "Tallahassee parks visionary Randy Trousdell dies at 89 - Tallahassee Democrat",
-      "desc": "Tallahassee parks visionary Randy Trousdell dies at 89 &nbsp;&nbsp; Tallahassee Democrat",
+      "title": "Traffic circulation plan on tap for city sports complex - The Transylvania Times",
+      "desc": "Traffic circulation plan on tap for city sports complex &nbsp;&nbsp; The Transylvania Times",
       "date": "2026-11-20T08:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSHQyNW4zcDZvQ2h5SzgtR1RaZmdtU2NueUxFcFdDVGVqN2pQSGRSdGJuVmVwVWJMNXB3SDBNSkI1RDJtaDdpTWlVOXdMQ3l5a0hfMlRSTjQ2al9DNnlJbVBHZFU1YnlsREhqZ3JNdnFJNkZEbHk1czBNb01JRnhJZGRCb1hLRmR2cWNzcExLNDRPeTZCVU4zM0RkTERobnZxbVBjenVxOVBBOFAtXzlNNmxHaUQwcV9aWGpoZkd0QXlFVDdKakcxcXdTTWFRRHJGVS1TMjlPRHpQSEU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONmVuQjd0cjZ3N0hHaF9yYk4tRUNndWkzdXIwQnlXVlF2RGdGM0Q0dGE1Z3JLZHVfYTFaOUFMV2YzNUkzeHJrYkpEN1FVbGNFVnc4VUFTaF8xOTNqRFdnUVNDQ1gxOUtEczZDczVaQVJzZmhpTTU3UFhBaVNvRWJ2QUhIeGVhVmlldDBlUTRvc2R5VnBRQzZBN2VBQnVoVWQ0clRJNV9IRWoyZWNtTUE1cDBJdTl6a29pdXozNWFuYlRMMVJpZm5SSDJtZ2M1QzYtYnBXVzJnVkZyMVdvU0RybktKdw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIVFBZek5iODV0Skp5N2RUSEJDOUlXRU1Fd1NzVU42aEJqckQyVDVybW1jWmRYTjRWVEo5Y2R2MTNET1VDWUJhMnZENm5ZU3VkamxjTWk1ZGpQcDJCYlZkNkVrdk5jWTR5TmpVbzVUQzF3X1V5Tlo5SFdR?oc=5",
@@ -2272,16 +2402,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIVFBZek5iODV0Skp5N2RUSEJDOUlXRU1Fd1NzVU42aEJqckQyVDVybW1jWmRYTjRWVEo5Y2R2MTNET1VDWUJhMnZENm5ZU3VkamxjTWk1ZGpQcDJCYlZkNkVrdk5jWTR5TmpVbzVUQzF3X1V5Tlo5SFdR?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUTJSckZmMVhmaEk1YjdYRDg3SkZmZFBjSWIwSndVNmNVSHdzTEVPTFFTLUdDSDNYM2dtQ21ieTJsTTk4V3NSaklpTS1faEthUDdmOVZ4LTlkWjI1aXkyTDZiUUo1ak1SaE1Rcm1jOA?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "For better mental health, how often you exercise may matter more than how hard - Science Daily",
-      "desc": "For better mental health, how often you exercise may matter more than how hard &nbsp;&nbsp; Science Daily",
-      "date": "2026-11-20T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUTJSckZmMVhmaEk1YjdYRDg3SkZmZFBjSWIwSndVNmNVSHdzTEVPTFFTLUdDSDNYM2dtQ21ieTJsTTk4V3NSaklpTS1faEthUDdmOVZ4LTlkWjI1aXkyTDZiUUo1ak1SaE1Rcm1jOA?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjVITFdUNXZfamJrWS00STl6OXJXeUF5b2tPN1dQRExkdU5RcjhuRTNFZ1k4WXlTQW1wcDgyME9sZy1ESEcxY1U3aGhlZllQMDZ6N3BES0FndkR6TFFfcGFyYTh4UFhNX3ptWW5sbWY4SFhEakFxbGpRajVhQ3pFYmYzb3N3b0JoSXFOOENlZ2toVzRPeHp2anJOaGl3QmRBQng0RHk3Y19rVmpiazhJ?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2292,24 +2412,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjVITFdUNXZfamJrWS00STl6OXJXeUF5b2tPN1dQRExkdU5RcjhuRTNFZ1k4WXlTQW1wcDgyME9sZy1ESEcxY1U3aGhlZllQMDZ6N3BES0FndkR6TFFfcGFyYTh4UFhNX3ptWW5sbWY4SFhEakFxbGpRajVhQ3pFYmYzb3N3b0JoSXFOOENlZ2toVzRPeHp2anJOaGl3QmRBQng0RHk3Y19rVmpiazhJ?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNFdvS1Q3NkxZeTU1Q3FMMjhZODNwekJUVnl5SUZfdnMtVkEwSlZ3aTc5Tzh3aG1VX2ZwbDhiV1lIVlJyc3RkN2pWV2xnVFB5cHlGdHh6YlYwOWx1cFYzcGhlT2VZN3ludnJDSzFPcW9rZFdzQ25MbDAySUlyNEo2R3A0Wm45WkluVlpSRC12SlVyWUNjOGdYR2c4SjZIOGFCQXc?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Hemodynamic adaptability in vascular ageing: orthostatic blood pressure instability, perfusion vulnerability, and reserve-preserving strategies in older adults - Frontiers",
-      "desc": "Hemodynamic adaptability in vascular ageing: orthostatic blood pressure instability, perfusion vulnerability, and reserve-preserving strategies in older adults &nbsp;&nbsp; Frontiers",
-      "date": "2026-11-19T21:29:12+00:00",
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmNHNWVuYnFaRktEelJxb2pONDlydThnUFhSNTJ6ZzR1eXc4OVVhempXQmtkZXR4b2FSWHVRcms1X1Z1SFJ2UTBKUWxFSnRQY3ZXeEIwVzgtZW1LWGlLNTJrX1lSQ2pGX1Jla045UjhXYzlTMExDY1lUSVkzNHRDUW8zOVJvYmxFX2E0OHo1SlBvMnBYTnk0NndoT3luWjRSRVo4TjRQNHZUUVNlVUtXYThtenR4WEFv?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "City of Asheville offices close Nov. 26 & 27 in observance of the Thanksgiving holiday - The City of Asheville (.gov)",
+      "desc": "City of Asheville offices close Nov. 26 & 27 in observance of the Thanksgiving holiday &nbsp;&nbsp; The City of Asheville (.gov)",
+      "date": "2026-11-19T14:44:51+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNFdvS1Q3NkxZeTU1Q3FMMjhZODNwekJUVnl5SUZfdnMtVkEwSlZ3aTc5Tzh3aG1VX2ZwbDhiV1lIVlJyc3RkN2pWV2xnVFB5cHlGdHh6YlYwOWx1cFYzcGhlT2VZN3ludnJDSzFPcW9rZFdzQ25MbDAySUlyNEo2R3A0Wm45WkluVlpSRC12SlVyWUNjOGdYR2c4SjZIOGFCQXc?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Daily links between rumination and physical activity in major depression and borderline personality disorder - Nature",
-      "desc": "Daily links between rumination and physical activity in major depression and borderline personality disorder &nbsp;&nbsp; Nature",
-      "date": "2026-11-19T12:03:01+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmNHNWVuYnFaRktEelJxb2pONDlydThnUFhSNTJ6ZzR1eXc4OVVhempXQmtkZXR4b2FSWHVRcms1X1Z1SFJ2UTBKUWxFSnRQY3ZXeEIwVzgtZW1LWGlLNTJrX1lSQ2pGX1Jla045UjhXYzlTMExDY1lUSVkzNHRDUW8zOVJvYmxFX2E0OHo1SlBvMnBYTnk0NndoT3luWjRSRVo4TjRQNHZUUVNlVUtXYThtenR4WEFv?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43c0Q1NWpxcm5LNE9YenBUc0ZKMk5WMFNjOEJhNjdtbm04UmRsLUprRGFjdnpJUk1mVllPUU12TEVFRVJLMElueHd1SDFaa0hiOVptUDhuRG0yUVlMbWkxMA?oc=5",
@@ -2332,6 +2442,16 @@
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE84NWI5eGdIeDZ4RUd4elI2NVMxeUxWWURDYmphdkd2V3BSQTF5Sm1JbG5tREtIY3VwYzFKVXdiSzk?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSy01WW1WX212QzRJODdqeVlkS0xzLVJhZml1d3FEV0JYdHVEeFhiRms3UXFsV3l3bHFqQ1E4TmF0c3hFak9fdnBhRXFoNzJ0SDJUZTk0TUdSNmpWZkE2SE5qd2Jxc185aW0yUGExMTBsUVVtUzI4NExMcmY0WndqYi0xSWZJUDF4cU1Fd1BjdXVPU1dBcXRpV0JXd1k0Tk9OcXBHUzcxNFVoamQtVTNWMzlDV0lpczFWa1pfaEJzdVlBbkNRTDBB?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Hiihtolatujen hoitotaso laskee talvella säästöjen vuoksi mutta latuverkko säilyy ennallaan - Kouvolan kaupunki",
+      "desc": "Hiihtolatujen hoitotaso laskee talvella säästöjen vuoksi mutta latuverkko säilyy ennallaan &nbsp;&nbsp; Kouvolan kaupunki",
+      "date": "2026-11-19T08:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSy01WW1WX212QzRJODdqeVlkS0xzLVJhZml1d3FEV0JYdHVEeFhiRms3UXFsV3l3bHFqQ1E4TmF0c3hFak9fdnBhRXFoNzJ0SDJUZTk0TUdSNmpWZkE2SE5qd2Jxc185aW0yUGExMTBsUVVtUzI4NExMcmY0WndqYi0xSWZJUDF4cU1Fd1BjdXVPU1dBcXRpV0JXd1k0Tk9OcXBHUzcxNFVoamQtVTNWMzlDV0lpczFWa1pfaEJzdVlBbkNRTDBB?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbENfU2NYNzBXLXo3cXJWU0h2bEJINVF4TnFuaW1IV1oySW1RMVpKRWRrWENjSkhlNGxBUUgteDlqQnp4al94Q0JZdU5VS28?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -2342,24 +2462,14 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbENfU2NYNzBXLXo3cXJWU0h2bEJINVF4TnFuaW1IV1oySW1RMVpKRWRrWENjSkhlNGxBUUgteDlqQnp4al94Q0JZdU5VS28?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlo2NXg2UW4yV29POUk4dGp6a3hOOFZYSmRKaWNkbzJQeU5SWkxKTDRkYXo0R2NyMEMyX0ZFVnk3dWFHSnJvUUpYak8wYVBvZkxFRzVnOF9iWVFrLU5lWDl4Nkg2NXQxTEZjaUxYQzZfdHlHSlo3SnZzRmV5WHZCU0tiZ1FmQ2dnTEZzbnduZ2I1VzZ1UExBZk4zTUwwM0NmUUk0TVZVb01zLURuMWE1Vk0zazhWU2I0TkdvamxkSE1CUzVKa21nakpPRENmQQ?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2o0aDc4NHFjMGxic1hrVEZWMFBQSVF3WkZqd0hfQkdDMmZOLVoxYmJoNWRCeGNNRUc3c0FXaGJwMk5lSFI0RktvSldoYkQ5WXdNS3BvZ3FNQWNuUWtIYnExWFR3OU5HdjJUWHRWbmV1ZEJaU2g4YXk0cmxNXzljck5YWWU1ai0wZVNCbkN4OW9sMEdQd2NEQWtFdEVqZUlZZjBJbDJaSQ?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
-      "title": "Buncombe tourism authority puts $5M toward new county rec center - The Asheville Citizen Times",
-      "desc": "Buncombe tourism authority puts $5M toward new county rec center &nbsp;&nbsp; The Asheville Citizen Times",
+      "title": "Mark Ein reaches deal to take over, renovate Rock Creek Tennis Center - The Business Journals",
+      "desc": "Mark Ein reaches deal to take over, renovate Rock Creek Tennis Center &nbsp;&nbsp; The Business Journals",
       "date": "2026-11-19T08:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlo2NXg2UW4yV29POUk4dGp6a3hOOFZYSmRKaWNkbzJQeU5SWkxKTDRkYXo0R2NyMEMyX0ZFVnk3dWFHSnJvUUpYak8wYVBvZkxFRzVnOF9iWVFrLU5lWDl4Nkg2NXQxTEZjaUxYQzZfdHlHSlo3SnZzRmV5WHZCU0tiZ1FmQ2dnTEZzbnduZ2I1VzZ1UExBZk4zTUwwM0NmUUk0TVZVb01zLURuMWE1Vk0zazhWU2I0TkdvamxkSE1CUzVKa21nakpPRENmQQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWpPM1FVQXRkWmF1NHpVSHFXN01GcEptUkJHTmdZYWdFV2g2d1VGY3JwZXRLd2thRWxoSkMyWmM3RmQ3V0xxaUhxYzJTTjYtVzZhYmF4VTZrVUJuYXRMX1JRN1N3Q2dWVE5XSVotOFdfMWRwSy1RQWdwT2FObzN3NDRFMG9mY055Y2J0TlpzNmF5N20xTFk0b29VQXR2WjBHNVdCVllmeW5sSTBjajZ2OElTWdIBwwFBVV95cUxOYWpmM0UzdndTMzk2aGlkQTduTUZoZUk1RXRBOEVpSjNCTlA1eHdNRWxpR3IwQlA1dGxzMVlEdGw4VXhzMHF1OHlFcXRiaVVsR0xfaWhrSmJtV1BtLXVFb1BkbHEtNGVReHlnYkxSdUN2OUJReWJMTkUyc0tuOGN1bGM5Y1N0XzdyRVlaajFCLVRORTRPbTNmbGdadTNmNjhwbm5uYmxwV3ZVemdsNy1zOW1pYWVydUFzS2JNbl8yWkMtZkE?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "New Research: Short Walking Breaks May Improve Blood Sugar Control - University of Colorado Anschutz",
-      "desc": "New Research: Short Walking Breaks May Improve Blood Sugar Control &nbsp;&nbsp; University of Colorado Anschutz",
-      "date": "2026-11-19T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWpPM1FVQXRkWmF1NHpVSHFXN01GcEptUkJHTmdZYWdFV2g2d1VGY3JwZXRLd2thRWxoSkMyWmM3RmQ3V0xxaUhxYzJTTjYtVzZhYmF4VTZrVUJuYXRMX1JRN1N3Q2dWVE5XSVotOFdfMWRwSy1RQWdwT2FObzN3NDRFMG9mY055Y2J0TlpzNmF5N20xTFk0b29VQXR2WjBHNVdCVllmeW5sSTBjajZ2OElTWdIBwwFBVV95cUxOYWpmM0UzdndTMzk2aGlkQTduTUZoZUk1RXRBOEVpSjNCTlA1eHdNRWxpR3IwQlA1dGxzMVlEdGw4VXhzMHF1OHlFcXRiaVVsR0xfaWhrSmJtV1BtLXVFb1BkbHEtNGVReHlnYkxSdUN2OUJReWJMTkUyc0tuOGN1bGM5Y1N0XzdyRVlaajFCLVRORTRPbTNmbGdadTNmNjhwbm5uYmxwV3ZVemdsNy1zOW1pYWVydUFzS2JNbl8yWkMtZkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd2o0aDc4NHFjMGxic1hrVEZWMFBQSVF3WkZqd0hfQkdDMmZOLVoxYmJoNWRCeGNNRUc3c0FXaGJwMk5lSFI0RktvSldoYkQ5WXdNS3BvZ3FNQWNuUWtIYnExWFR3OU5HdjJUWHRWbmV1ZEJaU2g4YXk0cmxNXzljck5YWWU1ai0wZVNCbkN4OW9sMEdQd2NEQWtFdEVqZUlZZjBJbDJaSQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXZMV1B0Xy1BazFQZllETnhpc2h0R1BEUkF4amxGcTh6NzlXTWFENFk4d3ZTS3RRbXJ5V0NoRWpiTUNzX3ktUVo3c3VXbWtBRDB2QnNUWC1OVHFYMXpfbEtXV2FrUTBRTS01Z2hqYUN5cmtMMnFVbjM3ZkV1dUxUeUs1eHRZOGswM2RqVFRZT2xqenViY2FDZTNuR2NyTzVGcl9XS2lGbjMyUGc?oc=5",
@@ -2382,124 +2492,14 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNW1Tb19EenczaGpxcGt0Q0FycjVlQjRTT1pKWVZZUFo1bWVBaDk1SHVzOEpoQlFDUWNwYmFwcXZYSzg4VkhvMVFDYlFlbmdqOGZNTmd0ZTZSU19YSXZBMnFhWU9odDBUVU1QSFU1QUtWcUhNNF9iOGd5c3VhTlVkMHdMZlc3blFKTTFJYVJfYnZVcVlTNFNjTjRidFRwM2Rydlo2ZzR3d1NYUm8wSlRReFpibW1YTXhqR0hScmNjN0pGWko2djRJR3lrLVRCQ3RLdXc5dEpkbGlqOWlHSmUyS1paR1k?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WSUo2STFObUhrdmVRd0g0LUJvZGo2cFBNejNyczFtWl83VWdDaVpha2ZUeVhYYmNaY0VacnlXRlFWdDVJcnZSR0N1SVJKTnhlQ3VTeEsyT3ZjUm1jQ1JqMmw2b0NlSW11VXREeg?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Liikuntapaikat halutaan savuttomiksi ja nikotiinittomiksi - Sydän-Satakunta",
-      "desc": "Liikuntapaikat halutaan savuttomiksi ja nikotiinittomiksi &nbsp;&nbsp; Sydän-Satakunta",
-      "date": "2026-11-18T08:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WSUo2STFObUhrdmVRd0g0LUJvZGo2cFBNejNyczFtWl83VWdDaVpha2ZUeVhYYmNaY0VacnlXRlFWdDVJcnZSR0N1SVJKTnhlQ3VTeEsyT3ZjUm1jQ1JqMmw2b0NlSW11VXREeg?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFQ4ZXpFRXZRNTQxXzdKVjNpNV8wUVFkeXk0ZFZycEVZWUFrZkQ5Q3NILVJmcDVJbG5YTUpqZlFKZmxXeWJXekRHWFI3dTY5QVRIZWhkVmxxM0Ixai1Xa01saFEtTTZudlpnMzlTTmFhWTdGSVJhM3Z1QW9aVTY4WElEV1lJY0VkRkhlTi16YjBxMm52a3FkOGw1QjJfOC1Ybi16VS1sWGFwdXo4WTByU3RmbWYtUHlybkhJNW9lWTg3djNVRFE?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Buncombe TDA board approves $5 million for indoor sports center, considers larger investments - Mountain Xpress",
-      "desc": "Buncombe TDA board approves $5 million for indoor sports center, considers larger investments &nbsp;&nbsp; Mountain Xpress",
-      "date": "2026-11-18T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFQ4ZXpFRXZRNTQxXzdKVjNpNV8wUVFkeXk0ZFZycEVZWUFrZkQ5Q3NILVJmcDVJbG5YTUpqZlFKZmxXeWJXekRHWFI3dTY5QVRIZWhkVmxxM0Ixai1Xa01saFEtTTZudlpnMzlTTmFhWTdGSVJhM3Z1QW9aVTY4WElEV1lJY0VkRkhlTi16YjBxMm52a3FkOGw1QjJfOC1Ybi16VS1sWGFwdXo4WTByU3RmbWYtUHlybkhJNW9lWTg3djNVRFE?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeElEcEltZ2w3WlNsaUF1eWxPYmI4NVJ5alk3UUhqaE12WXowNllPbGZTZ0ItQUpoRzR2WjJWZlFlZktiTzlxVGloLVBsUnBuUnZVSDZiZy0ycUlwOG1OYVRCMGZUSEw1R3lsLWtNeUpua0p0Si1wTWVISnlaa2tlWEF4ZmFnSjVrV09RQjYxY18xU1dabDR5VFhwb2RzMjc1Qk03bU1Yaw?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "KemperSports to Run AWE Sports at Showboat, a 140,000-Square-Foot Atlantic City Youth Sports Venue - Youth Sports Business Report",
-      "desc": "KemperSports to Run AWE Sports at Showboat, a 140,000-Square-Foot Atlantic City Youth Sports Venue &nbsp;&nbsp; Youth Sports Business Report",
-      "date": "2026-11-18T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeElEcEltZ2w3WlNsaUF1eWxPYmI4NVJ5alk3UUhqaE12WXowNllPbGZTZ0ItQUpoRzR2WjJWZlFlZktiTzlxVGloLVBsUnBuUnZVSDZiZy0ycUlwOG1OYVRCMGZUSEw1R3lsLWtNeUpua0p0Si1wTWVISnlaa2tlWEF4ZmFnSjVrV09RQjYxY18xU1dabDR5VFhwb2RzMjc1Qk03bU1Yaw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFF5RTEwQkwxOHJvc3FYN08ySmZjbUpoNTl6el9jMDRGMUpvVi1oOW03MFZFcncweXA3ZXhtQzdIOURidUhRRFRxa2huazJNR1NydlJKeDZWOVUydTV5c29OSjJXU0VjM25rTE43Wk1xOFd6YlhQTVJjaUZfY0Y4bF9Rc09PMHg0UTFBVHNNZVRqQnpFY0s3NjdVT0xnMWlLTGc?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
-      "title": "Physical activity primes the brain for psychotherapy - News-Medical",
-      "desc": "Physical activity primes the brain for psychotherapy &nbsp;&nbsp; News-Medical",
-      "date": "2026-11-18T08:00:00+00:00",
+      "title": "Daily links between rumination and physical activity in major depression and borderline personality disorder - Nature",
+      "desc": "Daily links between rumination and physical activity in major depression and borderline personality disorder &nbsp;&nbsp; Nature",
+      "date": "2026-11-19T08:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFF5RTEwQkwxOHJvc3FYN08ySmZjbUpoNTl6el9jMDRGMUpvVi1oOW03MFZFcncweXA3ZXhtQzdIOURidUhRRFRxa2huazJNR1NydlJKeDZWOVUydTV5c29OSjJXU0VjM25rTE43Wk1xOFd6YlhQTVJjaUZfY0Y4bF9Rc09PMHg0UTFBVHNNZVRqQnpFY0s3NjdVT0xnMWlLTGc?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMDZZcEpSRUZvSXpTSnNDYXBxb0NyZWdDTWN1RDhyUkR1LUlGaG9mUWNGQktIaXJMRmFvdlRiMW9Rdm8xWS1IQ3VYb21BVkxTeUMxc1Z6OGpzanl5dV94LVo4M3pMMjlxYVlQeTlDbVdvX0duaTVqLTJwRDluZ0NJXy1BYXdPY1ZUUFQ4bk5nYTRYQzRXUmppVHRhYmhaaEFfcWdiMlZPLWVfZ2xUNUw2c2JBNHdyeXc?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Awareness of Exercise as Medicine Among Rural and Urban Geriatric Populations - Cureus",
-      "desc": "Awareness of Exercise as Medicine Among Rural and Urban Geriatric Populations &nbsp;&nbsp; Cureus",
-      "date": "2026-11-18T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMDZZcEpSRUZvSXpTSnNDYXBxb0NyZWdDTWN1RDhyUkR1LUlGaG9mUWNGQktIaXJMRmFvdlRiMW9Rdm8xWS1IQ3VYb21BVkxTeUMxc1Z6OGpzanl5dV94LVo4M3pMMjlxYVlQeTlDbVdvX0duaTVqLTJwRDluZ0NJXy1BYXdPY1ZUUFQ4bk5nYTRYQzRXUmppVHRhYmhaaEFfcWdiMlZPLWVfZ2xUNUw2c2JBNHdyeXc?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXVGMmtIeXFWTkh1Ync3UGhDOXVpU3c4dGN2RTNTa3pIdTh1Tk1NTXc0YkFvcUdrZUI3YnBWYTdvVFA1bFhLdlVNVHhOUDM4aDVnUVVCSEEzRW9CSmNZOE9GY1MxM3ZuZTFYbEEzTXZkNVVQTlJKYWlSZUlfazMtVW5oT2JfeTE0cVVZS2NKSm5FeDFPOE9jRHlDSVlUd1U5WVFmLUMzLUx3c3Zud3JMOU8tSQ?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Soldotna to use grant for study of travel between recreation amenities - KDLL",
-      "desc": "Soldotna to use grant for study of travel between recreation amenities &nbsp;&nbsp; KDLL",
-      "date": "2026-11-18T02:20:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXVGMmtIeXFWTkh1Ync3UGhDOXVpU3c4dGN2RTNTa3pIdTh1Tk1NTXc0YkFvcUdrZUI3YnBWYTdvVFA1bFhLdlVNVHhOUDM4aDVnUVVCSEEzRW9CSmNZOE9GY1MxM3ZuZTFYbEEzTXZkNVVQTlJKYWlSZUlfazMtVW5oT2JfeTE0cVVZS2NKSm5FeDFPOE9jRHlDSVlUd1U5WVFmLUMzLUx3c3Zud3JMOU8tSQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnM5THpaZnJUTnNXTWdyS3VfU1hLVU1nX3o1ZkltcEdvZHFDeWl0SDBXWlBkMGpNYUt3UDF1SzNKY05ERGtLV2lRWHFaaWZBb3Z3aWNaa1pRUkwyLUJhV2Fjb05BMkhGOWlXcGpteFkzLV94b2k1Y2tpM2N0bHEzMC03Y2lMOGpvVmdpekJWaVZTN0gyUHB0a2syX1VVUGFLVllVZjRjY0VmejNJNUE?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Exercise Interventions Linked to Heart Rate Variability Shifts in Youth with Obesity - Bioengineer.org",
-      "desc": "Exercise Interventions Linked to Heart Rate Variability Shifts in Youth with Obesity &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-17T21:45:49+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnM5THpaZnJUTnNXTWdyS3VfU1hLVU1nX3o1ZkltcEdvZHFDeWl0SDBXWlBkMGpNYUt3UDF1SzNKY05ERGtLV2lRWHFaaWZBb3Z3aWNaa1pRUkwyLUJhV2Fjb05BMkhGOWlXcGpteFkzLV94b2k1Y2tpM2N0bHEzMC03Y2lMOGpvVmdpekJWaVZTN0gyUHB0a2syX1VVUGFLVllVZjRjY0VmejNJNUE?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NWXlTb0N2TUZJWlNJVGY4YTFUUUZNTWR5bE5QbWVkcV85c1E2VC1uOE91dlRTVjdTaGVNeENkSlRJLWgzcFBmbGlB?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "MM-latujen tekijä Jukka Lehtinen tarttui Lahden liikuntapaikkojen ohjaksiin - Etelä-Suomen Sanomat",
-      "desc": "MM-latujen tekijä Jukka Lehtinen tarttui Lahden liikuntapaikkojen ohjaksiin &nbsp;&nbsp; Etelä-Suomen Sanomat",
-      "date": "2026-11-17T08:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1NWXlTb0N2TUZJWlNJVGY4YTFUUUZNTWR5bE5QbWVkcV85c1E2VC1uOE91dlRTVjdTaGVNeENkSlRJLWgzcFBmbGlB?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWdIUWpUSDZINzZBN1NPcll5Mmk2ZW55YkdrdkhkcmpwUzlWSEhZdHVOWWhyZTIzM19oNGxLMUZFM0JUd1BMNVozU1NuNDlPam0ta20wVUxndENteXMyV1NRZnBsM0NjZ3J0V1M5V3JsOHc4WC0tektYM3B6dEI4cFQ1XzhaSmJXY0hRSFNXbkhSM3Y3Z0F5U2RjR08?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "New Sports Facility With Indoor, Outdoor Spaces Proposed In Milford - Patch",
-      "desc": "New Sports Facility With Indoor, Outdoor Spaces Proposed In Milford &nbsp;&nbsp; Patch",
-      "date": "2026-11-17T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWdIUWpUSDZINzZBN1NPcll5Mmk2ZW55YkdrdkhkcmpwUzlWSEhZdHVOWWhyZTIzM19oNGxLMUZFM0JUd1BMNVozU1NuNDlPam0ta20wVUxndENteXMyV1NRZnBsM0NjZ3J0V1M5V3JsOHc4WC0tektYM3B6dEI4cFQ1XzhaSmJXY0hRSFNXbkhSM3Y3Z0F5U2RjR08?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXcyeUkzSThBYVpmVU1oX2VpYjBDbGJOWmlXRFRzaTF3SktXdjRwVWJSS2xRQjF5OS10bk80S3hQelFFVWRNWjRxM05pYkI2bnloWm9KM1RPbUwzMDJqVnJ1US1yVTVmRmFYRDZpeVFtOFNtcUlPSlVZQ05tU0ZhaDQ4THd2a0g3Y0RJamIwd1M?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Not All Physical Activity Protects Your Brain, Scientists Warn - SciTechDaily",
-      "desc": "Not All Physical Activity Protects Your Brain, Scientists Warn &nbsp;&nbsp; SciTechDaily",
-      "date": "2026-11-17T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXcyeUkzSThBYVpmVU1oX2VpYjBDbGJOWmlXRFRzaTF3SktXdjRwVWJSS2xRQjF5OS10bk80S3hQelFFVWRNWjRxM05pYkI2bnloWm9KM1RPbUwzMDJqVnJ1US1yVTVmRmFYRDZpeVFtOFNtcUlPSlVZQ05tU0ZhaDQ4THd2a0g3Y0RJamIwd1M?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGg1eTNRczBCbHpkdEZHeENjM2ZWdlVLY3JFb3AtNm5lWE9GN2N4cFR5T0tENlI5YnZSWlNQdGxTWlA4bWtWaldITmhST2V5elN0SEVFS2pwbE1oNUl1T0RGTUNWX2djV09zaFZ5TDc3cC1NSktvQzYyX3B1TG9oVkl6TzRkRjJkcGhZbmdDc2lWSDEwWGVpWFR3b09heXJnTkt0dTcxdnM4T25zMTFRd1RrTUVBZmpHT0tR?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Column | How much life could a 10-minute walk buy you? Try our calculator. - The Washington Post",
-      "desc": "Column | How much life could a 10-minute walk buy you? Try our calculator. &nbsp;&nbsp; The Washington Post",
-      "date": "2026-11-17T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaGg1eTNRczBCbHpkdEZHeENjM2ZWdlVLY3JFb3AtNm5lWE9GN2N4cFR5T0tENlI5YnZSWlNQdGxTWlA4bWtWaldITmhST2V5elN0SEVFS2pwbE1oNUl1T0RGTUNWX2djV09zaFZ5TDc3cC1NSktvQzYyX3B1TG9oVkl6TzRkRjJkcGhZbmdDc2lWSDEwWGVpWFR3b09heXJnTkt0dTcxdnM4T25zMTFRd1RrTUVBZmpHT0tR?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSX3hVNjlZZnE3dDI3cnE1R0RyMUZ3SVNqMERJT3MzMk1FdFppOU1LclBfdTlmdnVhcFJ1TUVkdmt2bThtOWJ2bEFGbE42eTQ4bEJvSVc1TzYxLU91VnNVSFJ2UFhZV2RVYkZxZms3VQ?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Scientists tracked kids for 8 years. What they found about screen time was surprising - Science Daily",
-      "desc": "Scientists tracked kids for 8 years. What they found about screen time was surprising &nbsp;&nbsp; Science Daily",
-      "date": "2026-11-17T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSX3hVNjlZZnE3dDI3cnE1R0RyMUZ3SVNqMERJT3MzMk1FdFppOU1LclBfdTlmdnVhcFJ1TUVkdmt2bThtOWJ2bEFGbE42eTQ4bEJvSVc1TzYxLU91VnNVSFJ2UFhZV2RVYkZxZms3VQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5"
     }
   ],
   "sources": [
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 9,
+      "count": 15,
       "reason": ""
     },
     {
@@ -2577,14 +2577,14 @@
       "name": "Google News",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 19,
+      "count": 35,
       "reason": ""
     },
     {
       "name": "Google News",
       "category": "Tutkimus",
       "ok": true,
-      "count": 35,
+      "count": 28,
       "reason": ""
     },
     {
@@ -2598,7 +2598,7 @@
       "name": "Google News",
       "category": "Tutkimus",
       "ok": true,
-      "count": 35,
+      "count": 29,
       "reason": ""
     },
     {
