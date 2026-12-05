@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-05T01:03:18.908663+00:00",
+  "updated": "2026-12-05T02:52:27.158321+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20260754?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Lentokentän nimeämisestä tuohtunut Trump nimesi kansallismetsän Kaliforniassa John Waynen mukaan",
+      "desc": "Määräyksen taustalla on presidentin tuohtumus siitä, että Orangen piirikunta päätti poistaa lännenelokuvien tähden nimen lentokenttänsä nimestä.",
+      "date": "2026-12-05T03:48:32+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260754?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260753?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Kanadalaismies lensi koiransa kanssa pienkoneella Kuuban Havannaan ja pudotti sananvapautta vaativia lentolehtisiä",
+      "desc": "Ylilentonsa aikana mies pudotti kaupunkiin myös pieniä paketteja, jotka sisälsivät muun muassa matkapuhelimia, vaatteita ja tomaattipyreetä.",
+      "date": "2026-12-05T03:19:33+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260753?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20260752?origin=rss",
       "cat": "Suomi ja maailma",
@@ -16,7 +36,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Nvidian Huang ensi viikolla tiedusteluvaliokunnan kuultavaksi – tiistain kuulemisen pöytäkirja julki",
-      "desc": "Tiedusteluvaliokunnan torstain kuuleminen tapahtuu suljettujen ovien takana ja sen sisältö salataan.",
+      "desc": "Tiedusteluvaliokunnan ensi torstain kuuleminen tapahtuu suljettujen ovien takana ja sen sisältö salataan.",
       "date": "2026-12-05T01:09:11+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260751?origin=rss"
@@ -200,16 +220,6 @@
       "date": "2026-12-04T18:53:07+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260729?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhrZzRtVGQ0VXZjSHZoMXgyNTE0eWtvZlQ0a2QwXzBmVkFWY3Q0XzZrdVJKUkNnSzU3ZXNIXy1PNFVDb0FudFpPbmROWUcyR015VFhFM3R5V0hjTHl6RGhQLXNSLXNna3JQRDk5T2l3RXY0TjV0WXEwN0diaDh3VUZIbTZoNkZ6WFZBNUR5a3RIczQ5T2Z5TXRXZ0pEckVJZ09nN0tMbTVRWnZXTWhCREtLSVluckQ2?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster - HPCwire",
-      "desc": "Chandra Team Uses Machine Learning to Describe Cosmic Images Faster &nbsp;&nbsp; HPCwire",
-      "date": "2026-12-04T18:23:49+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkhrZzRtVGQ0VXZjSHZoMXgyNTE0eWtvZlQ0a2QwXzBmVkFWY3Q0XzZrdVJKUkNnSzU3ZXNIXy1PNFVDb0FudFpPbmROWUcyR015VFhFM3R5V0hjTHl6RGhQLXNSLXNna3JQRDk5T2l3RXY0TjV0WXEwN0diaDh3VUZIbTZoNkZ6WFZBNUR5a3RIczQ5T2Z5TXRXZ0pEckVJZ09nN0tMbTVRWnZXTWhCREtLSVluckQ2?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20260728?origin=rss",
@@ -412,16 +422,6 @@
       "url": "https://yle.fi/a/74-20260641?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20260649?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Madonna poseeraa kuin Hugo Simbergin haavoittunut enkeli",
-      "desc": "Yhdysvaltalaisessa V Magazine -muotilehdessä Madonna on kuvattuna kuin haavoittunut enkeli Hugo Simbergin samannimisessä maalauksessa.",
-      "date": "2026-12-04T14:58:17+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260649?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20260568?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -522,16 +522,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2NUM2Zxb053bDBlb0tTb2V3RTJ1X2dULXIxa1BRdmRpcG9jMGFwYmxsM2JJZU5PWXhUQzhjLXhvaEQzUV83RTY4T1dUTVFMTWtid2ZIMEpHZWlTaUF6bER1MkM0R0hVZnN6UUpXaS1qa0t0blFfa0phQkdMOGYxODFqUXZpcGFwRVFZNWJsWlkwUnBLQ0l1SFZrSTdOU0l2V2Z6OURuTmk?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20260622?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Moottoripyöräilijä törmäsi puomiin ja pökertyi keskelle kiskoja Vietnamissa – vanha ystävä pelasti viime tingassa",
-      "desc": "Oli pienestä kiinni, ettei juna ajanut miehen yli. Myös toinen vastaavanlainen tilanne sattui aiemmin Latviassa.",
-      "date": "2026-12-04T12:17:01+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260622?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20260606?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -580,16 +570,6 @@
       "date": "2026-12-04T11:10:31+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/alueelliset-palvelut-ja-liikuntaolosuhteet-paranevat-kulttuuri-ja"
-    },
-    {
-      "id": "https://yle.fi/a/74-20260596?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Viisi kuoli venäläisessä ydintutkimuskeskuksessa syttyneessä tulipalossa",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
-      "date": "2026-12-04T10:44:44+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260596?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20260567?origin=rss",
@@ -710,6 +690,16 @@
       "date": "2026-12-04T07:10:35+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260325?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xRGtrV1lYeE5iT2YxMGNwNUtsU2FZS3E2NlhlY3Q0MzJUcThFbFFJM2YtQUttSWV4bFNSWkRxcGFIX2lTUS14VXhDd0lTQklxLUdMM2Vna2RmYjZmNGRHWXZGSnUtOEdSTVVlMkFHdFF5NGRq?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Could AI solve the riddle at the heart of computing? - IBM",
+      "desc": "Could AI solve the riddle at the heart of computing? &nbsp;&nbsp; IBM",
+      "date": "2026-12-04T05:51:55+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xRGtrV1lYeE5iT2YxMGNwNUtsU2FZS3E2NlhlY3Q0MzJUcThFbFFJM2YtQUttSWV4bFNSWkRxcGFIX2lTUS14VXhDd0lTQklxLUdMM2Vna2RmYjZmNGRHWXZGSnUtOEdSTVVlMkFHdFF5NGRq?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LNFBpeFd1RVFOMldmZDlCZUxrM0hvR254OUx6U3QydXhrV1VTTzI5U3EwM2VXTDVQWlVOb0FLOWhMVmE2eFZmVFU5bHRSQmhUZ3NiQVc4NjVCWERKYUUwb1FueUZSeGNRaF9VQ0g1a184Nkpi?oc=5",
@@ -1165,8 +1155,8 @@
       "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power - Forbes",
-      "desc": "Bill Gates Warns Of Anthropic, OpenAI And Elon Musk's 'Unprecedented' Power &nbsp;&nbsp; Forbes",
+      "title": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk - Forbes",
+      "desc": "Bill Gates Warns Congress to Rein In OpenAI, Anthropic, Elon Musk &nbsp;&nbsp; Forbes",
       "date": "2026-12-03T20:39:28+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1MwLTlDeDlXbUl3U193Q2FoXzlCSmNCLW9VbjFRUDdSY0VuYTZ0NkZWbTY1U1Y3QkpuZWVjNER5RS1hdUJMb011dmRVRzQzUklqRVFQVUJPZzgxclJ5YUdUQUR1VmZ5dnhqaERQc2NKX0FxWUtGTFJ1NzJ5MHlzM0lNWkFUd2UtMXJvQzFSRVRWYlhua09ES1hFNlltZ2ZUYWdGeEgyZk9wWEg4RzcxTDBDTkJnaHpmU3hXZmtVZ29BclU?oc=5"
@@ -1382,16 +1372,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVXRkSXJFUlFLYTVaT1NzU20tRm1qMzF5Y01yd2ZCZV9LZkdkMmZKanA2NUVjSWFXVFJJV2V4eXY4bnNCajNDa1lhY2s4eVZRcWxBTUYzcHZZQkliclVMajhPandfc09zUHhUWWExYw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9lNTB3cUc3dkQ3RTZXbjd2VEhqRUNVTkZPNFBvRl9rNVQtaUZOT09IVWNBTG9naFhOTGRydmxjRG5aZw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Yhdysvallat kehottaa verkkopalveluita siirtymään välittömästi kvanttiturvalliseen salaukseen - Yle",
-      "desc": "Yhdysvallat kehottaa verkkopalveluita siirtymään välittömästi kvanttiturvalliseen salaukseen &nbsp;&nbsp; Yle",
-      "date": "2026-12-03T09:49:10+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9lNTB3cUc3dkQ3RTZXbjd2VEhqRUNVTkZPNFBvRl9rNVQtaUZOT09IVWNBTG9naFhOTGRydmxjRG5aZw?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/03/asukkaat-haluavat-sailyttaa-pyhallonpuiston-metsat-luonnontilaisina",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -1410,6 +1390,16 @@
       "date": "2026-12-03T09:00:07+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/03/harmalan-leirintaalueen-ympariston-viheralueita-kehitetaan-luonto-ja"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aS1RVMG9OMm5Ramloci1naHZzNUw5dVBoMGVERzVMMzRxV2JyNzg3QThjd1BYUEx0Vk4tTkphd0RIWlA4dmhQdlEwYzBUYnJyekpmdXVsWVdMRVRUOXN3?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Kaikki internetissä on uhattuna – isoilla teknologiapomoilla salainen hätäkokous USA:ssa - Ilta-Sanomat",
+      "desc": "Kaikki internetissä on uhattuna – isoilla teknologiapomoilla salainen hätäkokous USA:ssa &nbsp;&nbsp; Ilta-Sanomat",
+      "date": "2026-12-03T08:49:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aS1RVMG9OMm5Ramloci1naHZzNUw5dVBoMGVERzVMMzRxV2JyNzg3QThjd1BYUEx0Vk4tTkphd0RIWlA4dmhQdlEwYzBUYnJyekpmdXVsWVdMRVRUOXN3?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5",
@@ -1720,16 +1710,6 @@
       "date": "2026-12-02T11:00:58+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IRTZYdDNaRlR0WnBzQnNkRlI4VzZnMUJOalNvWG8xUGxrNENXeFRwaGUwa2J4VDd5TXB1R2VxLTFwUQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk92RXNJd09lZlFwZnE5NnBKdktMZW1VaW5TQ3RyNmhVSXJPa19wMUpta2NYQld6a0ZTVkswUmNMZXFaQm9Da2tQT2hEYjRmVFlLY3ZaYVJleUtzRFFLaWdJV1N5MGt1TWRCTFk4QXBBMG5GcWo4eVJDQ3l5QVY4QTRpaXZZSFFCWE5RZzU2eW50OU9zZDk2SUFRVXZOSTU5enc0LTBiaC15dw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Alustoihin upotettu tekoäly - Vaasan yliopisto",
-      "desc": "Alustoihin upotettu tekoäly &nbsp;&nbsp; Vaasan yliopisto",
-      "date": "2026-12-02T10:36:07+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk92RXNJd09lZlFwZnE5NnBKdktMZW1VaW5TQ3RyNmhVSXJPa19wMUpta2NYQld6a0ZTVkswUmNMZXFaQm9Da2tQT2hEYjRmVFlLY3ZaYVJleUtzRFFLaWdJV1N5MGt1TWRCTFk4QXBBMG5GcWo4eVJDQ3l5QVY4QTRpaXZZSFFCWE5RZzU2eW50OU9zZDk2SUFRVXZOSTU5enc0LTBiaC15dw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaDdyN3lueFZtR2xibURHQjFwQnE4NnFOSTBxOGxTRllUTk45dVltZEo0WXJVQ1FuRnM0aFpWbDZjemw1NGQyVWIwdzZIN2l6Sy1uVnZKeEJiRmVNbTJ2OHF1eW5UcVpWeGdzWUFVc1RMUmt2eUdGaEZxYndHZGxPVFh0NzdXRXJXVE4xb0g4aXBrSVRNZ1ZlNE5zWWNPSFRDOU43TWZEU0xKTS15a0VqZl80YTh4NFFXcjRZcTFCSkYtMGFWT2EzcmdLWU1ERWhJTzhLNm9uTlVMWTNhNV9nVjdNVnhxY1lsN1RPb2hJa0VtdDdmVjlVYlY3b1dnVDY1d0lnMzRzVGN4RTNKRFU4RldYSmZzaGh4T3c?oc=5",
@@ -2332,6 +2312,16 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmVpcGpENzZjcjB6dFVUR0JLLTVqb28wc2RWUnJzUVFfWlpxWE9Jd3ljdDdPUTFLVVhzUk9kMzVZcko5OVJSTDRUcXlDVzJkUjZ4WldicUl2eEw5SHdEVjRYZklKN0sxbWpPUzZSSGNxc0ZFallWQV8zS1JfUVJJOTdHSUdfVU5HX21RRXFtQzN6aFZWTDJiUmtBMVFwdGZGNkY5Xy1ZbVhaU0wtU2lPZU9UMA?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cVhKTzdwb1FKV1p1aWVvWVJ5VWdReHFEZU9XeVlGd1NJQWlEVHBRV09GNHdSdVBoY1hfc0xLSGV1WTBZWldYZGp1Y21nUmxiNmJORll5b2d1YS1TZmx1dVlYb3hoZDJrUHg1SElMMExFcGpXVXFnUDBXOA?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Johtaja IL:lle: Tekoäly voi viedä etätyöt - Verkkouutiset",
+      "desc": "Johtaja IL:lle: Tekoäly voi viedä etätyöt &nbsp;&nbsp; Verkkouutiset",
+      "date": "2026-11-28T09:00:49+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cVhKTzdwb1FKV1p1aWVvWVJ5VWdReHFEZU9XeVlGd1NJQWlEVHBRV09GNHdSdVBoY1hfc0xLSGV1WTBZWldYZGp1Y21nUmxiNmJORll5b2d1YS1TZmx1dVlYb3hoZDJrUHg1SElMMExFcGpXVXFnUDBXOA?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3I5dW1Ja1F6YUIxOHZzc3BYSWduZzJGZmtwNGFHS2E3Q0NSYjJ3TThOY05hRGlZX2Uta2ducEN0SFlyU2RyQUFsblducVozajlzRmgzcGQ3MTk3VUpNZDNCSG1xVW9JbXd5MmJWaUU0UEdBTVBXSjIwQUNRZlUyTkZMTl95eURTTGM3S010LUxUekE1ZjFod1EwVFhXaFMwRGZLc0xBRU9MeFRnMmc?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -2432,6 +2422,16 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkhmRmdOektPcE9GaFVuS2RnTTFlSVh4ZERla1VsTThuLXVNd3lMRnE1bDNZUGh5LW9WRkh5WUNRX2pLajFKN2pQVTRjOGcya2ptYlVoRzVTTG92VFhyakh3ckJaV3I2UVcxaGE3TUxDMnY5aXNCcjZ3Rm9IZnVXb3dkMy1PbjRTcGxsTFBfWnN4bVJjeUxJVDd4Zk8tZ2hD?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYW1sbk1BMnI3ZTFKTjZDMjV1Q3hhajBEODVNOXMzel9IanUydU5DOENwRXA5U3NULXRrVUhsOEpLbEFVX2tZYTQ0TWlpcFNVcmVTaENMVlNySy0wVF8wYmppRl9kenozMHlhX2xSY19vUXNZbGtxbXllVUhaUXRXRGkxTDFvOWRzdHBZSmdKYVBKS2c?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Vitamin D Yields No Added Bone Density Gains Over Exercise Alone - Bioengineer.org",
+      "desc": "Vitamin D Yields No Added Bone Density Gains Over Exercise Alone &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-11-26T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYW1sbk1BMnI3ZTFKTjZDMjV1Q3hhajBEODVNOXMzel9IanUydU5DOENwRXA5U3NULXRrVUhsOEpLbEFVX2tZYTQ0TWlpcFNVcmVTaENMVlNySy0wVF8wYmppRl9kenozMHlhX2xSY19vUXNZbGtxbXllVUhaUXRXRGkxTDFvOWRzdHBZSmdKYVBKS2c?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTVzRUU5NE40akd1Z3lGXy1MNGllSVpISXQ5Q2JUalExZWItMC1MQ1Q0VlpTcGVtM0lQTDFEVnV2dFRoLUV3LUFTallBNXNBV2w2VHQyaVdwdTFDcGRxU1JHTXROb1A3UzM2cUJzMHdwZFR5dkhRbWpOLXo5TU1GY043SmdBamU4YkRPSWQyc1IwYVlWWHdrZnVpczJqZWVQUEtYZEJxVEI0blhzTUZJOWw4QVM?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 12,
+      "count": 14,
       "reason": ""
     },
     {
