@@ -1,12 +1,102 @@
 {
-  "updated": "2026-12-05T08:44:24.807766+00:00",
+  "updated": "2026-12-05T10:48:59.587610+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20260045?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Suomalaiset osasivat ennen korjata tavaransa, ja nyt sama taito kiinnostaa taas yrityksiä",
+      "desc": "Yritykset myyvät yhä enemmän kunnostettuja laitteita ja kalusteita. Kiertotalouden asiantuntijoiden mukaan tätä tarvitaan Suomeen lisää.",
+      "date": "2026-12-05T12:35:23+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260045?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260770?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Tiia Olkkoselle paha epäonnistuminen sprintissä – Krista Pärmäkoski muistutti median negatiivisesta vaikutuksesta",
+      "desc": "Rukalla finaalissa hiihtänyt Tiia Olkkonen karsiutui Trondheimissä. Krista Pärmäkoski avasi valmentajansa haastavaa viikkoa.",
+      "date": "2026-12-05T12:28:32+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260770?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260589?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Yleisradion pitkäaikainen urheilutoimittaja Pentti Salmi on kuollut",
+      "desc": "Pentti Salmi (1928–2026) oli suurten urheiluhetkien ääni ja koripallon väsymätön puolestapuhuja.",
+      "date": "2026-12-05T11:54:55+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260589?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260771?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Norjassa muhii hallituskriisi arktisen öljynetsinnän vuoksi",
+      "desc": "Norjassa neljä ympäristöjärjestöä vaatii öljyn etsinnän täydellistä lopettamista napapiirin pohjoispuolella.",
+      "date": "2026-12-05T11:48:10+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260771?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259162?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Viisi trendiä, joita asiantuntijat odottavat näkevänsä Linnan juhlien asuissa",
+      "desc": "Mert Otsamo, Teemu Muurimäki ja Anne-Mari Pahkala ennustavat Linnan juhlien trendejä ja kertovat, millaisia pukuja ovat tämän vuoden juhlaan suunnitelleet.",
+      "date": "2026-12-05T11:30:48+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259162?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260767?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Karfin vanhempien oikeudenkäynti on käynnissä",
+      "desc": "Pariskunnan vangitsemista käsitellään käräjäoikeudessa Norjassa.",
+      "date": "2026-12-05T11:06:17+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260767?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260490?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Tampereen lukiolaiset kapinoivat vanhojentanssien mylläystä vastaan: ”Onhan tässä aika petetty olo”",
+      "desc": "Kahden lukion opiskelijat vastustavat jyrkästi vanhojentanssien vakiopareista luopumista. He kokevat, että päätös runnottiin läpi nuoria kuulematta.",
+      "date": "2026-12-05T11:05:36+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260490?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260762?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Vihreiden Virta: Datakeskuksille luotava pisteytysjärjestelmä",
+      "desc": "Vihreiden puheenjohtaja Sofia Virta korostaa, että fossiiliset päästöt eivät saa lisääntyä eikä suomalaisen sähkön hinta nousta.",
+      "date": "2026-12-05T10:52:13+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260762?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20260504?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Kuvasimme kymmenen joulukuusta – nyt sinä saat päättää, mikä niistä on kaunein",
+      "desc": "Yle kävi kuvaamassa kymmenen kaupungin joulukuusen. Jutun lopussa voit äänestää, missä kaupungissa on mielestäsi Suomen kaunein joulukuusi.",
+      "date": "2026-12-05T10:43:03+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260504?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20260766?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Kuura Koivisto palkintokorokkeella, Trondheimin sprinttikarsinta vauhtiin klo 11.05 – Yle seuraa talviurheilupäivää",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "title": "Suvi Minkkinen ei kilpaile Hochfilzenin takaa-ajossa – Yle seuraa talviurheilupäivää",
+      "desc": "Yle Urheilu seuraa lauantain vilkkaan talviurheilupäivän tapahtumia tässä artikkelissa.",
       "date": "2026-12-05T10:32:26+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260766?origin=rss"
@@ -15,18 +105,28 @@
       "id": "https://yle.fi/a/74-20260725?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Näin Suomi voi vielä räväyttää MM-karsintasensaation – Oona Seveniukselta, 22, myös hersyvä tarina opeistaan Italiassa",
+      "title": "Oona Seveniukselta, 22, hersyvä tarina italialaisista konnuuksista – siinäkö avain Suomen MM-karsintasensaatioon?",
       "desc": "Asiantuntija kertoo, miten Italian huippupuolustusta voi murtaa. Italiassa pelanneet suomalaiset puivat maan jalkapallokulttuuria.",
       "date": "2026-12-05T10:30:35+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260725?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45X1V2TEoxU244R3NKQWowVEpiNTdSeHpzWUR6ako0UGlpRDVXX040alJTWnVNNWlseDlTRUhlMklTdVhCdnhyWU5lSkd4V2hqc2hLYlZzZVI2cnFqbXE0?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Mikko, 57, yritti varastaa olutta kaupasta – tekoäly käräytti - Ilta-Sanomat",
+      "desc": "Mikko, 57, yritti varastaa olutta kaupasta – tekoäly käräytti &nbsp;&nbsp; Ilta-Sanomat",
+      "date": "2026-12-05T10:30:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45X1V2TEoxU244R3NKQWowVEpiNTdSeHpzWUR6ako0UGlpRDVXX040alJTWnVNNWlseDlTRUhlMklTdVhCdnhyWU5lSkd4V2hqc2hLYlZzZVI2cnFqbXE0?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20260763?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Uhkaava tulipalo rakenteilla olevalla loistoristeilijällä Turussa",
-      "desc": "Palo on sammutettu ja laiva on evakuoitu. Pelastuslaitos tarkistaa tiloja.",
+      "desc": "Palo on sammutettu ja laiva on evakuoitu. Näillä näkymin tulipalo ei vaikuta laivan luovutusaikatauluun.",
       "date": "2026-12-05T10:19:59+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260763?origin=rss"
@@ -52,16 +152,6 @@
       "url": "https://yle.fi/a/74-20260214?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20260427?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Ensimmäinen lasti Tyrnävän palaneita perunoita lähti biokaasuna Ranualta",
-      "desc": "Ranuan biokaasulaitos jalostaa yli neljä miljoonaa kiloa Tyrnävällä tuhoutuneita siemenperunoita biokaasuksi. Urakka kestää pari vuotta.",
-      "date": "2026-12-05T09:24:38+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260427?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20260760?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -80,16 +170,6 @@
       "date": "2026-12-05T09:00:39+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260629?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20258501?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Sota-ajan ruoassa oli tupakantumppeja – 100-vuotias veteraani muistaa nälän vieläkin",
-      "desc": "Suomen viimeiset veteraanit ovat jo iäkkäitä ja hauraita. Moni heistä saa tukea arkeensa. Kelan arvion mukaan vuonna 2028 veteraaneja on enää alle kolmesataa.",
-      "date": "2026-12-05T08:41:32+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20258501?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20259339?origin=rss",
@@ -130,16 +210,6 @@
       "date": "2026-12-05T08:06:06+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20259710?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20260120?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Pohjoiseen tilattiin lähijunia yli sadalla miljoonalla eurolla – ravintolasta tai istuimistakaan ei vielä tarkkaa tietoa",
-      "desc": "Pohjoisen raiteille vuonna 2031 tulevat lähijunat on tilattu Suomeen. Seuraavaksi selvitetään, miten junia voidaan muokata jopa useiden tuntien matkoille.",
-      "date": "2026-12-05T07:13:58+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260120?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20260758?origin=rss",
@@ -275,7 +345,7 @@
       "id": "https://yle.fi/a/74-20260748?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Kaksi nuorta kuoli liikenneonnettomuudessa Oulussa – auto törmäsi sillan pilariin Limingantullissa",
+      "title": "Kaksi nuorta kuoli liikenneonnettomuudessa Oulussa – turmapaikalle tuotu kynttilöitä",
       "desc": "Ajoneuvon kuljettaja selvisi onnettomuudesta hengissä. Poliisi epäilee kuljettajan olleen päihtynyt.",
       "date": "2026-12-04T23:19:53+02:00",
       "source": "Yle",
@@ -482,16 +552,6 @@
       "url": "https://yle.fi/a/74-20260615?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20260688?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Äärijärjestö Hizbollah sekä Israelin painostama Libanonin hallitus ovat napit vastakkain",
-      "desc": "Libanonin hallitus päätti alkuviikosta käynnistää oikeusprosessin 13:a Iranin tukeman äärijärjestön Hizbollahin jäsentä vastaan.",
-      "date": "2026-12-04T17:04:01+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260688?origin=rss"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/04/taiteilijakummihaku-asumispalveluyksikoihin-vuosille-2027-2028-on",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -602,16 +662,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/sarkanniemen-liikuntahallin-tarveselvitys-on-lautakuntakasittelyssa"
     },
     {
-      "id": "https://yle.fi/a/74-20260664?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Laura Lahtinen karsiutui perhosuinnin finaalista lyhyen radan MM-kisoissa",
-      "desc": "Aliisa Soinin taival 100 metrin perhosuinnissa päättyi alkueriin.",
-      "date": "2026-12-04T14:09:22+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260664?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2hLM05uT0xaWmxTaVRJOHJvb2dldmxDbjkyd1VLZWdLbnBBQlFXTDdvZkFzdXoxVFFBQkVkOWZtaFBuOGtSU3BGbGJLdEowSmh4NWtmMWRtSFFqaUlEWlhqSER1T3hDR2RLS1BMa0dTSDVrOEdfdF9BNVRqdU51SEQwT3lwQS1tbldoMnl0QWs4OEg2NFR6N0FBN2ZZTkNUTVNlQVQyUkR1VXpjdHE3VUpn?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -620,16 +670,6 @@
       "date": "2026-12-04T14:00:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2hLM05uT0xaWmxTaVRJOHJvb2dldmxDbjkyd1VLZWdLbnBBQlFXTDdvZkFzdXoxVFFBQkVkOWZtaFBuOGtSU3BGbGJLdEowSmh4NWtmMWRtSFFqaUlEWlhqSER1T3hDR2RLS1BMa0dTSDVrOEdfdF9BNVRqdU51SEQwT3lwQS1tbldoMnl0QWs4OEg2NFR6N0FBN2ZZTkNUTVNlQVQyUkR1VXpjdHE3VUpn?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20260628?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Vilma Nissinen avasi suhdettaan Alexander Stubbiin – herkistyi puhuessaan Linnan juhlista ja puolisonsa mummista",
-      "desc": "Vilma Nissinen oli perjantaina upeasti yhdeksäs maailmancupissa. Linnan juhliin osallistuva hiihtäjä puhui itsenäisyyspäivästä ja puolisonsa mummista.",
-      "date": "2026-12-04T13:53:48+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260628?origin=rss"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/04/kaupunginvaltuuston-vuoden-viimeinen-kokous-maanantaina-712",
@@ -680,16 +720,6 @@
       "date": "2026-12-04T11:10:31+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/alueelliset-palvelut-ja-liikuntaolosuhteet-paranevat-kulttuuri-ja"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazg1ZzItYlk2T01HX1JLWnFHMzZWdWRYMEI2VEpTRjQ1cDdhWUdQZk9DSVB0RHF0ZXdGbmF6V01td3N4ZG8xcno1M0R1NVdWVGNVdk0wc3NrNlF4QzJVS3NVcmRyQlJFMTF3MksySS04OVJkZUQ4UEZTWnNyMVNNR0MtUlg5TTBDZ0E?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Tekoäly voi aikaistaa kvanttiuhkaa - Elektroniikkalehti",
-      "desc": "Tekoäly voi aikaistaa kvanttiuhkaa &nbsp;&nbsp; Elektroniikkalehti",
-      "date": "2026-12-04T10:33:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazg1ZzItYlk2T01HX1JLWnFHMzZWdWRYMEI2VEpTRjQ1cDdhWUdQZk9DSVB0RHF0ZXdGbmF6V01td3N4ZG8xcno1M0R1NVdWVGNVdk0wc3NrNlF4QzJVS3NVcmRyQlJFMTF3MksySS04OVJkZUQ4UEZTWnNyMVNNR0MtUlg5TTBDZ0E?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/04/emil-aaltosen-puiston-uudistettu-leikkipaikka-on-valmistunut",
@@ -1012,16 +1042,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlgwZjJBOEZ0NjFiYnZvY0hyX01FLXNUMGJOU1hBa2lGVXBIdmZYODkxSmZjV0FrbnVmZGQ3WUQ5NHFxOVVNSjR4Uko3eUtsUE5nZU4za1NoWUFObU9seDBiRkFsa1RXcEIxQVJYNU1hcGgwcmsxRlJzSGhJeG1HRjBzZ3gzellPd2V0T2FEVWwtei1kOXdMR19fWTBHZw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybkRHeTJzVDZZMFNDZ0xiSDJUa2p1aGFjWDJVb1ZaVnBEUDBFRE5EaVg3ZmRsSmxqNDdWUGtBckJuZ1hxc1E0Ni1DcmxYOExTeUtyS1M3bndZczktd0ZQQUpjNElUX1JhNFo3TEJndHYyMFFo?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Tekoäly rynnii sijoittamiseen – OP:n johtajalta varoitus - Tivi",
-      "desc": "Tekoäly rynnii sijoittamiseen – OP:n johtajalta varoitus &nbsp;&nbsp; Tivi",
-      "date": "2026-12-03T11:45:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybkRHeTJzVDZZMFNDZ0xiSDJUa2p1aGFjWDJVb1ZaVnBEUDBFRE5EaVg3ZmRsSmxqNDdWUGtBckJuZ1hxc1E0Ni1DcmxYOExTeUtyS1M3bndZczktd0ZQQUpjNElUX1JhNFo3TEJndHYyMFFo?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTFVQT3gxSFRIRVRISmxSTUFzX19ISThUNlFqTGVXQWNGcnVVYmpISkNTeUNsdmVrSmVRZTFDWnBIWjU1b1lnMVNlX0Nnc1ZVUGV0dUs1dXRIMV9TM2p0RGFOUlJ1eW1INlQ0dTgyOGx4R04tbUVfdW5kWmxzR0t2bjMzc2VpYW9jaHlF?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1090,16 +1110,6 @@
       "date": "2026-12-03T09:00:07+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/03/harmalan-leirintaalueen-ympariston-viheralueita-kehitetaan-luonto-ja"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather - weisradio.com",
-      "desc": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather &nbsp;&nbsp; weisradio.com",
-      "date": "2026-12-03T08:44:57+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/03/salibandyn-miesten-mm-kisat-alkavat-tapahtuma-nakyy-katukuvassa",
@@ -1220,6 +1230,16 @@
       "date": "2026-12-02T20:11:33+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260280?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekhkLWJPbmpwZUk2UTN0SUdNaVhnS0M3NU1iOTh0VUF1UWg5VTlJM2Q3ZlRKVXBXZkdxaXMzTHRiXzM2NVF1R2M3U1pPYS1CRUZ1QnZUQUREZFdRZEJPU2M2aFk5VFQtWFp3S1VNOWV5MUxUZk9Qb1ptRFV1Wkh1UVVGM0JxT29YNHJod3pqcUhuNDZwel93VERyVWw2VXc3UFRLWm9LeW9fUVk?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS - Fierce Pharma",
+      "desc": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS &nbsp;&nbsp; Fierce Pharma",
+      "date": "2026-12-02T19:46:05+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekhkLWJPbmpwZUk2UTN0SUdNaVhnS0M3NU1iOTh0VUF1UWg5VTlJM2Q3ZlRKVXBXZkdxaXMzTHRiXzM2NVF1R2M3U1pPYS1CRUZ1QnZUQUREZFdRZEJPU2M2aFk5VFQtWFp3S1VNOWV5MUxUZk9Qb1ptRFV1Wkh1UVVGM0JxT29YNHJod3pqcUhuNDZwel93VERyVWw2VXc3UFRLWm9LeW9fUVk?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20259997?origin=rss",
@@ -1382,6 +1402,16 @@
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IRTZYdDNaRlR0WnBzQnNkRlI4VzZnMUJOalNvWG8xUGxrNENXeFRwaGUwa2J4VDd5TXB1R2VxLTFwUQ?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk92RXNJd09lZlFwZnE5NnBKdktMZW1VaW5TQ3RyNmhVSXJPa19wMUpta2NYQld6a0ZTVkswUmNMZXFaQm9Da2tQT2hEYjRmVFlLY3ZaYVJleUtzRFFLaWdJV1N5MGt1TWRCTFk4QXBBMG5GcWo4eVJDQ3l5QVY4QTRpaXZZSFFCWE5RZzU2eW50OU9zZDk2SUFRVXZOSTU5enc0LTBiaC15dw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Alustoihin upotettu tekoäly - Vaasan yliopisto",
+      "desc": "Alustoihin upotettu tekoäly &nbsp;&nbsp; Vaasan yliopisto",
+      "date": "2026-12-02T10:36:07+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk92RXNJd09lZlFwZnE5NnBKdktMZW1VaW5TQ3RyNmhVSXJPa19wMUpta2NYQld6a0ZTVkswUmNMZXFaQm9Da2tQT2hEYjRmVFlLY3ZaYVJleUtzRFFLaWdJV1N5MGt1TWRCTFk4QXBBMG5GcWo4eVJDQ3l5QVY4QTRpaXZZSFFCWE5RZzU2eW50OU9zZDk2SUFRVXZOSTU5enc0LTBiaC15dw?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaDdyN3lueFZtR2xibURHQjFwQnE4NnFOSTBxOGxTRllUTk45dVltZEo0WXJVQ1FuRnM0aFpWbDZjemw1NGQyVWIwdzZIN2l6Sy1uVnZKeEJiRmVNbTJ2OHF1eW5UcVpWeGdzWUFVc1RMUmt2eUdGaEZxYndHZGxPVFh0NzdXRXJXVE4xb0g4aXBrSVRNZ1ZlNE5zWWNPSFRDOU43TWZEU0xKTS15a0VqZl80YTh4NFFXcjRZcTFCSkYtMGFWT2EzcmdLWU1ERWhJTzhLNm9uTlVMWTNhNV9nVjdNVnhxY1lsN1RPb2hJa0VtdDdmVjlVYlY3b1dnVDY1d0lnMzRzVGN4RTNKRFU4RldYSmZzaGh4T3c?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1482,16 +1512,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/01/tasanteen-eritasoliittymaan-liittyvat-katusuunnitelmat-hyvaksyttiin"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find - TechCrunch",
-      "desc": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find &nbsp;&nbsp; TechCrunch",
-      "date": "2026-12-01T18:59:25+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmE1b1RJV1g4VmtDUl9uZ2djNGtJR1N0dzNsbGZHb01nZDFIWFF5dFI5T0YzWk9BZktteUxDWGNnU3AwWFpVNlRTaUVVQWVHc1ZxbnVDcVA2NGVseFRxTVMxWW93N3pGelJjME9ZS0V4N0hKb1VfY0U4WmtKRDlkOGFjZTBYM21ZdldFTHhhNW1XNGFzRTVxYWdpRDFQSmRHZG16SUR3SjdESHc?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/01/olkahisten-haapakorven-ulkoharrastamisen-suuralueen-asemakaavaehdotus",
       "cat": "Päätöksenteko",
       "icon": "🏛️",
@@ -1540,16 +1560,6 @@
       "date": "2026-12-01T14:02:15+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiUHVOYmg1ZFFIZ2tUcWZ5RmQ3Ulplc0wtSTVVTjBXQ1ZKQ1RBSndQTDRGNS0wV1ZRRjkwUlZfQ0RfT1k3ZkRHSGVNWkhUN1M0ZXJlX2RUTzJEZWpCUngw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Multi-large language model systems exhibit robust semantic collapse - Nature",
-      "desc": "Multi-large language model systems exhibit robust semantic collapse &nbsp;&nbsp; Nature",
-      "date": "2026-12-01T13:38:50+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiUHVOYmg1ZFFIZ2tUcWZ5RmQ3Ulplc0wtSTVVTjBXQ1ZKQ1RBSndQTDRGNS0wV1ZRRjkwUlZfQ0RfT1k3ZkRHSGVNWkhUN1M0ZXJlX2RUTzJEZWpCUngw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3k2eTd0ck1GNC03VFFaOXBoMWpKdmhHLVc0MzNqYWwwWGJFdllaUkllQTg3cmF3OFNlUFA3ZEx0LXFGTjNucUg4T0ljcWhsUWJSb2VZWDYwYkNhMUZ5VWlhR3k5eW1BT3dFNkZXd2dKUnRIWFFoOVZoTmtTSkNBT2JPR0Z3NWs3c05VZ1U5OUp2ZFgxWmtNQnIyZ24yVUZvU3Y4eFNYX21hVmdtWUxVUDAwTlBiT1UtRXZ0elVn?oc=5",
@@ -1610,16 +1620,6 @@
       "date": "2026-12-01T09:45:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UU3V2MHZlSWtSWnpGTVJyaHZWdENtZk9kU0VId1pnSXh2WlE5ajFQQUxXeUp3cUlsUGUwU2JqcDBiX0tROXloNUp0SjBtN3FabF9zRTBUWTdxWWVnbmh0Ulc1Yjg0aVBfc0ZUOHhwYjJZYUpLaXhUOVpVbzFZZw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmRUbndDLUFKeXFscFRHNjRfMENkaXozN3lDMkRhdGdfdi1SRFBKcGJidTZtRzZfTld1bWdRUXZVMlBRR1I4UWZ5Sll6Wk83b0RKdUl5MVNPaEhsNUlZWUVGTFY1cjlfRnFRUjY4Z0dlNkVRV3h2QzJCenhXMnNIMHprZGhvOFZlZGV0clBpVDlFWDFiU3h1NEpMZ3dWZ2RHakh6QnlJdS1XOHI1LTNGNlhTT1JDZTNubXZ4d3VhYw?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Joulun tunnelmaa ja musiikin iloa altaassa – teemavesijumpat kutsuvat liikkumaan - Jyväskylän kaupunki",
-      "desc": "Joulun tunnelmaa ja musiikin iloa altaassa – teemavesijumpat kutsuvat liikkumaan &nbsp;&nbsp; Jyväskylän kaupunki",
-      "date": "2026-12-01T08:02:09+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQmRUbndDLUFKeXFscFRHNjRfMENkaXozN3lDMkRhdGdfdi1SRFBKcGJidTZtRzZfTld1bWdRUXZVMlBRR1I4UWZ5Sll6Wk83b0RKdUl5MVNPaEhsNUlZWUVGTFY1cjlfRnFRUjY4Z0dlNkVRV3h2QzJCenhXMnNIMHprZGhvOFZlZGV0clBpVDlFWDFiU3h1NEpMZ3dWZ2RHakh6QnlJdS1XOHI1LTNGNlhTT1JDZTNubXZ4d3VhYw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeE84djJ2TWs5dzVvdDd1V2ZVems3Tlh0UWlUVkhGTHBBMXdkQzBlUGF0cjRCLU5USUt0NGtCeGZDeGVQZHF3bDJyYjZ6QzkwUWJ0N0xIRjZMa185Z1VlOWEzVGZzM3I0YkV5aGEybkw0Q2N4bDFISXBjQ2g2MlV5M3drQ1Qydw?oc=5",
@@ -1882,6 +1882,16 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2szMG1Eai0wY2IxdXg2ZGJsY213dFgwcTdJUUwxcGlSUWhDU3JTMGMxeDF0VWI0WUs3dVhYWU1ScHhJa2ROa3BBVzlldlhaYkcxbGdMMmlPaldZcURWcjJmbUVHTTZKVlQ5ZlB1bmVxaWpRWERwaGM1YkxaSHl2TGlsTmV5STU2R1k4ZDlTSk1KU0tYT0U3b3ZiXzA4ZzhUU1NwM0VpRzNpMHhm?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "A.I. Has Upended Math. Is Physics Next? - The New York Times",
+      "desc": "A.I. Has Upended Math. Is Physics Next? &nbsp;&nbsp; The New York Times",
+      "date": "2026-11-29T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRzliUkZ4MXBfUDFpLXdhSmN2NGFreDhvSEhsVzJPOFJhM1EyR0ZmeGNUZ1hSVmkteWc4ODhLcW1wLWY3Y1hqZ3hFZnl3YXZGZlZUOXl0d05XdjZnRHFGTloxcFdLMS1janU0S1g5UUctSE5JQ1hZ?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWtKMzBwVERQWE1EWS1URXdGZktSdmVLTXk3czk3WkRNR1Q3TGxGZkRvcmg5bk0tUlV1Z0FHYm5aemhXazc5THFwem5YTjFrQnhDSlNBMEFGNThWYWFPVEpiakJNR0JOSmlRQkhZNnJ2SFNkWEtsc25LbkRtVWNCZlZoaERMYUdldU1z?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1982,6 +1992,16 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmhtOFlVSDl6djhfQXFzUHEyYXRYUzNOcVhibVJkNGpoNVRIMmhtWnZHWl85ZkxFTFI4RmFNM3dyVF9PX1NvY0RpOXhpM2pwX18xeEJfc1FWTE5SdGJ0MTF0V2h0eUVYdTE0SFNiR1h6VWdfanpJODIwV2pnek03bWdiaUZPb21HRmVTU2FuUUhJaGFJYkVGX1pmTGNBRGN1Wkg0bFlJc2p6dVpq?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU1QeW0zWUs5ay1yNnJtcGY5bWxZZmtYRl9Ua0VtTHZNM2d5VkhvR3FWNzFnYkpJdi1XN3ZNbE1kRklhRzEzenk2cTllbEljallDcGpPdGp6bkh4cjVSOUU2bkY3SDBOY3FVclg0Z1NiSlFVMEtUYnFWZC1oRXY4cExibU9IcnQ2eXNZUGdMWGRxdFpxcG1xR1N1V3NkdHZoQWw4UktIeVUzMnNxbGdXR2tYV3NNS3F4ZEdpenlDbw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "London sports groups see big opportunities in planned $80M community centre - CBC",
+      "desc": "London sports groups see big opportunities in planned $80M community centre &nbsp;&nbsp; CBC",
+      "date": "2026-11-27T10:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU1QeW0zWUs5ay1yNnJtcGY5bWxZZmtYRl9Ua0VtTHZNM2d5VkhvR3FWNzFnYkpJdi1XN3ZNbE1kRklhRzEzenk2cTllbEljallDcGpPdGp6bkh4cjVSOUU2bkY3SDBOY3FVclg0Z1NiSlFVMEtUYnFWZC1oRXY4cExibU9IcnQ2eXNZUGdMWGRxdFpxcG1xR1N1V3NkdHZoQWw4UktIeVUzMnNxbGdXR2tYV3NNS3F4ZEdpenlDbw?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2020,16 +2040,6 @@
       "date": "2026-11-26T11:51:49+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkhmRmdOektPcE9GaFVuS2RnTTFlSVh4ZERla1VsTThuLXVNd3lMRnE1bDNZUGh5LW9WRkh5WUNRX2pLajFKN2pQVTRjOGcya2ptYlVoRzVTTG92VFhyakh3ckJaV3I2UVcxaGE3TUxDMnY5aXNCcjZ3Rm9IZnVXb3dkMy1PbjRTcGxsTFBfWnN4bVJjeUxJVDd4Zk8tZ2hD?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYW1sbk1BMnI3ZTFKTjZDMjV1Q3hhajBEODVNOXMzel9IanUydU5DOENwRXA5U3NULXRrVUhsOEpLbEFVX2tZYTQ0TWlpcFNVcmVTaENMVlNySy0wVF8wYmppRl9kenozMHlhX2xSY19vUXNZbGtxbXllVUhaUXRXRGkxTDFvOWRzdHBZSmdKYVBKS2c?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Vitamin D Yields No Added Bone Density Gains Over Exercise Alone - Bioengineer.org",
-      "desc": "Vitamin D Yields No Added Bone Density Gains Over Exercise Alone &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-26T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYW1sbk1BMnI3ZTFKTjZDMjV1Q3hhajBEODVNOXMzel9IanUydU5DOENwRXA5U3NULXRrVUhsOEpLbEFVX2tZYTQ0TWlpcFNVcmVTaENMVlNySy0wVF8wYmppRl9kenozMHlhX2xSY19vUXNZbGtxbXllVUhaUXRXRGkxTDFvOWRzdHBZSmdKYVBKS2c?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTVzRUU5NE40akd1Z3lGXy1MNGllSVpISXQ5Q2JUalExZWItMC1MQ1Q0VlpTcGVtM0lQTDFEVnV2dFRoLUV3LUFTallBNXNBV2w2VHQyaVdwdTFDcGRxU1JHTXROb1A3UzM2cUJzMHdwZFR5dkhRbWpOLXo5TU1GY043SmdBamU4YkRPSWQyc1IwYVlWWHdrZnVpczJqZWVQUEtYZEJxVEI0blhzTUZJOWw4QVM?oc=5",
@@ -2192,16 +2202,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CTkRvdzVfVUxzTzh4c0ZsTXNSZHVEdzR0aGNtYm1vRnlDaVY0MXBnSXVPOXYzTE9fSzNXN3JxRm9YaDhBNDBPby1iQ1JSYS1QQk01ZG5Hel80RzdpLXUw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2JPVnl1NmJHNGhha2lyeGw1UEtZUG5fTFRPb2kzaWwzd2w4VEozeEJZSjVFemxtakUyQ0VBYTFOR3hXU0czekNuMnRCRUVDZWJ5YnRNdUd1U0w4eVJyT0FQbFFRbEdhcV84Uy12c0xVNlpKUWJZQUMxU3BuZU85eHRPVGFuMmtGblkzR1ZFajlQVHM3TWRmRHVvemN6eEtZWHV4Z295Q3hWdw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Physical Activity Questionnaire Shows Limited Criterion Validity in Karachi Youth - Bioengineer.org",
-      "desc": "Physical Activity Questionnaire Shows Limited Criterion Validity in Karachi Youth &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-19T21:40:44+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2JPVnl1NmJHNGhha2lyeGw1UEtZUG5fTFRPb2kzaWwzd2w4VEozeEJZSjVFemxtakUyQ0VBYTFOR3hXU0czekNuMnRCRUVDZWJ5YnRNdUd1U0w4eVJyT0FQbFFRbEdhcV84Uy12c0xVNlpKUWJZQUMxU3BuZU85eHRPVGFuMmtGblkzR1ZFajlQVHM3TWRmRHVvemN6eEtZWHV4Z295Q3hWdw?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRmNHNWVuYnFaRktEelJxb2pONDlydThnUFhSNTJ6ZzR1eXc4OVVhempXQmtkZXR4b2FSWHVRcms1X1Z1SFJ2UTBKUWxFSnRQY3ZXeEIwVzgtZW1LWGlLNTJrX1lSQ2pGX1Jla045UjhXYzlTMExDY1lUSVkzNHRDUW8zOVJvYmxFX2E0OHo1SlBvMnBYTnk0NndoT3luWjRSRVo4TjRQNHZUUVNlVUtXYThtenR4WEFv?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -2242,16 +2242,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWpPM1FVQXRkWmF1NHpVSHFXN01GcEptUkJHTmdZYWdFV2g2d1VGY3JwZXRLd2thRWxoSkMyWmM3RmQ3V0xxaUhxYzJTTjYtVzZhYmF4VTZrVUJuYXRMX1JRN1N3Q2dWVE5XSVotOFdfMWRwSy1RQWdwT2FObzN3NDRFMG9mY055Y2J0TlpzNmF5N20xTFk0b29VQXR2WjBHNVdCVllmeW5sSTBjajZ2OElTWdIBwwFBVV95cUxOYWpmM0UzdndTMzk2aGlkQTduTUZoZUk1RXRBOEVpSjNCTlA1eHdNRWxpR3IwQlA1dGxzMVlEdGw4VXhzMHF1OHlFcXRiaVVsR0xfaWhrSmJtV1BtLXVFb1BkbHEtNGVReHlnYkxSdUN2OUJReWJMTkUyc0tuOGN1bGM5Y1N0XzdyRVlaajFCLVRORTRPbTNmbGdadTNmNjhwbm5uYmxwV3ZVemdsNy1zOW1pYWVydUFzS2JNbl8yWkMtZkE?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Daily links between rumination and physical activity in major depression and borderline personality disorder - Nature",
-      "desc": "Daily links between rumination and physical activity in major depression and borderline personality disorder &nbsp;&nbsp; Nature",
-      "date": "2026-11-19T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNW1Tb19EenczaGpxcGt0Q0FycjVlQjRTT1pKWVZZUFo1bWVBaDk1SHVzOEpoQlFDUWNwYmFwcXZYSzg4VkhvMVFDYlFlbmdqOGZNTmd0ZTZSU19YSXZBMnFhWU9odDBUVU1QSFU1QUtWcUhNNF9iOGd5c3VhTlVkMHdMZlc3blFKTTFJYVJfYnZVcVlTNFNjTjRidFRwM2Rydlo2ZzR3d1NYUm8wSlRReFpibW1YTXhqR0hScmNjN0pGWko2djRJR3lrLVRCQ3RLdXc5dEpkbGlqOWlHSmUyS1paR1k?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2260,6 +2250,16 @@
       "date": "2026-11-19T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNW1Tb19EenczaGpxcGt0Q0FycjVlQjRTT1pKWVZZUFo1bWVBaDk1SHVzOEpoQlFDUWNwYmFwcXZYSzg4VkhvMVFDYlFlbmdqOGZNTmd0ZTZSU19YSXZBMnFhWU9odDBUVU1QSFU1QUtWcUhNNF9iOGd5c3VhTlVkMHdMZlc3blFKTTFJYVJfYnZVcVlTNFNjTjRidFRwM2Rydlo2ZzR3d1NYUm8wSlRReFpibW1YTXhqR0hScmNjN0pGWko2djRJR3lrLVRCQ3RLdXc5dEpkbGlqOWlHSmUyS1paR1k?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Daily links between rumination and physical activity in major depression and borderline personality disorder - Nature",
+      "desc": "Daily links between rumination and physical activity in major depression and borderline personality disorder &nbsp;&nbsp; Nature",
+      "date": "2026-11-19T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01TVdPZGxEV244aWlqQ1hOcllJVzZ5UE5YNDloeFI4bm1xaE85TXdvcWYtZTRPSXduR1FOVlVmaGhYdmhXZldrYllTYy1leGc3YThId0xaS1pCWVNHOGdB?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFQ4ZXpFRXZRNTQxXzdKVjNpNV8wUVFkeXk0ZFZycEVZWUFrZkQ5Q3NILVJmcDVJbG5YTUpqZlFKZmxXeWJXekRHWFI3dTY5QVRIZWhkVmxxM0Ixai1Xa01saFEtTTZudlpnMzlTTmFhWTdGSVJhM3Z1QW9aVTY4WElEV1lJY0VkRkhlTi16YjBxMm52a3FkOGw1QjJfOC1Ybi16VS1sWGFwdXo4WTByU3RmbWYtUHlybkhJNW9lWTg3djNVRFE?oc=5",
@@ -2310,6 +2310,16 @@
       "date": "2026-11-18T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFF5RTEwQkwxOHJvc3FYN08ySmZjbUpoNTl6el9jMDRGMUpvVi1oOW03MFZFcncweXA3ZXhtQzdIOURidUhRRFRxa2huazJNR1NydlJKeDZWOVUydTV5c29OSjJXU0VjM25rTE43Wk1xOFd6YlhQTVJjaUZfY0Y4bF9Rc09PMHg0UTFBVHNNZVRqQnpFY0s3NjdVT0xnMWlLTGc?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBueTRuMllOVThuR0g3bm12QmxLWWVfbEZYRGwxSW5vSVc3X2Fza2lmekxmcnVMUUFHVk5OVGhueXlZS2xTNWJ1LXVuRjF4cDBnU2Rjd0VXZnV6a0RtNFA2eS00UFlfOE50Wmx2aTN2SDFkUEZaSnJzYld4T1c?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "From “Tech Fear” to Digital Self-Efficacy: A COM-B and TDF Analysis of Tele-Exercise Engagement in Older Adults at Risk of Falls - medRxiv",
+      "desc": "From “Tech Fear” to Digital Self-Efficacy: A COM-B and TDF Analysis of Tele-Exercise Engagement in Older Adults at Risk of Falls &nbsp;&nbsp; medRxiv",
+      "date": "2026-11-18T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBueTRuMllOVThuR0g3bm12QmxLWWVfbEZYRGwxSW5vSVc3X2Fza2lmekxmcnVMUUFHVk5OVGhueXlZS2xTNWJ1LXVuRjF4cDBnU2Rjd0VXZnV6a0RtNFA2eS00UFlfOE50Wmx2aTN2SDFkUEZaSnJzYld4T1c?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXVGMmtIeXFWTkh1Ync3UGhDOXVpU3c4dGN2RTNTa3pIdTh1Tk1NTXc0YkFvcUdrZUI3YnBWYTdvVFA1bFhLdlVNVHhOUDM4aDVnUVVCSEEzRW9CSmNZOE9GY1MxM3ZuZTFYbEEzTXZkNVVQTlJKYWlSZUlfazMtVW5oT2JfeTE0cVVZS2NKSm5FeDFPOE9jRHlDSVlUd1U5WVFmLUMzLUx3c3Zud3JMOU8tSQ?oc=5",
@@ -2490,16 +2500,6 @@
       "date": "2026-11-13T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVVJa2JOMnhFYmF4VWZEVkZ0V1lWb0N3N25qckl6Q1FTbmhfaVQ2anBXcWZsNlFmajhQcWRTc1Y5bzVaclpBOTNYN01ZZElkSnNiX1JyN3NLdlhzS0pjbG43Mmt4U3BZUmNLT2Q3Sk5ORnR5YWtqUEZVLU41ZlM4cEFBb08wb0E5cS1TYlhudzFQNnFjSWp0SjJrWDN6QWlZUTM3X0RlUE9PZWhrakctNy1XTWtfdw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTlPNTQtVFRRbUwyUVN5bmlNRXR5YkRNemY3TDRsNmhVaHNPXzdxTnhreUxXUHpsWnJ2d080ajJHdkJtQ3hFcDhndk14TUJ2MW45MHRyWGt3QW5mZVMyVkhLRHJ2YnN2ZkFCd1o2NXhWWjg3U002R0ppUXllQkx1S2s2a0lGenlqTjhpRFB4YWxDVUlIWTBKdFc2RWg1VXBYVmVacmNDR2N0NXNXSk4tTWtjZUdwTlVkaUZj?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Research Shows Diet/Exercise Tracking Has Minimal Effects - Psychology Today",
-      "desc": "Research Shows Diet/Exercise Tracking Has Minimal Effects &nbsp;&nbsp; Psychology Today",
-      "date": "2026-11-13T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTlPNTQtVFRRbUwyUVN5bmlNRXR5YkRNemY3TDRsNmhVaHNPXzdxTnhreUxXUHpsWnJ2d080ajJHdkJtQ3hFcDhndk14TUJ2MW45MHRyWGt3QW5mZVMyVkhLRHJ2YnN2ZkFCd1o2NXhWWjg3U002R0ppUXllQkx1S2s2a0lGenlqTjhpRFB4YWxDVUlIWTBKdFc2RWg1VXBYVmVacmNDR2N0NXNXSk4tTWtjZUdwTlVkaUZj?oc=5"
     }
   ],
   "sources": [
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 11,
+      "count": 14,
       "reason": ""
     },
     {
@@ -2521,7 +2521,7 @@
       "name": "Yle",
       "category": "Tampere",
       "ok": true,
-      "count": 15,
+      "count": 16,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "reason": ""
     },
     {
