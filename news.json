@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-09T02:59:51.648694+00:00",
+  "updated": "2026-12-09T05:22:39.869085+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20261283?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Maailmassa tapettiin 35 toimittajaa työnsä takia kuluneen vuoden aikana",
+      "desc": "Määrä puolittui edellisvuodesta. Se kertoo siitä, kuinka poikkeuksellisen paljon Israelin armeija tappoi toimittajia vuosina 2023–25.",
+      "date": "2026-12-09T07:00:45+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261283?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261208?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Mikä oli Zelenskyin Suomen-vierailun perimmäinen syy? Asiantuntijat: Zelenskyi sai sen, mitä halusi",
+      "desc": "Zelenskyin vierailu lähettää viestejä niin Venäjälle kuin kotimaahankin, arvioivat asiantuntijat.",
+      "date": "2026-12-09T06:30:35+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261208?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261379?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Tänään on laajalti poutaista ja melko pilvistä",
+      "desc": "Lapissa tulee heikkoja lumisateita.",
+      "date": "2026-12-09T06:02:36+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261379?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261244?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Suomalaisten hiihtäjien alkukausi on kaukana flopista – Perttu Hyvärinen hehkuttaa lukuisia onnistujia",
+      "desc": "Tilastot paljastavat, että suomalaiset hiihtäjät ovat aloittaneet maailmancup-kauden mainiosti, vaikka kritiikkiäkin on kuultu.",
+      "date": "2026-12-09T06:00:35+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261244?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261378?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Ruotsin valtiopäivät äänestää ensi vuoden budjetista",
+      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "date": "2026-12-09T05:22:03+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261378?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261377?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Indonesia evakuoi yli 5 100 ihmistä levottomuuksista kärsineestä kaupungista",
+      "desc": "Viime viikolla väkivaltaisiksi yltyneissä mellakoissa on kuollut yli 60 ihmistä.",
+      "date": "2026-12-09T05:17:00+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261377?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wTWdxV1RhQ18yZnFNcl9xNmpKak1RTXdCTlNEenhib1F1bXRvZ2k2SEI5bm9yTFduQ3p0eXpMZ1ZVZw?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Keskipohjalaisten lasten ja nuorten fyysinen toimintakyky parani taas hieman – tilanne ei silti ole hyvä - Yle",
+      "desc": "Keskipohjalaisten lasten ja nuorten fyysinen toimintakyky parani taas hieman – tilanne ei silti ole hyvä &nbsp;&nbsp; Yle",
+      "date": "2026-12-09T05:07:46+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wTWdxV1RhQ18yZnFNcl9xNmpKak1RTXdCTlNEenhib1F1bXRvZ2k2SEI5bm9yTFduQ3p0eXpMZ1ZVZw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVVZ2ODFXZXA2SEVudjFmaldRQ3RoN0hSWDQwQ0hsYnRxRjBnb215VXVOWldTSTdQemRtdnNlTmlTMHQ1WnlTYmVSSldNNm5mdGdUVDJqdFBUQQ?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Tekoäly | Metan kohuttu tekoälyavustaja saapui Suomeen - HS.fi",
+      "desc": "Tekoäly | Metan kohuttu tekoälyavustaja saapui Suomeen &nbsp;&nbsp; HS.fi",
+      "date": "2026-12-09T04:49:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVVZ2ODFXZXA2SEVudjFmaldRQ3RoN0hSWDQwQ0hsYnRxRjBnb215VXVOWldTSTdQemRtdnNlTmlTMHQ1WnlTYmVSSldNNm5mdGdUVDJqdFBUQQ?oc=5"
+    },
     {
       "id": "https://yle.fi/a/74-20261356?origin=rss",
       "cat": "Suomi ja maailma",
@@ -12,10 +92,30 @@
       "url": "https://yle.fi/a/74-20261356?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2S201Zlh3Qk85b2lUNzlJa193eWt3ZFlGWjM0QkxwMHplam1IeEVnaEppenRYVzBkMmtLLXp5OVM?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Vuosia valmisteltu Österbladin tontin kaava nytkähti eteenpäin - ts.fi",
+      "desc": "Vuosia valmisteltu Österbladin tontin kaava nytkähti eteenpäin &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-09T03:56:10+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2S201Zlh3Qk85b2lUNzlJa193eWt3ZFlGWjM0QkxwMHplam1IeEVnaEppenRYVzBkMmtLLXp5OVM?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBUQzdVVW44c3BPU3ZQS01mR29YYk9MUERkZXE5bUJDVGtBRjhVdDVITE5MdElYZGlwV0xRUlFlVlo?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Tätä kaikkea Artukaisten uuteen liikuntakeskukseen on tulossa – katso, miltä siellä näyttää nyt - ts.fi",
+      "desc": "Tätä kaikkea Artukaisten uuteen liikuntakeskukseen on tulossa – katso, miltä siellä näyttää nyt &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-09T03:22:59+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBUQzdVVW44c3BPU3ZQS01mR29YYk9MUERkZXE5bUJDVGtBRjhVdDVITE5MdElYZGlwV0xRUlFlVlo?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20261375?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "AFP: Tunnettuun pilvenpiirtäjään osui ammus Riadissa – toistakymmentä haavoittui",
+      "title": "Tunnettuun pilvenpiirtäjään iskettiin Riadissa – toistakymmentä haavoittui",
       "desc": "Huthit ovat marraskuun jälkeen iskeneet toistuvasti Saudi-Arabian pilvenpiirtäjiin.",
       "date": "2026-12-09T01:56:03+02:00",
       "source": "Yle",
@@ -40,6 +140,386 @@
       "date": "2026-12-09T00:05:38+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261337?origin=rss"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11759",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "desc": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11759"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11765",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "desc": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a Libre…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11765"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11766",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "desc": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects mu…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11766"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11771",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "desc": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infer…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11771"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11820",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "desc": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11820"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11826",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "desc": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11826"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11856",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "desc": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable sta…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11856"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11870",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "desc": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizo…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11870"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11929",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+      "desc": "arXiv:2612.11929v1 Announce Type: new Abstract: Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems i…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11929"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11933",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+      "desc": "arXiv:2612.11933v1 Announce Type: new Abstract: Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to t…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11933"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11961",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Debugging Tools for Reward Misalignment",
+      "desc": "arXiv:2612.11961v1 Announce Type: new Abstract: Training a reinforcement learning (RL) agent with a misspecified reward function can induce undesirable behavior, and writing a reward function that fully capture…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11961"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11965",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+      "desc": "arXiv:2612.11965v1 Announce Type: new Abstract: Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations t…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11965"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11970",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+      "desc": "arXiv:2612.11970v1 Announce Type: new Abstract: A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11970"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11983",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+      "desc": "arXiv:2612.11983v1 Announce Type: new Abstract: Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and deci…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11983"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.11986",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
+      "desc": "arXiv:2612.11986v1 Announce Type: new Abstract: Thousands of benchmarks are used to evaluate AI systems and support consequential claims about capabilities and risks. Yet these capabilities and risks are often …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11986"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12003",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+      "desc": "arXiv:2612.12003v1 Announce Type: new Abstract: Biology is organized at nested spatial scales, from molecules to cells to multicellular neighborhoods. Imaging-based spatial transcriptomics (iST) captures all th…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12003"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12011",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
+      "desc": "arXiv:2612.12011v1 Announce Type: new Abstract: We propose Hierarchical Capability Diagnosis (HCD), a novel exploration strategy for diagnosing the visual question answering (VQA) capabilities of multimodal lar…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12011"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12016",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
+      "desc": "arXiv:2612.12016v1 Announce Type: new Abstract: When an agent acts, we normally take it to be doing something to the world rather than observing it. Reinforcement learning inherits this way of speaking and rout…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12016"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12036",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
+      "desc": "arXiv:2612.12036v1 Announce Type: new Abstract: Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the s…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12036"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12051",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
+      "desc": "arXiv:2612.12051v1 Announce Type: new Abstract: Symbolic regression aims to discover mathematical equations from data. While numerous search strategies exist, none is best on every task. Prior attempts to combi…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12051"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12055",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models",
+      "desc": "arXiv:2612.12055v1 Announce Type: new Abstract: Autoencoders that compress astronomical spectra into compact latent tokens are a key building block for multimodal foundation models. Still, standard reconstructi…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12055"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12067",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+      "desc": "arXiv:2612.12067v1 Announce Type: new Abstract: Many enterprise workflows apply the same procedure at scale, and at each juncture within a procedure, decisions are made about which path to follow. Large languag…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12067"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12108",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+      "desc": "arXiv:2612.12108v1 Announce Type: new Abstract: Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12108"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12118",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
+      "desc": "arXiv:2612.12118v1 Announce Type: new Abstract: Improving AI systems efficiency is a critical need driven by the increasing scale of these investments. Open data sets detailing the operations of AI systems can …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12118"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12159",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Decision Models Are Fast but Lenient Judges",
+      "desc": "arXiv:2612.12159v1 Announce Type: new Abstract: Decision models combine fast predictions with strong classification performance, making them attractive as automated judges of model responses. We investigate whe…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12159"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12163",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "desc": "arXiv:2612.12163v1 Announce Type: new Abstract: Computer-use agents (CUAs) often execute one GUI operation per model call, repeatedly processing a new screenshot and a growing interaction history. However, a si…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12163"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12169",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Content Clipping: Stabilizing Language-Model Training at the Data Source",
+      "desc": "arXiv:2612.12169v1 Announce Type: new Abstract: We propose content clipping, an approach to localize and correct training instability owing to data quality. The key idea is to explicitly address the relationshi…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12169"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12170",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "BLADE: Block-Level Adaptive Mask Discovery with Error Compensation",
+      "desc": "arXiv:2612.12170v1 Announce Type: new Abstract: N:M sparsity is the pattern hardware accelerates, but selecting its masks well is either cheap or good, not both: one-shot pruners leave a large quality gap to en…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12170"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12179",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+      "desc": "arXiv:2612.12179v1 Announce Type: new Abstract: Models trained for EEG-to-image decoding typically lose about half of their accuracy when they are evaluated on subjects they were not trained on. In this work, w…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12179"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12233",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Stress-Testing Plato's Key Across Training Corpora",
+      "desc": "arXiv:2612.12233v1 Announce Type: new Abstract: The Plato's Key finding supports the Platonic Representation Hypothesis by showing that factual representations can be transferred between language models with a …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12233"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12297",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Behavior-Informed Student Modeling in Programming Practice",
+      "desc": "arXiv:2612.12297v1 Announce Type: new Abstract: Knowledge tracing typically models student learning from sequences of problems and correctness outcomes. In programming practice, these interaction sequences can …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12297"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12306",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+      "desc": "arXiv:2612.12306v1 Announce Type: new Abstract: Explicit reasoning improves performance on complex tasks by allocating additional computation before answering. Whether these gains extend to multimodal knowledge…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12306"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12308",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+      "desc": "arXiv:2612.12308v1 Announce Type: new Abstract: AI evaluations increasingly inform model comparisons, deployment decisions, and governance, yet their scores are often interpreted without establishing how reliab…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12308"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12320",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "desc": "arXiv:2612.12320v1 Announce Type: new Abstract: Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as m…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12320"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12330",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations",
+      "desc": "arXiv:2612.12330v1 Announce Type: new Abstract: This paper studies a narrow form of self-improvement: can one persistent agent improve the state on which a fixed learning procedure operates (its experience, the…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12330"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.13113",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Metabolic pathway analysis for steady-state models of cellular growth in the presence of biological constraints",
+      "desc": "arXiv:2612.13113v1 Announce Type: new Abstract: Metabolic pathway analysis is a key method to study metabolism in its steady state (i.e., for constant concentrations of all internal molecular species) and null …",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.13113"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.12288",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "A differential geometry of gene regulatory networks",
+      "desc": "arXiv:2612.12288v1 Announce Type: cross Abstract: Two emerging narratives seek to understand the dynamics of gene regulation. One of these avoids the complexity of regulatory networks by taking a phenomenologic…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.12288"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.13591",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Percolation and contact correlations in fractal polymer networks",
+      "desc": "arXiv:2612.13591v1 Announce Type: cross Abstract: How many spatial contacts between monomers are needed to connect a folded polymer on the scale of its entire contour? We address this question by considering ne…",
+      "date": "2026-12-09T00:00:00-05:00",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.13591"
     },
     {
       "id": "https://yle.fi/a/74-20261374?origin=rss",
@@ -110,6 +590,36 @@
       "date": "2026-12-08T21:26:04+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261358?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TNW1qV3V4QzE0cE1kTUlZS28tWlJ1ZGJ1d2hXNGZFdTNLLUg0TEhNMzBHTE9ub1I4NHpQRkEtUGs?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Kesäkatu jää tauolle Tuomiokirkkosillan remontin ajaksi - ts.fi",
+      "desc": "Kesäkatu jää tauolle Tuomiokirkkosillan remontin ajaksi &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-08T21:24:13+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TNW1qV3V4QzE0cE1kTUlZS28tWlJ1ZGJ1d2hXNGZFdTNLLUg0TEhNMzBHTE9ub1I4NHpQRkEtUGs?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9lUlNTQUFyM0JPSHFoSk5WYUlnYmowb0t6RkF6ZklTb2liWmJaWjNLc3FYemNZaEFjWEY4Wjgzdjc?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "TS:n tiedot: Turun yliopisto lakkauttaa Seilin tutkimusaseman - ts.fi",
+      "desc": "TS:n tiedot: Turun yliopisto lakkauttaa Seilin tutkimusaseman &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-08T21:24:13+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9lUlNTQUFyM0JPSHFoSk5WYUlnYmowb0t6RkF6ZklTb2liWmJaWjNLc3FYemNZaEFjWEY4Wjgzdjc?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBwUmpDZHBfdGI2Q0M3WGY4UldoVEdZaEZSY0RrbVRldzFOZVVPUFlWRWZNRHc4ME1OWEs2NXAwTjI?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Muusikko Eva Louhivuorelle Turku on henkinen koti, vaikkei hän kaupungissa asukaan - ts.fi",
+      "desc": "Muusikko Eva Louhivuorelle Turku on henkinen koti, vaikkei hän kaupungissa asukaan &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-08T21:00:16+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBwUmpDZHBfdGI2Q0M3WGY4UldoVEdZaEZSY0RrbVRldzFOZVVPUFlWRWZNRHc4ME1OWEs2NXAwTjI?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20258658?origin=rss",
@@ -225,11 +735,21 @@
       "id": "https://yle.fi/a/74-20261359?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Arsi Ruuskanen mukana Skandinavia Cupin joukkueessa",
+      "title": "Arsi Ruuskanen mukana Skandinavia cupin joukkueessa",
       "desc": "Miesten joukkueeseen on nimetty myös Arsi Ruuskanen, joka kertoi lokakuussa sairastuneensa ykköstyypin diabetekseen.",
       "date": "2026-12-08T19:00:35+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261359?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCMEk5U2I3aWIzcUMxSnNEZEZVQU9pcC1SeWIwLVlPUmpqLVJIVUI3NEpObjVLTFI3emxnNGV1Nks?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Trump uhkasi lopettaa Ukrainan tuen, jos liittovaltion sulku toteutuu - ts.fi",
+      "desc": "Trump uhkasi lopettaa Ukrainan tuen, jos liittovaltion sulku toteutuu &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-08T18:53:02+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCMEk5U2I3aWIzcUMxSnNEZEZVQU9pcC1SeWIwLVlPUmpqLVJIVUI3NEpObjVLTFI3emxnNGV1Nks?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SQWlONHdYXzRLbUo3M2xTNG04ek9QWHIxLW03U1dZSy1mWWFWR0thOERLZWVpdGhWWU9nd01UODdCdUtNZzdjUzJrUWNfenpNWXRIOVlfTWd1NEVlMUg4?oc=5",
@@ -250,16 +770,6 @@
       "date": "2026-12-08T18:32:49+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261354?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261224?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Lasten liikunnassa toimitaan Suomessa juuri päinvastoin kuin tutkijat suosittelevat – nyt tilalle ehdotetaan Norjan mallia",
-      "desc": "Yhdeksän kymmenestä suomalaislapsesta harrastaa vain yhtä urheilulajia. Asiantuntijoiden mukaan se on virhe.",
-      "date": "2026-12-08T18:24:39+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261224?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20261357?origin=rss",
@@ -310,6 +820,16 @@
       "date": "2026-12-08T17:08:22+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWZObHR5WlUtZnVCUmRkQkRVay1ONFRpSVNUTHpQZ3Q0WkFfNnNFZzF6OFh1ZnRPMHlINktvZVBsSHU2dEVJSWNtdUxUX2x4UmJqU3RicTF0RGxsbVFDS2syeHRXejhGMTlPT09SMUdoQ2c5OFNUSEFrTjYyN01XR2FtTFg2czlHUmx3?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale - Google Cloud",
+      "desc": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale &nbsp;&nbsp; Google Cloud",
+      "date": "2026-12-08T17:04:25+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWZObHR5WlUtZnVCUmRkQkRVay1ONFRpSVNUTHpQZ3Q0WkFfNnNFZzF6OFh1ZnRPMHlINktvZVBsSHU2dEVJSWNtdUxUX2x4UmJqU3RicTF0RGxsbVFDS2syeHRXejhGMTlPT09SMUdoQ2c5OFNUSEFrTjYyN01XR2FtTFg2czlHUmx3?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20261100?origin=rss",
@@ -396,7 +916,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Analyysi: Äärioikeistolainen AfD mursi Saksan suuren tabun – vallanvaihto pikku osavaltiossa ravistelee koko maata",
-      "desc": "Valtaanpääsy Saksi-Anhaltissa ei ollut AfD:n päämäärä vaan ponnahduslauta laajempaan valtaan.",
+      "desc": "Valtaanpääsy Saksi-Anhaltissa ei ollut AfD:n päämäärä vaan ponnahduslauta laajempaan valtaan, Eurooppa-kirjeenvaihtaja Anna Karismo kirjoittaa.",
       "date": "2026-12-08T14:57:14+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261272?origin=rss"
@@ -416,7 +936,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Näin Zelenskyin vierailu eteni – katso kohokohdat",
-      "desc": "Ukrainan presidentti Volodymyr Zelenskyi osallistuu pääministeri Petteri Orpon järjestämään Ukraina-kokoukseen.",
+      "desc": "Ukrainan presidentti Volodymyr Zelenskyi osallistui pääministeri Petteri Orpon järjestämään Ukraina-kokoukseen.",
       "date": "2026-12-08T13:56:49+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261185?origin=rss"
@@ -466,7 +986,7 @@
       "cat": "Urheilu",
       "icon": "🏒",
       "title": "Hiihtäjät Davosin maailmancupiin selvillä – Iivo Niskanen edelleen sivussa",
-      "desc": "Davosissa hiihdetään ensi viikonloppun vain vapaalla hiihtotavalla.",
+      "desc": "Davosissa hiihdetään ensi viikonloppuna vain vapaalla hiihtotavalla.",
       "date": "2026-12-08T11:13:22+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261222?origin=rss"
@@ -516,7 +1036,7 @@
       "cat": "Urheilu",
       "icon": "🏒",
       "title": "Miesten lentopalloliigan karsintoja ei pelata keväällä",
-      "desc": "Sarjaan voi nousta joulukuussa alkavassa täydennysmenettelyssä",
+      "desc": "Sarjaan voi nousta joulukuussa alkavassa täydennysmenettelyssä.",
       "date": "2026-12-08T10:31:01+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261199?origin=rss"
@@ -712,386 +1232,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeFBDRUhoRnZEbmZwMjdsZUo4UTZ5dG9lcWlXc1NSQUo5NXVaMTR3SlJZLV9WTm5FVHRLV0M0WlFHZnRsN1VPZFpWVGlCa01vN2pKRGlibDd3Z3ZzbUpMRV93?oc=5"
     },
     {
-      "id": "https://arxiv.org/abs/2612.08011",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-      "desc": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, whil…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08011"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08012",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "State Tokens for Learning Agents: Steering Values After Training",
-      "desc": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CA…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08012"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08013",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-      "desc": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Informati…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08013"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08207",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "desc": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08207"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08225",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
-      "desc": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08225"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08227",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
-      "desc": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08227"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08240",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "A Common Decomposition of Errors in User Simulation",
-      "desc": "arXiv:2612.08240v1 Announce Type: new Abstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidel…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08240"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08245",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-      "desc": "arXiv:2612.08245v1 Announce Type: new Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with i…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08245"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08251",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Off-Policy Hindsight Distillation",
-      "desc": "arXiv:2612.08251v1 Announce Type: new Abstract: Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08251"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08258",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
-      "desc": "arXiv:2612.08258v1 Announce Type: new Abstract: When a language model roleplays a character, it may represent the character's beliefs separately from a role-independent representation of truth. This complicates…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08258"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08285",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
-      "desc": "arXiv:2612.08285v1 Announce Type: new Abstract: Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggr…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08285"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08291",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
-      "desc": "arXiv:2612.08291v1 Announce Type: new Abstract: Experience from a completed task can support later tasks only if an agent stores it in a reusable form, retrieves it when relevant, and revises it when later use …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08291"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08317",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Stress-Testing RL-based Capability Elicitation with Randomized Underperformance",
-      "desc": "arXiv:2612.08317v1 Announce Type: new Abstract: Reinforcement learning (RL) is increasingly used as an elicitation technique to assess the upper limits of language-model performance, including potentially hazar…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08317"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08322",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
-      "desc": "arXiv:2612.08322v1 Announce Type: new Abstract: Reinforcement learning (RL) is central to frontier-model post-training, both for eliciting capabilities and for shaping dispositions, but models can strategically…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08322"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08323",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Speech-to-Text Translation for Swahili",
-      "desc": "arXiv:2612.08323v1 Announce Type: new Abstract: We analyze speech-to-text translation for Swahili, a low-resource language, translating Swahili speech into English text with cascaded systems in a resource-scarc…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08323"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08332",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
-      "desc": "arXiv:2612.08332v1 Announce Type: new Abstract: AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08332"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08350",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
-      "desc": "arXiv:2612.08350v1 Announce Type: new Abstract: Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proo…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08350"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08353",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
-      "desc": "arXiv:2612.08353v1 Announce Type: new Abstract: Deploying large language models (LLMs) for reasoning-intensive tasks presents a fundamental cost-accuracy trade-off: frontier models achieve strong performance bu…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08353"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08363",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
-      "desc": "arXiv:2612.08363v1 Announce Type: new Abstract: Agentic memory has become a useful tool in many agentic applications. We argue for the particular importance of agentic memory where not recalling a memory if the…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08363"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08369",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
-      "desc": "arXiv:2612.08369v1 Announce Type: new Abstract: Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future ha…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08369"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08372",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Execution Fragility in LLM Inference: Margin-Displacement Geometry and Strong Baselines for Diversity-Driven Robustness Search",
-      "desc": "arXiv:2612.08372v1 Announce Type: new Abstract: Execution-only changes can alter greedy LLM decisions even when model weights and the logical prefix are fixed. We use margin-displacement geometry as an organizi…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08372"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08388",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Muon can fail silently on small blocks",
-      "desc": "arXiv:2612.08388v1 Announce Type: new Abstract: We identify silent failures of the Muon optimizer on small blocks, such as single attention heads or experts; these failures can pose as architectural effects. Mu…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08388"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08392",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Count what repeats, spell what is rare: memories filled by counting mostly recall seen text",
-      "desc": "arXiv:2612.08392v1 Announce Type: new Abstract: Attention keeps a key and a value for every token; fixed-state models work at constant cost per token but recall less. How much of attention's gain from distant c…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08392"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08405",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation",
-      "desc": "arXiv:2612.08405v1 Announce Type: new Abstract: Engineering simulation requires decisions about what to assess before numerical models can be built. This study presents an agentic artificial intelligence workfl…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08405"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08413",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction",
-      "desc": "arXiv:2612.08413v1 Announce Type: new Abstract: Iatrogenic drug represents a major public health problem and can be caused by dosing errors, self-medication, or interactions between drugs (DDI), between drugs a…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08413"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08419",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
-      "desc": "arXiv:2612.08419v1 Announce Type: new Abstract: Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08419"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08439",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "The statistics of an abstaining seizure advisory system: chance levels and a Monte Carlo test for false reassurance",
-      "desc": "arXiv:2612.08439v1 Announce Type: new Abstract: Objective: A seizure advisory shows high risk (a warning), low risk or, if it abstains, unknown. Patients act on \"low risk\", yet only warning sensitivity has a ch…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08439"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08441",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
-      "desc": "arXiv:2612.08441v1 Announce Type: new Abstract: As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation. Yet many existing systems …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08441"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08443",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Mechanised Integrity Gates for Machine-Generated Papers: An Anti-Fabrication Validator and What It Caught",
-      "desc": "arXiv:2612.08443v1 Announce Type: new Abstract: Discussion of AI-written papers is largely normative. We implement an enforceable mechanism, run it on a fifty-paper corpus, and report its true and false positiv…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08443"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08451",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "desc": "arXiv:2612.08451v1 Announce Type: new Abstract: Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cac…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08451"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08453",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Learning the robust optimum: a single-loop Bayesian framework for multidisciplinary design optimization under uncertainty",
-      "desc": "arXiv:2612.08453v1 Announce Type: new Abstract: Modern aerospace system design increasingly relies on high-fidelity, multidisciplinary simulation models to assess performance and reliability. In early-stage con…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08453"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08464",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
-      "desc": "arXiv:2612.08464v1 Announce Type: new Abstract: The financial and human resources required to execute cyberattacks have historically constrained their frequency and scale, but large language models are now rapi…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08464"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08466",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "BadCoEvo: Backdooring Skill-Policy Co-Evolving Agents via Environment Interface Manipulation",
-      "desc": "arXiv:2612.08466v1 Announce Type: new Abstract: Skill-policy co-evolving LLM agents improve performance by jointly optimizing policies and distilling reusable skills from interaction experience, yet this couple…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08466"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08470",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Who Is Responsible When Personal Agents Buy Insurance? The Case for the Personal-Agent Broker",
-      "desc": "arXiv:2612.08470v1 Announce Type: new Abstract: Consumers have started to buy insurance through their personal AI agents. In our experiments, Muse typically returned two bindable quotes in under 15 minutes and …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08470"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.08483",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
-      "desc": "arXiv:2612.08483v1 Announce Type: new Abstract: Single-workflow browser benchmarks are saturating: top closed agents exceed 90% success on our prior 113-task suite (Simulations), yet fail on real office work co…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.08483"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.10363",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "GRGreP: Pruning Gene Modification Strategies for Growth-Coupled Production via Tseitin Transformation and Rank-Guided Greedy Search",
-      "desc": "arXiv:2612.10363v1 Announce Type: new Abstract: Growth-coupled production (GCP) linking cellular growth to target synthesis is able to enhance strain stability and productivity. Constraint-based computational m…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.10363"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.09632",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Beyond Energy Minimization: Harnessing Oscillator Ising Machines for Reusable Solution Portfolios in Frustrated Systems",
-      "desc": "arXiv:2612.09632v1 Announce Type: cross Abstract: Energy minimization alone is often inadequate in frustrated physical systems and biological and social networks, where equally competitive configurations can sa…",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2612.09632"
-    },
-    {
-      "id": "https://arxiv.org/abs/2608.08916",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Approximate Analytical Protein Distributions for the Three-stage Model of Stochastic Gene Expression",
-      "desc": "arXiv:2608.08916v2 Announce Type: replace-cross Abstract: Gene expression is an intrinsically stochastic process that generates phenotypic heterogeneity within genetically identical cell populations. While the …",
-      "date": "2026-12-08T00:00:00-05:00",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2608.08916"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2thRUt6bGdLX0pFYTFseVFCUFlUZHhNN3o4cGdlTmZlc1BiZnBfSUl2T18xTHJkaUFrQnYwWVVNRXdiUm1OaW9acGJhd3FvZjl0RUljZkFTalktN3dOVV9jcHY1T2l4a2I1bDdJUjRkTXl5clhjeTd2b3lZTEJQa1UzajZrc19IMk0tYlJQUzVfaHloeUNJdlQ1aHR1OTRsZ2QtcktLZ1c1YVRiM25Z?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1100,26 +1240,6 @@
       "date": "2026-12-07T23:34:41+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2thRUt6bGdLX0pFYTFseVFCUFlUZHhNN3o4cGdlTmZlc1BiZnBfSUl2T18xTHJkaUFrQnYwWVVNRXdiUm1OaW9acGJhd3FvZjl0RUljZkFTalktN3dOVV9jcHY1T2l4a2I1bDdJUjRkTXl5clhjeTd2b3lZTEJQa1UzajZrc19IMk0tYlJQUzVfaHloeUNJdlQ1aHR1OTRsZ2QtcktLZ1c1YVRiM25Z?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHFYc3V3UUZxbFlIVnVoUzlIQm9tTFNDSEV4Y3p4UWVGeGlWUVh6RFhlMEhCQmZmVi16RTE2MUIxX2R3ajBUYV9YdDNLQnFQa1BROTkySkdFYTRkcTZLdlhsY18wdng2RFRRWW8tRHBaOXcyTjQ0QjQ2MUw4RUtlMEx6QUcycVRwUlplSg?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Walter Reed Army Institute of Research seeks to develop AI tool to screen for adjustment disorders among troops - DefenseScoop",
-      "desc": "Walter Reed Army Institute of Research seeks to develop AI tool to screen for adjustment disorders among troops &nbsp;&nbsp; DefenseScoop",
-      "date": "2026-12-07T23:01:40+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUHFYc3V3UUZxbFlIVnVoUzlIQm9tTFNDSEV4Y3p4UWVGeGlWUVh6RFhlMEhCQmZmVi16RTE2MUIxX2R3ajBUYV9YdDNLQnFQa1BROTkySkdFYTRkcTZLdlhsY18wdng2RFRRWW8tRHBaOXcyTjQ0QjQ2MUw4RUtlMEx6QUcycVRwUlplSg?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261134?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Trump uhkaa vetää joukkoja Euroopasta, jos hallinnon sulku toteutuu",
-      "desc": "Kongressi yrittää päästä sopimukseen liittovaltion hallinnon rahoituksesta ennen perjantain määräaikaa.",
-      "date": "2026-12-07T22:51:11+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261134?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkFGOWp6YXVLVmpKRzhJUlpwODhkZk9xcUdLSDdsSmhUSWN0SkQxWGdvckRUQXZIOVluTmlRbjNkaHhsUnUxWmNVOC1SMmJIc3Q5cDZxRm53SEZHQzhTQy05eS1fV0JRMzV2UG5kbHlkMTBYSTVaekZiOWtESEdWeWdWanlZSGs?oc=5",
@@ -1202,16 +1322,6 @@
       "url": "https://yle.fi/a/74-20259674?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20261119?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Teslan ja Spacex:n yhdistyminen kariutui",
-      "desc": "Teslan osakkeet lähtivät jyrkkään laskuun.",
-      "date": "2026-12-07T18:09:48+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261119?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43eGJLLTlwQkpqODg1X2RuX2h5c0x0U1FXaXU5LUdNVGVHaFh2dTZXcm5Ub1Z3ME81NElTenBOaHdvT1d6YVBFd3hUSjlWREpmc0twUHlYa0tFQQ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1222,14 +1332,14 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43eGJLLTlwQkpqODg1X2RuX2h5c0x0U1FXaXU5LUdNVGVHaFh2dTZXcm5Ub1Z3ME81NElTenBOaHdvT1d6YVBFd3hUSjlWREpmc0twUHlYa0tFQQ?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20261112?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Ruotsi testasi vaaratiedotejärjestelmää – tiedote saapui viiveellä",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
-      "date": "2026-12-07T17:14:51+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261112?origin=rss"
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9pZmRtY1NJd25fei1BZUZVUmZjUTVEYlZKLVoyWkk5UjdRU3VlM2lBQkptMXFPeTVYVHhzaGNfZmQ?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Hugo Simbergin jälkeen Turun taidemuseossa nähdään kivisiä lapsia - ts.fi",
+      "desc": "Hugo Simbergin jälkeen Turun taidemuseossa nähdään kivisiä lapsia &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-07T17:01:32+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9pZmRtY1NJd25fei1BZUZVUmZjUTVEYlZKLVoyWkk5UjdRU3VlM2lBQkptMXFPeTVYVHhzaGNfZmQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHBXM2RHcEpTTlIyNGg2R3ViU3pXZTFRUTg5MTRrV0M5bXlHc3NCRW1rTUNOdjN2WUxZOXRTYkZwWk5ERkt5OHZhZ3BsT25SSEZzOGtNWVFlNU5zeTBUQWdiSzhZRXJrdm56N0NZOGNyeFZ5MERyVDcxOTUxSzhiUENPLXFtaHR0djFWNV9DdXNPeTBqMTR1ZFJuNm8tQUhOR3dLM3c2aERyZ2tPcFl5UGlpRWNsQ3U3OEE?oc=5",
@@ -1342,14 +1452,14 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWFJvLVBWX2R6alc0ZnN0VkNVbDhKQXJoOHlJdUlRX2UzcEtpY0lVclhKTkZQc2FYLWRHTjlMZXZ4ZnAyeGlORzNYUG9lSzNfMFRQRHM3SFhFUmtkOFM2S3pNY0t0ek9MN3hERVJPRzczRFp2MmNyNEs2SmNzZnRzRXJ0SGtsRmdMMVE?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20261060?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Ruotsin uusi ulkoministeri vieraili Helsingissä – ”Ruotsi ja Suomi ovat vähän kuin vanha aviopari”",
-      "desc": "Suomi on perinteisesti Ruotsin uunituoreen ulkoministerin ensimmäinen vierailukohde.",
-      "date": "2026-12-07T15:25:41+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261060?origin=rss"
+      "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNGZTQjZBWFh3dVlfSlVVU2VZMjBrenhEWjd3ZTVNelcyYVRQZExyOUJQbGRTa19BZ0VEWEZmeXIyblJiOUhlWER3T0w3QmZ3dndrV3ZvdVdiS1lWTngyS0dpbkhvdHoxclpJLUFpQXVxWU9pYklhRXU5VDZSc1J2ekxabFN0WHlIbnZ6V0JpSHBfSHZvc2FaMjZVeEM3djBIeUhka0F2Z0xWcU94UWdxcTVZQVpfSm01RmR4RnBFQ1FTaGcwR1Q0NWVxT1JCRm94UFNrM1pRM3o5SXJueEtvQWh4dWp5UkRf?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore - Amazon Web Services (AWS)",
+      "desc": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "date": "2026-12-07T15:58:22+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNGZTQjZBWFh3dVlfSlVVU2VZMjBrenhEWjd3ZTVNelcyYVRQZExyOUJQbGRTa19BZ0VEWEZmeXIyblJiOUhlWER3T0w3QmZ3dndrV3ZvdVdiS1lWTngyS0dpbkhvdHoxclpJLUFpQXVxWU9pYklhRXU5VDZSc1J2ekxabFN0WHlIbnZ6V0JpSHBfSHZvc2FaMjZVeEM3djBIeUhka0F2Z0xWcU94UWdxcTVZQVpfSm01RmR4RnBFQ1FTaGcwR1Q0NWVxT1JCRm94UFNrM1pRM3o5SXJueEtvQWh4dWp5UkRf?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20259822?origin=rss",
@@ -1390,16 +1500,6 @@
       "date": "2026-12-07T13:54:27+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjdzc3angzTHBHMjNxVVZzNWE0TnVFOTZFX3JyRFNTdmE3a1BpUlEtQ28yVG5lb0E5Y2xVS3ZGbFpkMEZsck5ib0hVTnNOQjJCVkFiY29rUC1SNG56cVZCV0pSMTVOSjdqbjBQVUdQbHF2aGc?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20260993?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Antti Pohja toiveikkaana Huuhkajien EM-mahdollisuuksista – varoittaa Italiaa šokeeranneesta Bosnia ja Hertsegovinasta",
-      "desc": "Yle Urheilun jalkapalloasiantuntija Antti Pohjan mukaan Italia ja Bosnia-Hertsegovina ovat Suomen kovimmat vastustajat tulevassa karsintaturnauksessa.",
-      "date": "2026-12-07T13:31:45+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260993?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWEgyWks1cHhKcUZWWnA1WlJ3QWRHQXdyb1dUT29RLTNRLVpmV29PNmVPNHBwWUNOZU9qbGdycUxzR2ZmOW1fVHJwSEFaWkgxMWV2NVpzYmx5WTVZVkhyNUxBbGZIUUpIeWJLSWVDeG1HVkVJRmRHc0tXS3BaTF9teU92aHVnVWxxeU9QQmZXN3dPRV96WHo4YWllcjdpUXRjb2lDemwxZFN2WUpNUmY4WG5BVHA2V0JBYnJyQ3hRV2tOblc4V1B5bEhWMXd1VGs?oc=5",
@@ -1522,6 +1622,16 @@
       "url": "https://yle.fi/a/74-20260864?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBSS0lrTk9HTVotd1hhNDhheDdYWFc5OGF6RjA1N25fc1pFYjRRSGlfSWgtY0I3cjlGRGRTTjZZWFU?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Meyer Turun telakalla rakenteilla olevassa Hero of the Seas -laivassa syttyi tulipalo - ts.fi",
+      "desc": "Meyer Turun telakalla rakenteilla olevassa Hero of the Seas -laivassa syttyi tulipalo &nbsp;&nbsp; ts.fi",
+      "date": "2026-12-06T06:11:05+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBSS0lrTk9HTVotd1hhNDhheDdYWFc5OGF6RjA1N25fc1pFYjRRSGlfSWgtY0I3cjlGRGRTTjZZWFU?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MlBHRENCUUFwLTVXY1VBVzJxYjVFbWNtYk1RMXBZeWpyaEVWc0pTMlBfTEpITExPMHdCYmhESTQyRFVMT1I2N3BFV2FXdmo2bmZZU2IwV0MyWnNzaXc?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -1532,14 +1642,14 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MlBHRENCUUFwLTVXY1VBVzJxYjVFbWNtYk1RMXBZeWpyaEVWc0pTMlBfTEpITExPMHdCYmhESTQyRFVMT1I2N3BFV2FXdmo2bmZZU2IwV0MyWnNzaXc?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDEtanBrd1c1TktBQTJUazJTbm5Xb0doQ3pwblFnWEU5Y2ZTSV92aUNMbFFUTjdXMWh2VG9mQ2tVN2lLS29idW9VVFR5Rl9FN2JHZDZBYVA1eTc4RWVDOWk5a0x6djljUDdVSG1QTVQ5ZGl1QUgyM013SS12REVTS0RvNmhWX1E?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "AI Encryption Weaknesses: Anthropic, OpenAI Migrate by 2027 - shattered.io",
-      "desc": "AI Encryption Weaknesses: Anthropic, OpenAI Migrate by 2027 &nbsp;&nbsp; shattered.io",
-      "date": "2026-12-06T02:18:57+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5"
+      "title": "Tekoäly-yhtiöt vahvistivat löytäneensä heikkouden salaukseen liittyvästä matematiikasta - Kaleva",
+      "desc": "Tekoäly-yhtiöt vahvistivat löytäneensä heikkouden salaukseen liittyvästä matematiikasta &nbsp;&nbsp; Kaleva",
+      "date": "2026-12-05T19:35:17+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDEtanBrd1c1TktBQTJUazJTbm5Xb0doQ3pwblFnWEU5Y2ZTSV92aUNMbFFUTjdXMWh2VG9mQ2tVN2lLS29idW9VVFR5Rl9FN2JHZDZBYVA1eTc4RWVDOWk5a0x6djljUDdVSG1QTVQ5ZGl1QUgyM013SS12REVTS0RvNmhWX1E?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zY0l3TmVwRlNnYUQxdTZIYXZmUk90dHdna281czBzUFh2b3dJalhHZFRBYmhFaFRTelFNRDUycWVHQQ?oc=5",
@@ -1772,16 +1882,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/emil-aaltosen-puiston-uudistettu-leikkipaikka-on-valmistunut"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQdGNmdDBySVpMYnhsR1hFNzA1OTNjR2dvQ2R2dnpid2pQbDg0WGNDeExfb2daS0pqck9LOFpTbzV5QnRaN0RLQ2dmcXFXd0tYRC1JQURkYUFvWUFkYXdzY1JnaUc2ckFHRV9zc2lyb3FHcm9ON2MxLXdlSjVhZw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Mikko Hyppönen ennustaa: Tekoäly voi varastaa rahaa, lahjoa ihmisiä ja rakentaa omia datakeskuksia - Talouselämä",
-      "desc": "Mikko Hyppönen ennustaa: Tekoäly voi varastaa rahaa, lahjoa ihmisiä ja rakentaa omia datakeskuksia &nbsp;&nbsp; Talouselämä",
-      "date": "2026-12-04T09:51:55+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQdGNmdDBySVpMYnhsR1hFNzA1OTNjR2dvQ2R2dnpid2pQbDg0WGNDeExfb2daS0pqck9LOFpTbzV5QnRaN0RLQ2dmcXFXd0tYRC1JQURkYUFvWUFkYXdzY1JnaUc2ckFHRV9zc2lyb3FHcm9ON2MxLXdlSjVhZw?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/04/kyytilaiset-valoteos-nahdaan-jalleen-rakennettavan-ratikkareitin",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -1830,16 +1930,6 @@
       "date": "2026-12-04T09:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzZPS2xzLTgwOTBEdVdDaTVUTW8zTGppU0s2Vmx5NUEzR2lBN0tqcFdEcTVSSnJENTlQd09RcEc0dE53RWxJV19jaldsMm5wczRwcE5lNlZJRU5GTFFxM3BvWmxneVpjYUgtRnpuaEhSMVFseFZpZF9Kc1lXcHNBRFRpSFI0UHZlalFEb0xTUW9RN254YkV5YWhQbUVvUG5kSVlNV1dKRlNHdENOdnJJblRVNmVBYWk2cXBLS05NNA?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUwxbVRJdWI1T3hoTkNYamJaS2NXRHRQalRSX3QyLWtHTDd3VWhDRUpFbWtKSnZEd21vdkZjT2tFaFdiVmtJQmpBMkNCaFZyXzlaOUk3THdwMkdvOVhYeVpOOV9Nb2hrcGZMWHBTLVJOLUJGTzRFdVdFbXFZcWZOVGFieTBZMWFxZWp6NEllcVlzdFRPNWRKVXBZS2ZRYzdOSlQwMndRbjl5czRYb0pLS1o2S0dDaEJVdFh5ek9hVDNNcl90Ykl6WHpueXdHS0M2U2N1Q3lOTFBEWEZkdXNF?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Development of outdoor recreation and cross-country skiing trails in Kauppi [City of Tampere] - Tampereen kaupunki",
-      "desc": "Development of outdoor recreation and cross-country skiing trails in Kauppi [City of Tampere] &nbsp;&nbsp; Tampereen kaupunki",
-      "date": "2026-12-04T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWUwxbVRJdWI1T3hoTkNYamJaS2NXRHRQalRSX3QyLWtHTDd3VWhDRUpFbWtKSnZEd21vdkZjT2tFaFdiVmtJQmpBMkNCaFZyXzlaOUk3THdwMkdvOVhYeVpOOV9Nb2hrcGZMWHBTLVJOLUJGTzRFdVdFbXFZcWZOVGFieTBZMWFxZWp6NEllcVlzdFRPNWRKVXBZS2ZRYzdOSlQwMndRbjl5czRYb0pLS1o2S0dDaEJVdFh5ek9hVDNNcl90Ykl6WHpueXdHS0M2U2N1Q3lOTFBEWEZkdXNF?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMUXpEZkZnWHkwaWszR3Q1RUdDYzlnVlNxVEFTZFFIdWpIQ3BSSExOQjdaQjlDa3E0Z3QtT2NySjlVaHctYWp4Z3lWclhubjJFdTR6eDdaMXFPYkY5NlE1bGhrYVlXNDhYMzBLWg?oc=5",
@@ -2252,16 +2342,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXZMV1B0Xy1BazFQZllETnhpc2h0R1BEUkF4amxGcTh6NzlXTWFENFk4d3ZTS3RRbXJ5V0NoRWpiTUNzX3ktUVo3c3VXbWtBRDB2QnNUWC1OVHFYMXpfbEtXV2FrUTBRTS01Z2hqYUN5cmtMMnFVbjM3ZkV1dUxUeUs1eHRZOGswM2RqVFRZT2xqenViY2FDZTNuR2NyTzVGcl9XS2lGbjMyUGc?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXZicFg5bWtyb1pISmE2SENYaGk0cXRSRnpQeHBKUGZzdkRMdHphQWtyRGJRQ053d01jbW1BdGdCaEpEc2pvWFFhMC1BcG45RG12Mk84UGdVcTJfLUFfU3lxY1pmQlAwUkNQZGszYmpJeXdjcnZndGtlaDhMa2VXVlRsbnF0cC1obDd5VXBkX2lQcThKV2gzTDhrbm84MEdEUExDZzFsaEYtbk5HMTZzQnhqTENQSlFZUlJDMXpYOGRyZWMwMlBId0h3?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Tulevaisuudessa roboteillakin on hajuaisti – tällainen on Suomessa kehitetty tekoälynenä - mtvuutiset.fi",
-      "desc": "Tulevaisuudessa roboteillakin on hajuaisti – tällainen on Suomessa kehitetty tekoälynenä &nbsp;&nbsp; mtvuutiset.fi",
-      "date": "2026-12-02T04:37:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXZicFg5bWtyb1pISmE2SENYaGk0cXRSRnpQeHBKUGZzdkRMdHphQWtyRGJRQ053d01jbW1BdGdCaEpEc2pvWFFhMC1BcG45RG12Mk84UGdVcTJfLUFfU3lxY1pmQlAwUkNQZGszYmpJeXdjcnZndGtlaDhMa2VXVlRsbnF0cC1obDd5VXBkX2lQcThKV2gzTDhrbm84MEdEUExDZzFsaEYtbk5HMTZzQnhqTENQSlFZUlJDMXpYOGRyZWMwMlBId0h3?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3k2eTd0ck1GNC03VFFaOXBoMWpKdmhHLVc0MzNqYWwwWGJFdllaUkllQTg3cmF3OFNlUFA3ZEx0LXFGTjNucUg4T0ljcWhsUWJSb2VZWDYwYkNhMUZ5VWlhR3k5eW1BT3dFNkZXd2dKUnRIWFFoOVZoTmtTSkNBT2JPR0Z3NWs3c05VZ1U5OUp2ZFgxWmtNQnIyZ24yVUZvU3Y4eFNYX21hVmdtWUxVUDAwTlBiT1UtRXZ0elVn?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -2362,6 +2442,16 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU1QeW0zWUs5ay1yNnJtcGY5bWxZZmtYRl9Ua0VtTHZNM2d5VkhvR3FWNzFnYkpJdi1XN3ZNbE1kRklhRzEzenk2cTllbEljallDcGpPdGp6bkh4cjVSOUU2bkY3SDBOY3FVclg0Z1NiSlFVMEtUYnFWZC1oRXY4cExibU9IcnQ2eXNZUGdMWGRxdFpxcG1xR1N1V3NkdHZoQWw4UktIeVUzMnNxbGdXR2tYV3NNS3F4ZEdpenlDbw?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhM010RmJWMF9uSk1ncDQxalZHYkZLQVQ5R1RSNm1icExlUDJIMENMTzFIeEk5c1Uxb3F2N2otTGlIcUVvT3pXdHU1S1NBYmNYclY3NEtFdTdUODJIaERz?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Walter Alston | Los Angeles Dodgers, Hall of Fame, Manager - Britannica",
+      "desc": "Walter Alston | Los Angeles Dodgers, Hall of Fame, Manager &nbsp;&nbsp; Britannica",
+      "date": "2026-11-27T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhM010RmJWMF9uSk1ncDQxalZHYkZLQVQ5R1RSNm1icExlUDJIMENMTzFIeEk5c1Uxb3F2N2otTGlIcUVvT3pXdHU1S1NBYmNYclY3NEtFdTdUODJIaERz?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12em9DLWlnTkZqcWVaMmRsWUt3SEdKckR5bzV2UnFxNkktQXYxOEU0Y1JpSmh0bXBYSk9oc2V0NTFWVXhzd1kwczFQd09EUlVYQ2dzWk1MZU43X1VJdTlDbmhKdnZpenRCZVJVamVZNA?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2410,96 +2500,6 @@
       "date": "2026-11-26T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYW1sbk1BMnI3ZTFKTjZDMjV1Q3hhajBEODVNOXMzel9IanUydU5DOENwRXA5U3NULXRrVUhsOEpLbEFVX2tZYTQ0TWlpcFNVcmVTaENMVlNySy0wVF8wYmppRl9kenozMHlhX2xSY19vUXNZbGtxbXllVUhaUXRXRGkxTDFvOWRzdHBZSmdKYVBKS2c?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZV9XZTYtOHFaaUlveFdtc1VZNi1hSTRLR2FiY3ZtX2dMcEpicXNSQTloZ1NISjhPN0pqMnRqWTBzbkNMd3FJNURXbHlEaWJ3ZGcyb1pqeVZVbTZjelIzckkzSl9sX3FGTTE3ZFNyNkdXMW9NVDU5Z3hn?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Suomalaistähden firmassa tapahtuu jotain outoa – Valtava määrä maksuhäiriöitä - Iltalehti",
-      "desc": "Suomalaistähden firmassa tapahtuu jotain outoa – Valtava määrä maksuhäiriöitä &nbsp;&nbsp; Iltalehti",
-      "date": "2026-11-25T08:00:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMZV9XZTYtOHFaaUlveFdtc1VZNi1hSTRLR2FiY3ZtX2dMcEpicXNSQTloZ1NISjhPN0pqMnRqWTBzbkNMd3FJNURXbHlEaWJ3ZGcyb1pqeVZVbTZjelIzckkzSl9sX3FGTTE3ZFNyNkdXMW9NVDU5Z3hn?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaU1YakRNSU9wUDYwTDlFb1pRS3VVMUFTdzBWZ04zV1F3YVpCbmJDemNhQzA1WFVVLWV6b2dqVmxYa3RGY0lpeG5GT2VOVUctYTlOOFdoNE13YUtZQXhIb3VTc05vMVVYNlhtbXJpSEY4dlF3QjFLOWo1aVc3bWpaTnF1R29iV011SzRmUEp1aU9MMGpLMDN5VzhKbndBSXdMMGV6QnV3M0VweUwxUFhwYjlKOTFrVV9FX003TGpPVUJmMW91R0ZEYW55b3VoRDl2TWk3RGR6SXk?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Lexington County is poised to build a large new sports complex. What would it include? - Post and Courier",
-      "desc": "Lexington County is poised to build a large new sports complex. What would it include? &nbsp;&nbsp; Post and Courier",
-      "date": "2026-11-23T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaU1YakRNSU9wUDYwTDlFb1pRS3VVMUFTdzBWZ04zV1F3YVpCbmJDemNhQzA1WFVVLWV6b2dqVmxYa3RGY0lpeG5GT2VOVUctYTlOOFdoNE13YUtZQXhIb3VTc05vMVVYNlhtbXJpSEY4dlF3QjFLOWo1aVc3bWpaTnF1R29iV011SzRmUEp1aU9MMGpLMDN5VzhKbndBSXdMMGV6QnV3M0VweUwxUFhwYjlKOTFrVV9FX003TGpPVUJmMW91R0ZEYW55b3VoRDl2TWk3RGR6SXk?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNHdtYldxa2xSM0h4RmJPcDlrTDZjZTNqVXFWUnNKRmV5d1V3aHlMZUtHS0xWa3BpRThVcV8zd3NtMmxPdU5VcDlOZFRmSS1iOTR0NlNFUTFMdzBuQUtJ?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "High-confidence DNA methylation epigenomic markers of training status in skeletal muscle: a meta-analysis - Nature",
-      "desc": "High-confidence DNA methylation epigenomic markers of training status in skeletal muscle: a meta-analysis &nbsp;&nbsp; Nature",
-      "date": "2026-11-23T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNHdtYldxa2xSM0h4RmJPcDlrTDZjZTNqVXFWUnNKRmV5d1V3aHlMZUtHS0xWa3BpRThVcV8zd3NtMmxPdU5VcDlOZFRmSS1iOTR0NlNFUTFMdzBuQUtJ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHhkM1B6LVN0elk0Z05scXNWcEptWkxQdFVlb0FCOU04ekMzd0Vtazk3by03VGVtcEctbmU1b212MEZtV01ISFhNWi1RRWx2Qy1ELWNVM2I1RTBETjBlYm4xMkoyb2c0S19ubFpFMGJHQkUwQXNHLVRwWjNQWXg2bGR5ejJlai1wSWdVZmkyczEzY2dycUFTN0FzSFcxcVRmcDh6Xw?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "City of Gulf Shores announces change for Alabama Gulf Coast Sports Center - FOX10 News",
-      "desc": "City of Gulf Shores announces change for Alabama Gulf Coast Sports Center &nbsp;&nbsp; FOX10 News",
-      "date": "2026-11-22T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHhkM1B6LVN0elk0Z05scXNWcEptWkxQdFVlb0FCOU04ekMzd0Vtazk3by03VGVtcEctbmU1b212MEZtV01ISFhNWi1RRWx2Qy1ELWNVM2I1RTBETjBlYm4xMkoyb2c0S19ubFpFMGJHQkUwQXNHLVRwWjNQWXg2bGR5ejJlai1wSWdVZmkyczEzY2dycUFTN0FzSFcxcVRmcDh6Xw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1RqWTVfNVlhak16WFo0QWVaUGhJVjczVTJweXdvNDZxUHpGWFlzdlp1djhzSDZSamFleHV4LXRVWWozVWhLVWtVcmQxcEhxMldJS3BfeFItTFM4Sms5Tk55WXdzVG5rcmhVT05ZNVNKcklMaWpUaEUxeHRNM05jMmpkSjExWFprQVZQSmhqTFlXT29jUjJKVWV3VFhSdVdsTFhXSndqWWVmX1Y5ZGNGZU5HdU1CT1NQN1RZdUNibm1kcDZDelZCLWZXRXg?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Exercise or body weight? A major study examines what matters for cervical cancer risk - News-Medical",
-      "desc": "Exercise or body weight? A major study examines what matters for cervical cancer risk &nbsp;&nbsp; News-Medical",
-      "date": "2026-11-22T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX1RqWTVfNVlhak16WFo0QWVaUGhJVjczVTJweXdvNDZxUHpGWFlzdlp1djhzSDZSamFleHV4LXRVWWozVWhLVWtVcmQxcEhxMldJS3BfeFItTFM4Sms5Tk55WXdzVG5rcmhVT05ZNVNKcklMaWpUaEUxeHRNM05jMmpkSjExWFprQVZQSmhqTFlXT29jUjJKVWV3VFhSdVdsTFhXSndqWWVmX1Y5ZGNGZU5HdU1CT1NQN1RZdUNibm1kcDZDelZCLWZXRXg?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFlyWF8wN0tlNzdLZ0xKTDVvbGQwWVhxeEdsbURIdnVRZVFQVDVUNERSREtvSHg2RHJnTUhmU2drSndoelJMYlVza2V5OVp6cXdEa19UbE00RmphZVY4SzZtN0Zhd256OVZ1bkJMR0F3M3IxWTVGX25ublpYc1F3Ymd0TnotNWhJZDB4OWZQMUJscVZpYmRiS0djaE9HdktRbzBVSl82UkJTZ2hjelNCODRGdzVuRS1wSDZLNndR?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Screen Time in Childhood Is Linked to a Surprising Brain Benefit in Teens, 8-Year Study Finds - ScienceAlert",
-      "desc": "Screen Time in Childhood Is Linked to a Surprising Brain Benefit in Teens, 8-Year Study Finds &nbsp;&nbsp; ScienceAlert",
-      "date": "2026-11-22T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFlyWF8wN0tlNzdLZ0xKTDVvbGQwWVhxeEdsbURIdnVRZVFQVDVUNERSREtvSHg2RHJnTUhmU2drSndoelJMYlVza2V5OVp6cXdEa19UbE00RmphZVY4SzZtN0Zhd256OVZ1bkJMR0F3M3IxWTVGX25ublpYc1F3Ymd0TnotNWhJZDB4OWZQMUJscVZpYmRiS0djaE9HdktRbzBVSl82UkJTZ2hjelNCODRGdzVuRS1wSDZLNndR?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVl91V0dzQ2plYXdtMWl6VExld0Yyc1JJVldOSTRsNm9OZzYwTURaVjUyV1NFamd1bU4yQTFZb2V0Z1FqenduX1U1VFJFWGkya3k5UExEV2paWW9jUC1WLVpXT1FtOHNyNWNKdUR6Vm9mTkM0Q1lwa2VrOUJHOEcyZ3dLTV92NjJEd2MzV0hmUzdidDk1YkdEM3JGa1FFdmFnbHQySzd2bGFTR2wtWEtNblNWZDJsMFE?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Retirement Physical Activity Programs Show Uncertain Long-Term Benefits Across Major Review - Bioengineer.org",
-      "desc": "Retirement Physical Activity Programs Show Uncertain Long-Term Benefits Across Major Review &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-21T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVl91V0dzQ2plYXdtMWl6VExld0Yyc1JJVldOSTRsNm9OZzYwTURaVjUyV1NFamd1bU4yQTFZb2V0Z1FqenduX1U1VFJFWGkya3k5UExEV2paWW9jUC1WLVpXT1FtOHNyNWNKdUR6Vm9mTkM0Q1lwa2VrOUJHOEcyZ3dLTV92NjJEd2MzV0hmUzdidDk1YkdEM3JGa1FFdmFnbHQySzd2bGFTR2wtWEtNblNWZDJsMFE?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUk4MGkyZTR5aWx2b2daQkdfT0NhYlhFUUxabERMcG9TaFdMRDFmNGVVNVdhYjN0bTlkOGIzQXZ2M1ViM0RNV042VTlMSGdJYnlJSEVZd1h4dFlReUtoV1VSVkR5OGJwVVUxQUExWDJFa3lJcF9wbzRNUlV2YkVCcXExSUh5WlJVeVJfY0FVOFpMTU11cnRWVVNUdDNnRnRDVU10Z015dXBFVlJrWG5IdA?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Adolescent Physical Activity Review Maps Eleven Psychological Mediators of Self-Injury - Bioengineer.org",
-      "desc": "Adolescent Physical Activity Review Maps Eleven Psychological Mediators of Self-Injury &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-21T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUUk4MGkyZTR5aWx2b2daQkdfT0NhYlhFUUxabERMcG9TaFdMRDFmNGVVNVdhYjN0bTlkOGIzQXZ2M1ViM0RNV042VTlMSGdJYnlJSEVZd1h4dFlReUtoV1VSVkR5OGJwVVUxQUExWDJFa3lJcF9wbzRNUlV2YkVCcXExSUh5WlJVeVJfY0FVOFpMTU11cnRWVVNUdDNnRnRDVU10Z015dXBFVlJrWG5IdA?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGt2c1lsNi1OUFFPQTJJQ2djZHVmNnhLSFFsU0doYmlaUXJXemJtY25fMDJ5OE84c0dnZU9yWTRlcWp2Zjd2b1k5RnNIazRGQy15c1ZpT2haUUpCb1oxWkMxRHFwSnJjbnNWQjNFZlJ6THEyeEM5U2t4UnZtT2tsTzNnMmdVUFJvSWdDSVlsRDk5bWtHa0MySHg2MTB3TG9xTFJ6Mkx4Y3JBX1VGSWk2YjczbXdzaUpM?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Exercise Interventions Improve Physical Function and Quality of Life in Frail Multimorbidity - Bioengineer.org",
-      "desc": "Exercise Interventions Improve Physical Function and Quality of Life in Frail Multimorbidity &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-11-20T22:22:45+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGt2c1lsNi1OUFFPQTJJQ2djZHVmNnhLSFFsU0doYmlaUXJXemJtY25fMDJ5OE84c0dnZU9yWTRlcWp2Zjd2b1k5RnNIazRGQy15c1ZpT2haUUpCb1oxWkMxRHFwSnJjbnNWQjNFZlJ6THEyeEM5U2t4UnZtT2tsTzNnMmdVUFJvSWdDSVlsRDk5bWtHa0MySHg2MTB3TG9xTFJ6Mkx4Y3JBX1VGSWk2YjczbXdzaUpM?oc=5"
     }
   ],
   "sources": [
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 9,
+      "count": 17,
       "reason": ""
     },
     {
@@ -2591,7 +2591,7 @@
       "name": "Google Uutiset",
       "category": "Tutkimus",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "reason": ""
     },
     {
