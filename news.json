@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-11T05:30:40.607273+00:00",
+  "updated": "2026-12-11T07:35:23.289646+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20261049?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "2000-luvun keppihevoshuuma on niin suuri hitti-ilmiö, että se taltioidaan museoon",
+      "desc": "Suomen käsityön museo Jyväskylässä avaa keväällä näyttelyn keppihevosharrastuksesta. Näyttely kuuluu Keski-Suomen museoiden suomenhevosnäyttelyiden sarjaan.",
+      "date": "2026-12-11T09:05:04+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261049?origin=rss"
+    },
+    {
+      "id": "https://www.tampere.fi/ajankohtaista/2026/12/11/joulupostia-ikaihmisille-kampanja-kerasi-yli-5500-joulukorttia",
+      "cat": "Tampere",
+      "icon": "🏛️",
+      "title": "Joulupostia ikäihmisille -kampanja keräsi yli 5500 joulukorttia Tampereella",
+      "desc": "Tamperelaiset tekivät tänä vuonna yli 5500 joulukorttia ikääntyneille osana valtakunnallista Joulupostia ikäihmisille -kampanjaa. Hyvää mieltä tuovat kortit toimitetaan kotihoidon ja asumispalvelujen piirissä o…",
+      "date": "2026-12-11T09:00:03+02:00",
+      "source": "Tampereen kaupunki",
+      "url": "https://www.tampere.fi/ajankohtaista/2026/12/11/joulupostia-ikaihmisille-kampanja-kerasi-yli-5500-joulukorttia"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261771?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "KuPSin rangaistuspotkun laukojasta yllättävä hämminki stadionin uumenissa: ”Ei siihen tarvitse enempää mennä”",
+      "desc": "Epäonnistunut rankkari ja Petteri Pennasen ulosajo puhuttivat KuPSin tappion jälkeen. Tommi Jyry ja Taneli Hämäläinen puivat syksyn suurta pettymystä.",
+      "date": "2026-12-11T08:55:19+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261771?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261845?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Eduskunnan joululahjarahaa on tulossa pohjalaisteille",
+      "desc": "Osuutensa joululahjarahoista saavat myös erilaiset yhdistykset.",
+      "date": "2026-12-11T08:19:08+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261845?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259884?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Mathilde Agborg muutti Ruotsista Tanskaan, jotta lapsen ei tarvitse mennä kouluun",
+      "desc": "Tanskassa lapsia saa opettaa kotona vielä vapaammin kuin Suomessa. Moni lapsiperhe muuttaa Tanskaan muualta Euroopasta koulupakon tieltä.",
+      "date": "2026-12-11T08:02:52+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259884?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261791?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Poikkeuksellinen järjestely: Google maksaa 17 oppilaan koulukyydit",
+      "desc": "Google maksaa kuljetuksista 1 000 euroa viikossa. Opetushallituksen mukaan järjestely on kuntakentällä poikkeuksellinen.",
+      "date": "2026-12-11T07:31:38+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261791?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20261810?origin=rss",
       "cat": "Urheilu",
@@ -15,17 +75,27 @@
       "id": "https://yle.fi/a/74-20260844?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Toistuvat yt-neuvottelut ajavat hoitajia pohtimaan alanvaihtoa – Henna Nuolioja kitkuttelee muutaman viikon sopimuksilla",
+      "title": "”Roikun ohuessa narussa”, kertoo lähihoitaja – Tehy: Vain kolmannes hoitajista uskoo jaksavansa alalla työuransa loppuun",
       "desc": "Valtaosa sosiaali- ja terveysalan työntekijöistä pohtii alanvaihtoa, paljastaa Tehyn tuore selvitys.",
       "date": "2026-12-11T07:00:46+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20260844?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUNkYndPS1JsQi1CREZqNzA0c0VQM01NeXJTTi13UXdXMzBFN3V5Y2VzN3JlRmVSY1ZPVjJ5VDUyeFlaRzBLX0E5b21ZbE9jdV9MdFhldmxfOWFPTVZINFRsQTMwNFpwcm50Mi1LOEtTUGhwRUFYS2ZpbmpYYkpvVmFqa1FOMHNQSGlXenJvUHpxNnBvcVBOZDZOLWpwWjQtMDFlRkpHT29tbk11Qm9GSEY2aGVJcl9IOVdBLXR0TGI3dWZDRmRnSEJNcw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Ilmoittautuminen liikuntapalveluiden kevään 2027 ohjattuun toimintaan alkaa maanantaina 14.12.2026 klo 9.00 - Kirkkonummi",
+      "desc": "Ilmoittautuminen liikuntapalveluiden kevään 2027 ohjattuun toimintaan alkaa maanantaina 14.12.2026 klo 9.00 &nbsp;&nbsp; Kirkkonummi",
+      "date": "2026-12-11T06:49:16+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUNkYndPS1JsQi1CREZqNzA0c0VQM01NeXJTTi13UXdXMzBFN3V5Y2VzN3JlRmVSY1ZPVjJ5VDUyeFlaRzBLX0E5b21ZbE9jdV9MdFhldmxfOWFPTVZINFRsQTMwNFpwcm50Mi1LOEtTUGhwRUFYS2ZpbmpYYkpvVmFqa1FOMHNQSGlXenJvUHpxNnBvcVBOZDZOLWpwWjQtMDFlRkpHT29tbk11Qm9GSEY2aGVJcl9IOVdBLXR0TGI3dWZDRmRnSEJNcw?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20261842?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Aleksander Barkovilta upea oivallus Florida Panthersin voittomaalissa",
+      "title": "Aleksander Barkovilta upea oivallus Floridan voittomaalissa – NHL:ssä harvinainen kolmen suomalaisvahdin ottelu",
       "desc": "Floridan suomalaiskapteeni on tehnyt sairastuvalta paluunsa jälkeen kahdeksassa ottelussa kahdeksan pistettä.",
       "date": "2026-12-11T06:36:40+02:00",
       "source": "Yle",
@@ -35,8 +105,8 @@
       "id": "https://yle.fi/a/74-20261839?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Lauri Markkanen palasi NBA-kentille",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "title": "Lauri Markkasen NBA-kentille paluusta muodostui trilleri – Utah Jazzin kausi kääntynyt selkeästi parempaan suuntaan",
+      "desc": "Keyonte George iski ratkaisevan kolmosen 0,2 sekuntia ennen loppua, kun Jazz käänsi 14 pisteen tappioaseman voitoksi.",
       "date": "2026-12-11T06:26:38+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261839?origin=rss"
@@ -62,10 +132,20 @@
       "url": "https://yle.fi/a/74-20259699?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc3dROHc5MGlIc21kRWs4WlpWcVJ4aDU5SlUtcUk4Mkh4YS1fSDJJR1Z4QUhnWE5NRXdEb3RJdlVMZ2tPczhXcGJvU1FyUVJBaWVDd2hwZTRoUkhk?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Jyrki Lehtolan kolumni: Saisio, Rydman ja tekoäly - Ilta-Sanomat",
+      "desc": "Jyrki Lehtolan kolumni: Saisio, Rydman ja tekoäly &nbsp;&nbsp; Ilta-Sanomat",
+      "date": "2026-12-11T06:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc3dROHc5MGlIc21kRWs4WlpWcVJ4aDU5SlUtcUk4Mkh4YS1fSDJJR1Z4QUhnWE5NRXdEb3RJdlVMZ2tPczhXcGJvU1FyUVJBaWVDd2hwZTRoUkhk?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20260232?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Jopa työssäkäyvillä on vaikeuksia selviytyä arjestaan ja se näkyy huoli-ilmoitusten rajuna kasvuna",
+      "title": "Jopa työssäkäyvillä on vaikeuksia selviytyä arjestaan, ja se näkyy huoli-ilmoitusten rajuna kasvuna",
       "desc": "Apua pärjäämiseen tarvitsevat nyt entistä useammin myös työssäkäyvät. Se on huomattu hyvinvointialueiden lisäksi kirkon diakoniatyössä.",
       "date": "2026-12-11T05:30:35+02:00",
       "source": "Yle",
@@ -85,21 +165,11 @@
       "id": "https://yle.fi/a/74-20261834?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Lunta satanut etelässä 10–20 senttiä, pääkaupunkiseudun julkisessa liikenteessä myöhästymisiä ja peruutuksia",
-      "desc": "Ajokeli on vaarallinen Uudellamaalla.",
+      "title": "Lähes kaikki Finnairin aamulennot myöhässä lumisateen vuoksi",
+      "desc": "Ajokeli on vaarallinen Uudellamaalla. Seuraamme lumitilannetta tässä päivittyvässä artikkelissa.",
       "date": "2026-12-11T04:07:22+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261834?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261833?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Puolustusvoimat rajoitti jälleen ilmailua ja merialuetta itäisellä Suomenlahdella",
-      "desc": "Puolustusvoimien mukaan kyse oli varotoimenpiteestä.",
-      "date": "2026-12-11T03:54:56+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261833?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20261832?origin=rss",
@@ -132,16 +202,6 @@
       "url": "https://yle.fi/a/74-20261831?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20261830?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Yhdysvaltalaismuusikko Don McLean on kuollut",
-      "desc": "McLeanin tunnetuin kappale on Buddy Hollyn kuolemaa käsitellyt American Pie.",
-      "date": "2026-12-11T00:08:49+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261830?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20261828?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -155,7 +215,7 @@
       "id": "https://yle.fi/a/74-20261562?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Vain 13 postinumeroaluetta yltää ”parhaaseen A-luokkaan” – katso oman alueesi tilanne",
+      "title": "Vain 13 postinumeroaluetta yltää ”parhaaseen A-luokkaan” pääkaupunkiseudulla, Turussa ja Tampereella",
       "desc": "Kaupunkien sisäinen eriarvoistuminen eli segregaatio jatkaa voimistumistaan, kertoo asuntomarkkinaraportti.",
       "date": "2026-12-11T00:01:35+02:00",
       "source": "Yle",
@@ -782,6 +842,16 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlBHeWpsU2FQY1JZam9maGdxR3NRNEdUb1RCUE9jNDlORXNMOWlCRnZhWU45UThSRnlYR0VxYkExMWVCal9ka1BCNk9ocEJEdHJ6dFd6Q3ZHRE9hUUVnN2hXVF9yWnpMV0I2eUd4bHFuTG52bWlyUmo4RFI4M0FkUTl6VzVLZlFHSmttLWxvSVZkZw?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlpwTTMydS1tdDNsUzdkWmR1TmZ2bDlmeC1PMGFpVXFLSHBuR2c5UXhDandyc2ItcHlIREp3dVhVcHRsTmNNeW5RM3MyYkpYLTNGcjRWQV93U3FUbWZKY1lCTldNQV9Lc2ZueDhXa25RODQwOWJRVDczVmtOUkFGWTlVdkRTWFpneGJsdDB5eThQNXN3NnNzNGRYZnBURFVTQjBSSUwwQ2Z3REtqQnhlR3VQdw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Denzel Ward earns special Browns honor for third time in his career - Cleveland.com",
+      "desc": "Denzel Ward earns special Browns honor for third time in his career &nbsp;&nbsp; Cleveland.com",
+      "date": "2026-12-10T18:09:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlpwTTMydS1tdDNsUzdkWmR1TmZ2bDlmeC1PMGFpVXFLSHBuR2c5UXhDandyc2ItcHlIREp3dVhVcHRsTmNNeW5RM3MyYkpYLTNGcjRWQV93U3FUbWZKY1lCTldNQV9Lc2ZueDhXa25RODQwOWJRVDczVmtOUkFGWTlVdkRTWFpneGJsdDB5eThQNXN3NnNzNGRYZnBURFVTQjBSSUwwQ2Z3REtqQnhlR3VQdw?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20261754?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -810,16 +880,6 @@
       "date": "2026-12-10T17:38:40+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261685?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2g4WjJ2N1FMSkZPLUR3cklZRWNSdFE1a3IzS0ZEVEFiZ1RGZURQQjgzSEluUnp2bnUyUHNHVjMzUGduZGFFcFdvZVdFdzdaejVJM0JqOE03NUZFV0FMTk9ybGFIVkd4YWNNUXV1UE43NmJkdDJlbC1xUUx2VFg2bVdfdkpWRzJNS0JMT01KSW53aHkyR21EZWpvWExwdVFiZ18wR2dwalh1LXJfN1pLci1jajJ4UDZKSmoyeFp0Q0QwdjA?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Denzel Ward honored as Browns' Walter Payton Man of the Year recipient - Akron Beacon Journal",
-      "desc": "Denzel Ward honored as Browns' Walter Payton Man of the Year recipient &nbsp;&nbsp; Akron Beacon Journal",
-      "date": "2026-12-10T17:30:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2g4WjJ2N1FMSkZPLUR3cklZRWNSdFE1a3IzS0ZEVEFiZ1RGZURQQjgzSEluUnp2bnUyUHNHVjMzUGduZGFFcFdvZVdFdzdaejVJM0JqOE03NUZFV0FMTk9ybGFIVkd4YWNNUXV1UE43NmJkdDJlbC1xUUx2VFg2bVdfdkpWRzJNS0JMT01KSW53aHkyR21EZWpvWExwdVFiZ18wR2dwalh1LXJfN1pLci1jajJ4UDZKSmoyeFp0Q0QwdjA?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFplZi1waXVFRzBpeFFoVmZzOVkzSm5Va0FPcnU3RDNJTjJiZG9uRjVuTFQxTENfaUhsR1B5OFJmNkdJZWtIZm9KMXVkbUIwR1hmd2VlQWhMc1ZjUl92dEhHTHhOLThiRVlvU20yUGhCa3gzUXlFdlhBdXg3UUNmbDVIeGh2eFI3NVYyeDJlVUlpSmZ4YTdnOTJnV0VibnZfSXRHcWFCRDhDZ2VrbkFQUDJhZEUzLVc3eGl4ODJTMHVZVlF0cjBIM3ZlMHdETG51?oc=5",
@@ -952,16 +1012,6 @@
       "url": "https://yle.fi/a/74-20261765?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20261764?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Sonja Leinamo jälleen hyvässä tuloskunnossa, Suvi Minkkinen odottaa jo joulutaukoa",
-      "desc": "Ampumahiihdon maailmancupia kisataan Le Grand Bornandissa. Yle seurasi naisten pikakilpailua tässä artikkelissa.",
-      "date": "2026-12-10T14:55:06+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261764?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxVUU2ZlVqcWk4UHZFdG9Hb0gxRDN5Q1dXMDJtRWw2aFEyc2Z5eG5lWnlELU5yblpoR1pabWdSSm9GTjBCOHNDTzNfSlh4Mnh6dWhFNlh2Zw?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1092,16 +1142,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/10/hervantaan-kaukajarvelle-ja-peltolammille-ehdotettiin-lisaa"
     },
     {
-      "id": "https://yle.fi/a/74-20261619?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Rydmanin lista julki: maahanmuuttajajärjestöiltä ja Setalta avustukset pois – tätä mieltä hallituskumppanit ovat",
-      "desc": "Lopulliset avustuspäätökset tehdään tammikuussa hallituksen neuvottelujen jälkeen. Näin hallituskumppanit kommentoivat Ylelle Rydmanin listaa.",
-      "date": "2026-12-10T08:34:18+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261619?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20261624?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -1180,16 +1220,6 @@
       "date": "2026-12-10T04:59:45+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261606?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261604?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Kolumbiassa drooni-iskut surmanneet ihmisiä, presidentti sanoo helikopterinsa olleen iskun kohteena",
-      "desc": "Tapaus on merkittävä kärjistyminen aseellisten ryhmien ja oikeistolaispresidentin hallinnon välisessä sodassa.",
-      "date": "2026-12-10T03:50:18+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261604?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNnA0NnNfV0E0NGlsV0VINUN6bExqSS1meXVMU3pNbmViLU02aWtVQ2FELVN2U2RIVHFIQi1JVWtjaEtkVDdhdzFzXzAxYjljMlZvcVQyeEpCQ2M3S1p3?oc=5",
@@ -1302,16 +1332,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd3NRRnNnWk5UQzcyZ0tpRk5DNTRYc0Y4UnUwRkljS010Yk1zMHd3a2JURncwb0g1bUxLenZkaklZQnBsTmZxcFRXX3dpdk5YNi12Uzc0VFZqVHpXVWk5UmQwMWhQMzFGYnhxSDVERkRHN2NXazVTd0NoZkN6VTJha1F6dDRqeUlq?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZmFBdnRRblZiemYtdmswTk1pTWhHQXNGNFpLYmxkVTVQblhLdlE3TWstdzRuM1ZZV3hXMDFIWUZ6QjFVZXVxZjR2RFhJdW9ORTdERzE3QnJ2UQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Tietoturva | Asiantuntija varoittaa Metan uudesta tekoälyavustajasta - HS.fi",
-      "desc": "Tietoturva | Asiantuntija varoittaa Metan uudesta tekoälyavustajasta &nbsp;&nbsp; HS.fi",
-      "date": "2026-12-09T16:20:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZmFBdnRRblZiemYtdmswTk1pTWhHQXNGNFpLYmxkVTVQblhLdlE3TWstdzRuM1ZZV3hXMDFIWUZ6QjFVZXVxZjR2RFhJdW9ORTdERzE3QnJ2UQ?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2d1MEtlRHVhY0tjVkowN2MzRG5DWkM2WUtpU1AwVnR0UGN1RVdxQXV6MDQ0aS1Ga1RTNnRSc1JoZi1EVkpQcVZsOTNWNnRVcUppekJQUUVGVDAyUWlMbnBIV2VFVTZ5M3dDS185c0E0ZkxGTmZGcklzVmpfcEtvRWFmTUkxcGg0cUxvRUI3WlBZSGhKVnc?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1360,6 +1380,16 @@
       "date": "2026-12-09T15:03:29+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT00xNE9VS1J2REZsd3hZQ2hZSEQ3MmxlSnktdlZLaE5FMWNwaFp6ZXJYRXVLZ0NraGpvTmlfbXA2N1BsTUdHdlpOeHA2YXR2R3c2c09tRUZ5RnFSdE5rOTYtbFZYZnJVMUs0STc2NmJIb0xLTXNuZFRQdDFXQWVNMEpQdEpmTzl1M3ZJQjBNOW80dXRueTRkbnUwMGdSSi1obmxFaWVJZTNwdw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3Q2SVAtZXZHZjlnUy1oM1FuQmFWaDZHSU53eTIwRmllekdJUEttQ1l5NHpmVlNLWFdDLUx0dUVmRERfNkM5SEl0LV9LZGFhUldSYTdWdF9sWHZFb1JJdEo4YVJQUDlDNkFjcUgtVlJLOXRieDdLVjZRYW1CbEFoajJmR1RoMHZYYzdyeGozdXpodUl4d25jREwzQm90SDFjWklMYmppVUN2M0ZiX2o0eTlXYnRhZ9IBtgFBVV95cUxQM3Q2SVAtZXZHZjlnUy1oM1FuQmFWaDZHSU53eTIwRmllekdJUEttQ1l5NHpmVlNLWFdDLUx0dUVmRERfNkM5SEl0LV9LZGFhUldSYTdWdF9sWHZFb1JJdEo4YVJQUDlDNkFjcUgtVlJLOXRieDdLVjZRYW1CbEFoajJmR1RoMHZYYzdyeGozdXpodUl4d25jREwzQm90SDFjWklMYmppVUN2M0ZiX2o0eTlXYnRhZw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Unlocking a Decade of Data From Fusion Energy Experiments with Machine Learning - Newswise",
+      "desc": "Unlocking a Decade of Data From Fusion Energy Experiments with Machine Learning &nbsp;&nbsp; Newswise",
+      "date": "2026-12-09T13:30:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3Q2SVAtZXZHZjlnUy1oM1FuQmFWaDZHSU53eTIwRmllekdJUEttQ1l5NHpmVlNLWFdDLUx0dUVmRERfNkM5SEl0LV9LZGFhUldSYTdWdF9sWHZFb1JJdEo4YVJQUDlDNkFjcUgtVlJLOXRieDdLVjZRYW1CbEFoajJmR1RoMHZYYzdyeGozdXpodUl4d25jREwzQm90SDFjWklMYmppVUN2M0ZiX2o0eTlXYnRhZ9IBtgFBVV95cUxQM3Q2SVAtZXZHZjlnUy1oM1FuQmFWaDZHSU53eTIwRmllekdJUEttQ1l5NHpmVlNLWFdDLUx0dUVmRERfNkM5SEl0LV9LZGFhUldSYTdWdF9sWHZFb1JJdEo4YVJQUDlDNkFjcUgtVlJLOXRieDdLVjZRYW1CbEFoajJmR1RoMHZYYzdyeGozdXpodUl4d25jREwzQm90SDFjWklMYmppVUN2M0ZiX2o0eTlXYnRhZw?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20261469?origin=rss",
@@ -1485,8 +1515,8 @@
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDBucE9UeFE1YmlYSFNieFJ4M3d3NllId2dXWHFDeDJzSGlVSlJlcEZXb3k1RkN1TU5kaG5DSkR5aldqcVNUVlUwdDlLUVBVYXdRQXRPRTdsd0wtdzNkSmVfVHQ2djROTEVuenpyQXEtcjZEZ3hOSlJRRUxrenBaM1BoRlBFVFYxM1d1am1GWjkwN3FJVG5fb0lJVC0xak1H?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "The ultimate Nano Banana 3 prompting guide - Google Cloud",
-      "desc": "The ultimate Nano Banana 3 prompting guide &nbsp;&nbsp; Google Cloud",
+      "title": "The ultimate Nano Banana prompting guide - Google Cloud",
+      "desc": "The ultimate Nano Banana prompting guide &nbsp;&nbsp; Google Cloud",
       "date": "2026-12-09T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDBucE9UeFE1YmlYSFNieFJ4M3d3NllId2dXWHFDeDJzSGlVSlJlcEZXb3k1RkN1TU5kaG5DSkR5aldqcVNUVlUwdDlLUVBVYXdRQXRPRTdsd0wtdzNkSmVfVHQ2djROTEVuenpyQXEtcjZEZ3hOSlJRRUxrenBaM1BoRlBFVFYxM1d1am1GWjkwN3FJVG5fb0lJVC0xak1H?oc=5"
@@ -2022,6 +2052,16 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/07/tampereen-kaupunki-kiitti-vapaaehtoisia-lounaalla-raatihuoneella"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkw5ME5aRUxpcTQ2VFpTZkRjRjZld2tLdGg4S0dPXzBoVE9aZ09LN2NmeWlIWWx4c2J4NFlQSFNWWmVzYUdEME5ock96OWNyR0FwOHdZWUpKNUkxSFJEQlNacXJwX2tlZ2ZoQ25QVGtqTFJNd2REbl81V2JjVXNZQ0F2YkF5cWFwd1dhcG9XNjQzcFlwOFprbkhnZmhENWc?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "December graduate leverages technology to improve health for rural populations - University of South Carolina",
+      "desc": "December graduate leverages technology to improve health for rural populations &nbsp;&nbsp; University of South Carolina",
+      "date": "2026-12-07T15:27:58+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkw5ME5aRUxpcTQ2VFpTZkRjRjZld2tLdGg4S0dPXzBoVE9aZ09LN2NmeWlIWWx4c2J4NFlQSFNWWmVzYUdEME5ock96OWNyR0FwOHdZWUpKNUkxSFJEQlNacXJwX2tlZ2ZoQ25QVGtqTFJNd2REbl81V2JjVXNZQ0F2YkF5cWFwd1dhcG9XNjQzcFlwOFprbkhnZmhENWc?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20259822?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -2070,16 +2110,6 @@
       "date": "2026-12-07T11:55:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDIycEUxeEFiQ3JTb3BDS3E5MlUzd0M2US1XOGtYZUpobGRoS1B2TUxhWDAzalpsMVBlRjNvUTFnNy1TM1AtdVlLUTkzSExLamNIUWJ5bFB0RnJYbkNHU0tGcmd5cVkweXd3STNia1FKSFQ2U0dMblplRFF6MDJBSXhQZXJjMkVQUjdlN3dCblp4UFRyd0E?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkt0QS16czRSUXI3VHNBMElVRXhyY1RWZEtURWEzVnAzSWh5MjNVa0IzbUg4bTBucEhhWVJLb25jYTBkNGFwOTdtUEktdkVHdERTS21vYVMwbWJpMjVkUFV2NmthOFMyZ0IzcXVSX1dnMjNjNjlaeEQzeWNSbWRpNVlsZDFsNGZUOU9aLTA1eG1wUQ?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "LA28 is funding $160 million in youth sports. What will happen after the Games? - Yahoo Sports",
-      "desc": "LA28 is funding $160 million in youth sports. What will happen after the Games? &nbsp;&nbsp; Yahoo Sports",
-      "date": "2026-12-07T11:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkt0QS16czRSUXI3VHNBMElVRXhyY1RWZEtURWEzVnAzSWh5MjNVa0IzbUg4bTBucEhhWVJLb25jYTBkNGFwOTdtUEktdkVHdERTS21vYVMwbWJpMjVkUFV2NmthOFMyZ0IzcXVSX1dnMjNjNjlaeEQzeWNSbWRpNVlsZDFsNGZUOU9aLTA1eG1wUQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHo0VW0tZE9EdDk4YzVQVkJiZndzZU5mVFByVVpMbHFoWXVWSTY4Tm5Sc0w1SDliV2JZRmk0MngyTWVvSmdzNHhybzNGYndVUzJSblBkejZuU1M4WlowcTJhWGY5Y010VEg5WVBCekllbUdfbzBWTUNSM2IwQmg1RFVCcTl6NnZRMnJHcjVmLV9VLVM5eDl0dXNzdU5YWjRi?oc=5",
@@ -2322,16 +2352,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/taiteilijakummihaku-asumispalveluyksikoihin-vuosille-2027-2028-on"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnZZaWRFdUtSV0Etb0F2em94OWtnVEJVN21sQzdjX0JxcUZRYjJVSWZ2VU15dTJCbEdlM2xkV3E3SDVTMFVPT1dUUUJqdmZIU0V0d1pqODE0R0NXX2d6eEs1dVc1Zk16VTh4V2k3LVNQcEhYdGhpUVBDdmxlenBFRTgyWEJoclRYQkZ0c3ZoWUhBejJMazhQMnZaRFh5blFJd0hiYkFwb3NqbVV1c1Jrb1RZYUp4eXY5?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization | Artificial Intelligence - Amazon Web Services (AWS)",
-      "desc": "Monitor AWS Quick and Kiro usage and adoption across your organization | Artificial Intelligence &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "date": "2026-12-04T15:47:36+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnZZaWRFdUtSV0Etb0F2em94OWtnVEJVN21sQzdjX0JxcUZRYjJVSWZ2VU15dTJCbEdlM2xkV3E3SDVTMFVPT1dUUUJqdmZIU0V0d1pqODE0R0NXX2d6eEs1dVc1Zk16VTh4V2k3LVNQcEhYdGhpUVBDdmxlenBFRTgyWEJoclRYQkZ0c3ZoWUhBejJMazhQMnZaRFh5blFJd0hiYkFwb3NqbVV1c1Jrb1RZYUp4eXY5?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmxKRWpTNC1BTnFaQU81c0lSQ19QOFVJSjZyZ1VnckZtVjJEWEs1eTNlY2RrUEttNUhxVE45NlRmZEN0WTQtSGRTQ05oWUNwLTZ5X3lFck02ZGFybmdQVlM4MU5vbUROMmVBclFBcEtWNThEZlBNa2piY2hLdUVXdjNwZHd5aUU0ZGlHaXJCRkkzT2tDWkMwSkN4MWh4eHNqZ3pOMFFILUdLSGVCYlE?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -2402,16 +2422,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/emil-aaltosen-puiston-uudistettu-leikkipaikka-on-valmistunut"
     },
     {
-      "id": "https://www.tampere.fi/ajankohtaista/2026/12/04/kyytilaiset-valoteos-nahdaan-jalleen-rakennettavan-ratikkareitin",
-      "cat": "Tampere",
-      "icon": "🏛️",
-      "title": "Kyytiläiset-valoteos nähdään jälleen rakennettavan Ratikkareitin varrella",
-      "desc": "Tampereen Ratikka toteuttaa jälleen Kyytiläiset-valoteoksen. Tänä talvena hahmot nähdään Pirkkala-Linnainmaa-reitin varrella. Ratikkaa odottavat valohahmot on sijoitettu Hatanpäälle, Härmälään ja Partolaan. Kyy…",
-      "date": "2026-12-04T09:47:19+02:00",
-      "source": "Tampereen kaupunki",
-      "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/kyytilaiset-valoteos-nahdaan-jalleen-rakennettavan-ratikkareitin"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzZPS2xzLTgwOTBEdVdDaTVUTW8zTGppU0s2Vmx5NUEzR2lBN0tqcFdEcTVSSnJENTlQd09RcEc0dE53RWxJV19jaldsMm5wczRwcE5lNlZJRU5GTFFxM3BvWmxneVpjYUgtRnpuaEhSMVFseFZpZF9Kc1lXcHNBRFRpSFI0UHZlalFEb0xTUW9RN254YkV5YWhQbUVvUG5kSVlNV1dKRlNHdENOdnJJblRVNmVBYWk2cXBLS05NNA?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -2462,16 +2472,6 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVXRkSXJFUlFLYTVaT1NzU20tRm1qMzF5Y01yd2ZCZV9LZkdkMmZKanA2NUVjSWFXVFJJV2V4eXY4bnNCajNDa1lhY2s4eVZRcWxBTUYzcHZZQkliclVMajhPandfc09zUHhUWWExYw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather - weisradio.com",
-      "desc": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather &nbsp;&nbsp; weisradio.com",
-      "date": "2026-12-03T08:44:57+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aaV9vMklrM1U1UWp0WUYtZUtDSzYzTWc2ZXRzRWZfeWpzRUFIRG9fTHdQY0l6aEdjOXlMY2d6X3M?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "reason": ""
     },
     {
