@@ -1,11 +1,41 @@
 {
-  "updated": "2026-12-11T19:07:52.978848+00:00",
+  "updated": "2026-12-11T20:59:43.860158+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20262029?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Suomalainen valokuvaaja Juuso Westerlund kuvasi Zelenskyin potretit vain puolessatoista minuutissa",
+      "desc": "Valokuvaaja Juuso Westerlund tapasi Helsingissä hyväntuulisen Volodymyr Zelenskyin.",
+      "date": "2026-12-11T22:05:57+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262029?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262031?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Trump ja Putin sopivat tulitauosta Ukrainaan – tutkija näkee taustalla Putinin myönnytyksen Trumpille",
+      "desc": "Sotatieteiden dosentti Ilmari Käihkö arvioi, että kyseessä on Venäjän myönnytys Valkoiselle talolle, ei Ukrainalle.",
+      "date": "2026-12-11T21:38:28+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262031?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262032?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Jokereista käsittämätön tieto – voitti vasta nyt toisen ottelunsa putkeen",
+      "desc": "Jokereilla ei ollut aiemmin tältä kaudelta peräkkäisiä voittoja.",
+      "date": "2026-12-11T21:23:07+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262032?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20262015?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Rovaniemen luvattoman iglukylän johtaja: ”Meitä on johdettu harhaan”",
+      "title": "Rovaniemeläisessä iglukylässä meni pieleen kaikki – nyt puhuu yrityksen johto",
       "desc": "Yrittäjä syyttää, että rakennuslupia hoitaneet tahot ovat johtaneet heitä harhaan.",
       "date": "2026-12-11T20:59:29+02:00",
       "source": "Yle",
@@ -113,8 +143,8 @@
     },
     {
       "id": "https://yle.fi/a/74-20261438?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
+      "cat": "Urheilu",
+      "icon": "🏒",
       "title": "Mikke Luostarinen, 20, ajaa autotallissa pyörää niin kauan, että on syönyt yli 50 kiloa Vihreitä kuulia",
       "desc": "Vierailimme autotallissa, jossa ultrapyöräilijän suoritus on parhaillaan käynnissä.",
       "date": "2026-12-11T18:00:35+02:00",
@@ -132,16 +162,6 @@
       "url": "https://yle.fi/a/74-20260023?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20261962?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Espooseen satoi enemmän lunta kuin valtaosassa Lappia on – katso valkeat kuvat Uudeltamaalta",
-      "desc": "Ajokeli on ollut Uudellamaalla erittäin huono, eikä onnettomuuksilta ole vältytty.",
-      "date": "2026-12-11T17:40:27+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261962?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20261880?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -150,16 +170,6 @@
       "date": "2026-12-11T17:35:36+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261880?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261869?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Analyysi: Sote-järjestöjen avustuksista tuli Rydman-show, jolle ei näy loppua",
-      "desc": "Kaikki hallituspuolueet ovat kuitanneet sote-järjestöjen jättileikkaukset, mutta julkisuuspeliä dominoi perussuomalaiset.",
-      "date": "2026-12-11T17:24:25+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261869?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20262014?origin=rss",
@@ -220,16 +230,6 @@
       "date": "2026-12-11T16:12:08+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261922?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261940?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Tekoälyavustaja Muse hiipi esimerkisi Whatsappiin – tämä siitä on hyvä tietää",
-      "desc": "Teknologiajätti Meta nappaa uuden tekoälyavustajan avulla Facebookin kaltaisten suosikkiappien datan yhä laajemmin käyttöönsä, jos kuluttaja ei erikseen sitä kiellä.",
-      "date": "2026-12-11T15:59:14+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261940?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0szRzBXVzlKLVJLT1VEMGVzbFFyU0hzc25LSVJWTXdVSndDbzY2Ynk4YklMeW4zUGp4M0gxWXQyTEhRcEMzcUFJMGNUMllmdlNOaEJFZFltcHZDYXhzRkNDSVFDcmhpajJmWlVUYzVRYVRXNnA5ZDBheWRCVFVZZFdZNHlERzdGVXE4WElyNGZhcUlFMjFtOA?oc=5",
@@ -632,24 +632,14 @@
       "url": "https://yle.fi/a/74-20261835?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFl5eDAwZFllMldhRG43VHRFbC16dUs2NE92cW9Mb3FXQmZDN3MzYlpmckhJUk9HRFBHTGk5VUVUdTNGUlBxeklzWjI2Sm1HaEZYUVpTbXdFcTRuS2o1cUxCYkhnZnRBbHFIVUdrZWlGdkRTbkpkX01RTmFDQjdKUUNpdGtmbXdVT252VDdtaE81dw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Cognyte Spotlights NEXYTE AI After a $20M EMEA Deal - shattered.io",
-      "desc": "Cognyte Spotlights NEXYTE AI After a $20M EMEA Deal &nbsp;&nbsp; shattered.io",
-      "date": "2026-12-11T03:02:52+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFl5eDAwZFllMldhRG43VHRFbC16dUs2NE92cW9Mb3FXQmZDN3MzYlpmckhJUk9HRFBHTGk5VUVUdTNGUlBxeklzWjI2Sm1HaEZYUVpTbXdFcTRuS2o1cUxCYkhnZnRBbHFIVUdrZWlGdkRTbkpkX01RTmFDQjdKUUNpdGtmbXdVT252VDdtaE81dw?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261832?origin=rss",
+      "id": "https://yle.fi/a/74-20261834?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Israelin Eisenkot keskusteli Trumpin kanssa yhteistyön vahvistamisesta",
-      "desc": "Israelin tuore ulkoministeri Yair Lapid kertoi puhuneensa Yhdysvaltain ulkoministeri Marco Rubion kanssa.",
-      "date": "2026-12-11T02:43:12+02:00",
+      "title": "Viikonloppuna Etelä-Suomeen tulee vielä lisää lunta – näin Helsingissä nautittiin",
+      "desc": "Ajokeli on erittäin huono Uudellamaalla, eikä onnettomuuksilta ole vältytty. Seuraamme lumitilannetta tässä päivittyvässä artikkelissa.",
+      "date": "2026-12-11T04:07:22+02:00",
       "source": "Yle",
-      "url": "https://yle.fi/a/74-20261832?origin=rss"
+      "url": "https://yle.fi/a/74-20261834?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeXgtWVZoTDFTckVJdkdGUWpBSFRFa1VMWFJvanczVmdETjhrWkVNWXh5Y2UxRkd0ZDVrYU11a2tmbWVXR09OZW4yRXpuTDlsWXVHZV9XNjBhQk5fWktuenJRQkZMVXdUV1lEdDBQZXcwaGkzZkhPc01Ybmk3czB2NWVJY21ZU3owZEhQMEFpLWhwUkMtQkI4eTFUXzE4TllTUkZN0gGjAUFVX3lxTE15eC1ZVmhMMVNyRUl2R0ZRakFIVEVrVUxYUm9qdzNWZ0ROOGtaRU1ZeHljZTFGR3RkNWthTXVra2ZtZVdHT05lbjJFem5MOWxZdUdlX1c2MGFCTl9aS256clFCRkxVd1RXWUR0MFBldzBoaTNmSE9zTVhuaTdzMHY1ZUljbVlTejBkSFAwQWktaHBSQy1CQjh5MVRfMThOWVNSRk0?oc=5",
@@ -1062,16 +1052,6 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbWJpYzZmQk1XVW1veWJFWHpIQzVQMzFEeUtTYW9vTzJlSDN6bUJ1eFFrVWJvaVNURlNKM1dvTVhIc0p6UHRSM3ZRMFdOM00yRXFGV2dKaDhqdVNudlNMZmpFQWY2MVByel9BSFVxdVBNd1VSWm0ybGtnT0tXSk4wanItUnFZdjdPazB5Y1QyUDNSOUdreTFvWXotMzdHOGNfOVE2Y0NPVHN2RThOZV95eEdLdU43SzhSX0c5REVEendxZDV5Tzg1SlNZUmgxMFZoNS1TOE1mVjRDVy1hU1lYUzFRZ2w3RU1oaW9ocw?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20261826?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Leijonat voittoon Tšekistä pitkän kaavan mukaan",
-      "desc": "Suomen miesten jääkiekkomaajoukkue avasi Sveitsin EHT-turnauksen voitolla, kun kotijoukkue Tšekki kukistui voittolaukauskisan jälkeen 5–4.",
-      "date": "2026-12-10T22:32:18+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261826?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdMS1MtRV96T0FFcnRxcWx0MFg3VGl0TTRDS0VySC1GU1Fnb3djd3BTelNMd0l2djRNcXgwVkFGcHhLUVJGM252OUxlclp6aDlSNXdMSFlKVUJlanlBSnAzcEYtYmZfTUN1a3hnZHFGWE04OXU5S25iX2pRR05IM3BuR3M5dm15WEs4MU80RFcwVjdSUy1PSDZnYlJyU2d4N2t5RWp2TUNRblhoeW5QUzhZNGlpUQ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1217,7 +1197,7 @@
       "icon": "🔬",
       "title": "The 10 Best Exercises for Diabetes - GoodRx",
       "desc": "The 10 Best Exercises for Diabetes &nbsp;&nbsp; GoodRx",
-      "date": "2026-12-10T16:57:37+00:00",
+      "date": "2026-12-10T17:02:17+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHpTR2dzZklYMGhwRVdKZmhmNG5rVWpUWExSRUFGVjJjYXc1cUlGT21STFRGYVBxSmdRckNaZ013azJFUUlBTUpkb2V3emJpMWU5clpDSm1fcTN0R2xOT0VRaUcwUDA0TlgwUVZPWl9xRmtaZENxcld5bzJXLVF0NDFCejIxOUlWWm8tN05vT1o2U1RSd0pUTmJPcnZ1dE1MM2JubWxnYw?oc=5"
     },
@@ -1320,16 +1300,6 @@
       "date": "2026-12-10T11:32:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pZ09yOWVqWWRUTjZUTVF1WHppNm5sNVhiVVZUQ3BhaXNJZmI0WExnVDVfUHRQZ2txUktjZUlrazdZUXcwNm1xNUFEWTNPRjItQkdtS2ZjVTNFdw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yUG5Lc1FXMmFUZUN0T1YzbHZVWGR2RDJ0b0p4UTc0aXE2bzF0NWVUQ1ZaM2x6Uk13S1ZWeVFraUkzbm9LVS1VWmwxODAySzIxQlF6MVNn?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Where AI Delivers Real Value in Fashion - shattered.io",
-      "desc": "Where AI Delivers Real Value in Fashion &nbsp;&nbsp; shattered.io",
-      "date": "2026-12-10T11:05:20+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yUG5Lc1FXMmFUZUN0T1YzbHZVWGR2RDJ0b0p4UTc0aXE2bzF0NWVUQ1ZaM2x6Uk13S1ZWeVFraUkzbm9LVS1VWmwxODAySzIxQlF6MVNn?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnlBQV9HQXI1eWlXY2xuOThGeXdTQWRRVDM3dzBsVnRkVmlGSnh4X0ZaZUJJVHUzX1BCQVhncE9DWWMtZXZhd0g0WUZRX0J6ZlFHZEhYLUcyUnJxUE8wYkhpQU1GQUc3WDJMeTgtRnAwQWdBcXRWdFQ2bWdDcVV2Rk5kUHJRanB6cnExNTI4cDQ0RU1HVXFPUllONUM2NXM?oc=5",
@@ -1560,6 +1530,16 @@
       "date": "2026-12-09T16:20:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZmFBdnRRblZiemYtdmswTk1pTWhHQXNGNFpLYmxkVTVQblhLdlE3TWstdzRuM1ZZV3hXMDFIWUZ6QjFVZXVxZjR2RFhJdW9ORTdERzE3QnJ2UQ?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenRuSHlpMUViTmphRm8wOHcyM2xMZG5ZRUwxUk92UF9QNkh5cDRtTWdkX3dOdTJ1VnhKTzB0dGN4NVRkNXdBNlZaRTdoUDFsRGZwbFJIMV9heGU3SjIzUk9nZGFFY3pYV1c5SHFfTk1zS0JGT1poYlhHMkZTckJuemlPVTRFczFtcXNRQU1yUWk2a3ozY0xCdEFqNW9UdmU4NkRBRlpUS3lTSHJmbVJZ?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Review of 324 Parkinson’s Exercise Studies Maps Reported Balance, Mobility Improvements - Bioengineer.org",
+      "desc": "Review of 324 Parkinson’s Exercise Studies Maps Reported Balance, Mobility Improvements &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-12-09T16:17:05+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenRuSHlpMUViTmphRm8wOHcyM2xMZG5ZRUwxUk92UF9QNkh5cDRtTWdkX3dOdTJ1VnhKTzB0dGN4NVRkNXdBNlZaRTdoUDFsRGZwbFJIMV9heGU3SjIzUk9nZGFFY3pYV1c5SHFfTk1zS0JGT1poYlhHMkZTckJuemlPVTRFczFtcXNRQU1yUWk2a3ozY0xCdEFqNW9UdmU4NkRBRlpUS3lTSHJmbVJZ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2d1MEtlRHVhY0tjVkowN2MzRG5DWkM2WUtpU1AwVnR0UGN1RVdxQXV6MDQ0aS1Ga1RTNnRSc1JoZi1EVkpQcVZsOTNWNnRVcUppekJQUUVGVDAyUWlMbnBIV2VFVTZ5M3dDS185c0E0ZkxGTmZGcklzVmpfcEtvRWFmTUkxcGg0cUxvRUI3WlBZSGhKVnc?oc=5",
@@ -1882,16 +1862,6 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzc1ekRNR2pJdkxwOG5BRkhzci04NTU2WTRmSnM2NTlfYmVFOUxVeWh4a1h5UnFzRVF5Sy0tdVhHdy1POXAwdXdpU3BJQVRpWHc2eE9oeGl5blUzRGZYX2xLTUd1dDliUUFsa0swUGVfVV9zbF9MRjd3NnR4ei01X2NmV1lodTdUYmM1MlNDS2F1YzE3bnEyUkxWYWFNblZJZ3VscXlrcEJnS2dFVDNBYllGQWpjbWgwOGNERV9zQ0NubEYydUpZOF9nbw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TNW1qV3V4QzE0cE1kTUlZS28tWlJ1ZGJ1d2hXNGZFdTNLLUg0TEhNMzBHTE9ub1I4NHpQRkEtUGs?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Kesäkatu jää tauolle Tuomiokirkkosillan remontin ajaksi - ts.fi",
-      "desc": "Kesäkatu jää tauolle Tuomiokirkkosillan remontin ajaksi &nbsp;&nbsp; ts.fi",
-      "date": "2026-12-08T21:24:13+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9TNW1qV3V4QzE0cE1kTUlZS28tWlJ1ZGJ1d2hXNGZFdTNLLUg0TEhNMzBHTE9ub1I4NHpQRkEtUGs?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWTUxkYWY0cFRGcjEzbk55WGRIUTZvSmVCNjZWVkI5My1QVmVRTzdPS2RKWk9ibEF0bjN6YjdBNEUxTGpLVVA3RDFGZFRsMmNvSThZb2ZlMlh2cnM?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1940,6 +1910,16 @@
       "date": "2026-12-08T19:46:16+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBMdm1zWTRsTm1oQVpEenI5U2xFUjlJRnFIRnRUSW56MFdxTGpzN0I5MG1TRUdGaGpvSFB6WTJnYUk?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQndjTWpoME9uakNHeTBkcnMtcEFqemptTEtnV2pfZ3hXbk9aQ013UW5LTFBJRXNOTkNWUXpDNkFRNGFaWUNGQWpYaHNEa1lEZWxvZDJvTFdScHlBTjNSZGtxMHF0TlNrVVpoOXZtd1dmSHF6eWw1V0YtdWZVd1ZlZ1NTM2lpcklhZU14QmJnV0pWcEdCdFNoUk5yamJEa2dQX2F4TVZveno4cjV3Mi1XQ3dhemFmSEIyRHVyY2VIaTBzbUNyUjdGLU1MbzUyMTVtSV9ndTdFN2FXakQyb3FTREZmV0pwX3lwMXRYSQ?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime - Amazon Web Services (AWS)",
+      "desc": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "date": "2026-12-08T19:17:05+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQndjTWpoME9uakNHeTBkcnMtcEFqemptTEtnV2pfZ3hXbk9aQ013UW5LTFBJRXNOTkNWUXpDNkFRNGFaWUNGQWpYaHNEa1lEZWxvZDJvTFdScHlBTjNSZGtxMHF0TlNrVVpoOXZtd1dmSHF6eWw1V0YtdWZVd1ZlZ1NTM2lpcklhZU14QmJnV0pWcEdCdFNoUk5yamJEa2dQX2F4TVZveno4cjV3Mi1XQ3dhemFmSEIyRHVyY2VIaTBzbUNyUjdGLU1MbzUyMTVtSV9ndTdFN2FXakQyb3FTREZmV0pwX3lwMXRYSQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFV2Ylkxa1VKVGQzTWJsMlREckktU2g2Skg2RE5IZFdyMG9sM1dhQ2w0eUN2WUxUdGttTGN4c1FGbk9qaWZ2NkhVM01EQ0xUZGk1b24zalJfS2RieTBmQVFEeVQ4TjY1TTVWWWVhTWRTc0RVbFlXQVdTUGRmaTl1WDM5aUoyLS1TdURXYw?oc=5",
@@ -2150,6 +2130,16 @@
       "date": "2026-12-07T21:50:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkFGOWp6YXVLVmpKRzhJUlpwODhkZk9xcUdLSDdsSmhUSWN0SkQxWGdvckRUQXZIOVluTmlRbjNkaHhsUnUxWmNVOC1SMmJIc3Q5cDZxRm53SEZHQzhTQy05eS1fV0JRMzV2UG5kbHlkMTBYSTVaekZiOWtESEdWeWdWanlZSGs?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGpWLUlfd2tOQkNFNlJaRTB6RWJQNWNXd1pMMENraTBHMFJXRHU4WGtBNDFiR2NkNkpuVFlVdEhKRUNFbHNYLV9OYkx2Ynh4OFhDaXZNSUZkR0VlTy05YmlfaVNNRVc0S21aWlRVZWl4dFNPaDBqTUc2QW9FY19vbE82QTBMSUQwUVotQnEzcHlVbjdja25hVEZrci04bUdfeDRSTk9EZVU1Y1FpSXlCY1NGRl9fMU1QdmU2RlROOEk1T29idTJxLXlR?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Epic opens the door to third-party AI agents as competition over clinical workflows grows - Fierce Healthcare",
+      "desc": "Epic opens the door to third-party AI agents as competition over clinical workflows grows &nbsp;&nbsp; Fierce Healthcare",
+      "date": "2026-12-07T21:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGpWLUlfd2tOQkNFNlJaRTB6RWJQNWNXd1pMMENraTBHMFJXRHU4WGtBNDFiR2NkNkpuVFlVdEhKRUNFbHNYLV9OYkx2Ynh4OFhDaXZNSUZkR0VlTy05YmlfaVNNRVc0S21aWlRVZWl4dFNPaDBqTUc2QW9FY19vbE82QTBMSUQwUVotQnEzcHlVbjdja25hVEZrci04bUdfeDRSTk9EZVU1Y1FpSXlCY1NGRl9fMU1QdmU2RlROOEk1T29idTJxLXlR?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/07/tampere-ilmio-bandikilpailu-tekee-paluun",
@@ -2500,6 +2490,16 @@
       "date": "2026-12-04T02:13:55+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94RGQ2Yzg2dDlVU3dHS1QxZDgzelJVX1lpTWFJb0lqeTR3NEs2QktRSnZqaWwxbEZiMlR1aUw3V1o?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWVJVDF6NWdSV2REMVhmRWxRbjV2OU1MbzdzSTl5NkwwbDMtbTVzdkRFbUxTQ291bHNyX0FiRE80eHg4R0N1Yk9iSVVkRkNuT2l1RFNzem9XZ29pV3J0Q0dSTWVVSmZ6VVNzRmswUEFNTy1VRHdYempEc20zNnVpdFlJaV8tLXdJellFdEc4OHNzbE1PNEtnTWptSlB3U0M4UlhINFRNQUMyZw?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Systematic Review Finds Few Metabolic Syndrome Programs Target Sedentary Behavior - Bioengineer.org",
+      "desc": "Systematic Review Finds Few Metabolic Syndrome Programs Target Sedentary Behavior &nbsp;&nbsp; Bioengineer.org",
+      "date": "2026-12-03T21:12:17+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWVJVDF6NWdSV2REMVhmRWxRbjV2OU1MbzdzSTl5NkwwbDMtbTVzdkRFbUxTQ291bHNyX0FiRE80eHg4R0N1Yk9iSVVkRkNuT2l1RFNzem9XZ29pV3J0Q0dSTWVVSmZ6VVNzRmswUEFNTy1VRHdYempEc20zNnVpdFlJaV8tLXdJellFdEc4OHNzbE1PNEtnTWptSlB3U0M4UlhINFRNQUMyZw?oc=5"
     }
   ],
   "sources": [
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 21,
+      "count": 20,
       "reason": ""
     },
     {
