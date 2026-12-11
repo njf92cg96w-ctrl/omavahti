@@ -1,25 +1,125 @@
 {
-  "updated": "2026-12-11T13:20:54.271099+00:00",
+  "updated": "2026-12-11T15:27:56.098388+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20262014?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Ruotsin tunnetuimmaksi sarjamurhaajaksi nimetty mies on kuollut",
+      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "date": "2026-12-11T17:13:47+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262014?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261970?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Yllättävä showmies johtaa ampumahiihdon maailmancupia – hyvä suomalaisystävä kyynelehti pettymyksensä jälkeen",
+      "desc": "Yhdysvaltalainen Campbell Wright johtaa ampumahiihdon maailmancupia. Hän viihdytti yleisöä Ranskassa, vaikka taipui pikakisassa niukasti toiseksi.",
+      "date": "2026-12-11T17:13:47+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261970?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261955?origin=rss",
+      "cat": "Tampere",
+      "icon": "🏙️",
+      "title": "Asuntorahoittaja luokitteli Tampereen asuinalueet – katso, mitkä nousivat ja mitä laskivat",
+      "desc": "Tampereella mikään alue ei yllä parhaaseen kolmen A:n luokkaan, mutta yhdeksän sijoittuu luokkaan AA. Parhaiden joukosta löytyy myös yksi uusi tulokas.",
+      "date": "2026-12-11T16:56:55+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261955?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261796?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Mikkeli oli myymässä tonttia datakeskukselle liian vanhalla hinnalla, sitten kaksi poliitikkoa puuttui asiaan",
+      "desc": "Kaupunki arvioi uudelleen Visulahdessa sijaitsevan tontin hinnan. Aiempi hinta perustui kuusi vuotta vanhaan arvioon.",
+      "date": "2026-12-11T16:39:03+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261796?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261859?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Elokuvamaailma valmistautuu nyt uuteen Barbenheimeriin – tästä Dunesdayssa on kyse",
+      "desc": "Avengers: Doomsday ja Dyyni-sarjan kolmas elokuva saavat ensi-iltansa samana päivänä. Luvassa voi olla valtava kassamagneetti.",
+      "date": "2026-12-11T16:26:58+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261859?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261977?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Ilkka Herola löysi hiihtovauhtinsa Linnan juhlista – suomalaiset taipuivat yhdistetyn palkintokorokesijataistoissa",
+      "desc": "Minja Korhonen oli kuudes ja Ilkka Herola seitsemäs perjantaina Val di Fiemmessä yhdistetyn maailmancupin kisoissa.",
+      "date": "2026-12-11T16:20:16+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261977?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262000?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Japani käyttää puolustukseen 380 miljardia euroa viidessä vuodessa",
+      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "date": "2026-12-11T16:15:08+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262000?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261922?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Nyt menee täpäräksi: Eduskunnan jahkailu Timo Vornasen erottamisessa voi avata hänelle tien sopeutumisrahaan 65-vuotiaaksi",
+      "desc": "Sopeutumisraha olisi noin 2 600 euroa kuukaudessa.",
+      "date": "2026-12-11T16:12:08+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261922?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261940?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Tekoälyavustaja Muse hiipi esimerkisi Whatsappiin – tämä siitä on hyvä tietää",
+      "desc": "Teknologiajätti Meta nappaa uuden tekoälyavustajan avulla Facebookin kaltaisten suosikkiappien datan yhä laajemmin käyttöönsä, jos kuluttaja ei erikseen sitä kiellä.",
+      "date": "2026-12-11T15:59:14+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261940?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261987?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Ukraina riemastui Venäjän armeijan johdon jatkuvasta tunaroinnista – ”Suuret kiitokset avusta!”",
+      "desc": "Venäjän armeijassa tapahtuva valehtelu hyödyttää Ukrainaa merkittävästi.",
+      "date": "2026-12-11T15:50:15+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261987?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20261792?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "KalPalla on ollut vaikea alkukausi, mutta kannattajien usko ei lopu: ”Olemme tottuneet viime vuosina aika hyvään”",
+      "desc": "Toissa kauden suomenmestarin kotiotteluissa on riittänyt hyvin yleisöä, vaikka kauden alkupuolisko on ollut joukkueelle vaikea.",
+      "date": "2026-12-11T15:21:58+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261792?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20261884?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Benjamin Netanjahu väistyi vallasta, muttei politiikasta – jo huomenna osoitetaan mieltä uutta hallitusta vastaan",
+      "title": "Professori kommentoi Netanjahun tulevaisuutta: ”Hän ei kaihda mitään keinoja”",
       "desc": "Netanjahu tulee iskemään kiinni kaikkiin mahdollisiin asioihin hallituksessa, mikä suinkin on mahdollista, tiivistää professori Hannu Juusola.",
       "date": "2026-12-11T15:02:33+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261884?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261943?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Väyläviraston asiantuntija: Turun romahtaneessa sillassa tuskin oli merkittävää vauriota, joka olisi syynä romahdukseen",
-      "desc": "Turun tapauksen vuoksi Väylävirasto kannustaa, että muuallakin maassa tehtäisiin nyt riskiarvioita silloista.",
-      "date": "2026-12-11T14:55:11+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261943?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20261964?origin=rss",
@@ -85,21 +185,11 @@
       "id": "https://yle.fi/a/74-20261933?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Pörsseissä rytisee nyt kaikkialla",
+      "title": "Pörsseissä rytisi rajusti – New Yorkissa meno näyttää rauhoittuvan",
       "desc": "Sijoittajia huolettaa tekoälybuumin kestävyys ja nousevat korot.",
       "date": "2026-12-11T13:23:46+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261933?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261893?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Hallituspuolueet ja SDP sopuun: yksityisyyden suojaa kaventavat tiedusteluoikeudet voidaan säätää",
-      "desc": "Kokoomus, perussuomalaiset ja SDP kertoivat päässeensä sopuun uusien tiedusteluoikeuksien yksityiskohdista, joten perustuslakia voidaan muuttaa kiireellisesti.",
-      "date": "2026-12-11T13:21:06+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261893?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4ZlljdlhUaGp0WEZ5LURTS3FpeVpXc3hRLWNucHJTZlRpTnVaeWVJcklmRHU1TkRCMlppLURESnNuZE1CWVFPUnJ4R283U0poRVdBSkVsSTZFa1lkZzZWX0Q5U090a3BjYzRNVHFqdFlNMFBuRkE?oc=5",
@@ -120,16 +210,6 @@
       "date": "2026-12-11T13:03:33+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261318?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261625?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "15 vuotta sitten kadonneen Minna Suomisen henkirikos ratkaistu – hovioikeus lähetti 36-vuotiaan naisen vankilaan",
-      "desc": "Turun hovioikeus piti voimassa Emmi Pietilän saaman 10 vuoden vankeustuomion. Hän odotti lainvoimaista tuomiota vapaana.",
-      "date": "2026-12-11T13:02:53+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261625?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjNrdHZ5WTh5cW9CVjFzMXpPbFZtMlFWNlF4RlRCbzFhcFZqZk9rTFYyWXE4YllWd0luNmZ3Tk8yOEJ4UzhHNEVVekhxT2dybkFuYUlvdXI2eUZrVi1YTEVjeUlpQlFfWXVkUlJ2ckxZX0tyMDh1WlFiOXM2MnZNUDFLNG92WFFrRDA4dEROdnRXcHczUHc?oc=5",
@@ -162,6 +242,16 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/11/myllypuron-vaiheasemakaavan-ja-ikurin-vanhan-kaatopaikan-asemakaavan"
     },
     {
+      "id": "https://yle.fi/a/74-20261913?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Silta romahti Turussa, kun jäteauto törmäsi siihen – kuljettajaa epäillään rikoksesta",
+      "desc": "Kevyen liikenteen ylikulkusilta romahti. Poliisi epäilee jäteauton kuljettajaa törkeästä liikenneturvallisuuden vaarantamisesta.",
+      "date": "2026-12-11T11:53:17+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20261913?origin=rss"
+    },
+    {
       "id": "https://yle.fi/a/74-20261554?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -175,7 +265,7 @@
       "id": "https://yle.fi/a/74-20261867?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "NRK: Myös Elina Valtosen passitietoja vuoti valtavassa tietomurrossa",
+      "title": "Ulkoministeri Elina Valtosen passitietoja vuoti valtavassa tietomurrossa",
       "desc": "Turvallisuustutkija sanoo päässeensä käsiksi 830 000 kansainväliseen passiin ja yli 400 000 viisumihakemukseen Nigerian järjestelmän kautta.",
       "date": "2026-12-11T11:23:04+02:00",
       "source": "Yle",
@@ -245,7 +335,7 @@
       "id": "https://yle.fi/a/74-20261866?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Mihin kautensa avaava Tero Seppälä yltää pikamatkalla? Katso suorana",
+      "title": "Ilkka Herola oli päivän nopein hiihtäjä yhdistetyssä – Yle seuraa talviurheilupäivää",
       "desc": "Yle Urheilu seuraa tässä artikkelissa perjantain talviurheilupäivää.",
       "date": "2026-12-11T09:49:05+02:00",
       "source": "Yle",
@@ -312,16 +402,6 @@
       "url": "https://yle.fi/a/74-20261810?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20260844?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "”Roikun ohuessa narussa”, kertoo lähihoitaja – Tehy: Vain kolmannes hoitajista uskoo jaksavansa alalla työuransa loppuun",
-      "desc": "Valtaosa sosiaali- ja terveysalan työntekijöistä pohtii alanvaihtoa, paljastaa Tehyn tuore selvitys.",
-      "date": "2026-12-11T07:00:46+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260844?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUNkYndPS1JsQi1CREZqNzA0c0VQM01NeXJTTi13UXdXMzBFN3V5Y2VzN3JlRmVSY1ZPVjJ5VDUyeFlaRzBLX0E5b21ZbE9jdV9MdFhldmxfOWFPTVZINFRsQTMwNFpwcm50Mi1LOEtTUGhwRUFYS2ZpbmpYYkpvVmFqa1FOMHNQSGlXenJvUHpxNnBvcVBOZDZOLWpwWjQtMDFlRkpHT29tbk11Qm9GSEY2aGVJcl9IOVdBLXR0TGI3dWZDRmRnSEJNcw?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -372,16 +452,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc3dROHc5MGlIc21kRWs4WlpWcVJ4aDU5SlUtcUk4Mkh4YS1fSDJJR1Z4QUhnWE5NRXdEb3RJdlVMZ2tPczhXcGJvU1FyUVJBaWVDd2hwZTRoUkhk?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20260232?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Jopa työssäkäyvillä on vaikeuksia selviytyä arjestaan, ja se näkyy huoli-ilmoitusten rajuna kasvuna",
-      "desc": "Apua pärjäämiseen tarvitsevat nyt entistä useammin myös työssäkäyvät. Se on huomattu hyvinvointialueiden lisäksi kirkon diakoniatyössä.",
-      "date": "2026-12-11T05:30:35+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260232?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20261835?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -395,7 +465,7 @@
       "id": "https://yle.fi/a/74-20261834?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Espoossa on satanut 35 senttimetriä lunta – vain Kilpisjärvellä on enemmän",
+      "title": "Helsingissä lunta on aurattu aamukahdesta saakka, töissä 40 kuorma-autoa ja 142 työkonetta",
       "desc": "Ajokeli on erittäin huono Uudellamaalla, eikä onnettomuuksilta ole vältytty. Seuraamme lumitilannetta tässä päivittyvässä artikkelissa.",
       "date": "2026-12-11T04:07:22+02:00",
       "source": "Yle",
@@ -952,6 +1022,16 @@
       "url": "https://yle.fi/a/74-20261809?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2xhWFpXcDJQc0ZrbW9kN2hQWXdpT0RRSGZ0enBwRERPLUZodDhkX2NLWE1vdURtQktuUEhSa09nVGtTeWJXeXNFVy1icHFxRmhteHYzOGg5eTFod2ppSUZvaTktZjgydXRKcUVVNTk4QXFUd3FRZ3JUZ1kxZ2NsS3pkX0ZMVk1BRkM4VUNrLXBNeDAtZHQtcA?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Zscaler Extends Security Reach to AI Agents and Models - Security Boulevard",
+      "desc": "Zscaler Extends Security Reach to AI Agents and Models &nbsp;&nbsp; Security Boulevard",
+      "date": "2026-12-10T21:43:56+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV2xhWFpXcDJQc0ZrbW9kN2hQWXdpT0RRSGZ0enBwRERPLUZodDhkX2NLWE1vdURtQktuUEhSa09nVGtTeWJXeXNFVy1icHFxRmhteHYzOGg5eTFod2ppSUZvaTktZjgydXRKcUVVNTk4QXFUd3FRZ3JUZ1kxZ2NsS3pkX0ZMVk1BRkM4VUNrLXBNeDAtZHQtcA?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20261821?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -960,6 +1040,16 @@
       "date": "2026-12-10T21:33:43+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261821?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives - JD Supra",
+      "desc": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives &nbsp;&nbsp; JD Supra",
+      "date": "2026-12-10T21:08:47+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20261819?origin=rss",
@@ -992,26 +1082,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/10/tampereen-asuntorakentaminen-pysyy-poikkeuksellisen-vahaisena"
     },
     {
-      "id": "https://yle.fi/a/74-20261017?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Pesäpalloon haetaan muutamalla sadasosalla lisää viihdettä – syötön korkeuden nosto jakaa mielipiteitä",
-      "desc": "Pesäpallossa syötön vähimmäiskorkeutta korotetaan kymmenellä senttimetrillä. Uudistuksella pyritään lisäämään juoksujen määrää.",
-      "date": "2026-12-10T19:27:58+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261017?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261814?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Israelissa odotetaan parlamentin äänestystä Eisenkotin hallituksesta",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
-      "date": "2026-12-10T19:04:31+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261814?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObU9sZWZBYUpGeVE4U3ZySFF0UE9SUTc2V0JnWWw4M2huUVZDcjh6ODJoT2t4X2lDNjBQN0tRZUVadkNwdG1DSVJuLThvSFdRd0dKSEhBaEg1c1BtMTdySXZoUm9XWENLWnBjQzJ6YjVjMnA0WXdmeDNXbUZMeW5jN0g0TE12cjJCMFVKdkhTdTN2Skx5SGpkZmNYMjlUd21NazBzRHJ3cGZJRUV2SWtmck8wS2llT2laaXdGc3BGbnIxa2JNSHRr?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1042,36 +1112,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzYxQTg4ZDZWem5EMy1hcDU4WGpLLWhVVWl3ejEyYnFVVld6RWV1d1pwQ3I2NlBfaVRGQW1iOWh5RDN1bjBrSGZDcFc3NEt1MGROQVJiX2daRHNoNGpGYzlQUl9KMnR3bkJBLTlRUUFIaXBKaGhCaUktVVlpNnpZSGI5UEhwSWdlTmw4RnZqRldKTjFRLTdzOXRLOF9xZVZUTVdFRFhBekdZT3VvRG9sQUczb09JMlRKUGdieUxJVmE?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20261813?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Suomi iski kuusi maalia jokaiseen erään ja murskasi Slovenian puolivälierässä 18–0",
-      "desc": "Suomi murskasi Slovenian Tampereen MM-kisojen puolivälierässä. Yle seurasi ottelua tässä artikkelissa.",
-      "date": "2026-12-10T18:47:11+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261813?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261812?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Kanada perustaa ulkomaantiedustelun, kertoo pääministeri Mark Carney",
-      "desc": "Kanada haluaa parantaa kansallista turvallisuuttaan uudella tiedustelupalvelulla.",
-      "date": "2026-12-10T18:46:30+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261812?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261807?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Putin: Ilman venäläisiä maailmanurheilu menettää vetovoimansa",
-      "desc": "Venäjän presidentti Vladimir Putin sanoi torstaina, että venäläisurheilijoiden tulisi saada osallistua olympialaisiin.",
-      "date": "2026-12-10T18:33:22+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261807?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlBHeWpsU2FQY1JZam9maGdxR3NRNEdUb1RCUE9jNDlORXNMOWlCRnZhWU45UThSRnlYR0VxYkExMWVCal9ka1BCNk9ocEJEdHJ6dFd6Q3ZHRE9hUUVnN2hXVF9yWnpMV0I2eUd4bHFuTG52bWlyUmo4RFI4M0FkUTl6VzVLZlFHSmttLWxvSVZkZw?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1090,6 +1130,16 @@
       "date": "2026-12-10T18:03:09+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261754?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2g4WjJ2N1FMSkZPLUR3cklZRWNSdFE1a3IzS0ZEVEFiZ1RGZURQQjgzSEluUnp2bnUyUHNHVjMzUGduZGFFcFdvZVdFdzdaejVJM0JqOE03NUZFV0FMTk9ybGFIVkd4YWNNUXV1UE43NmJkdDJlbC1xUUx2VFg2bVdfdkpWRzJNS0JMT01KSW53aHkyR21EZWpvWExwdVFiZ18wR2dwalh1LXJfN1pLci1jajJ4UDZKSmoyeFp0Q0QwdjA?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Denzel Ward honored as Browns' Walter Payton Man of the Year recipient - Akron Beacon Journal",
+      "desc": "Denzel Ward honored as Browns' Walter Payton Man of the Year recipient &nbsp;&nbsp; Akron Beacon Journal",
+      "date": "2026-12-10T17:30:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX2g4WjJ2N1FMSkZPLUR3cklZRWNSdFE1a3IzS0ZEVEFiZ1RGZURQQjgzSEluUnp2bnUyUHNHVjMzUGduZGFFcFdvZVdFdzdaejVJM0JqOE03NUZFV0FMTk9ybGFIVkd4YWNNUXV1UE43NmJkdDJlbC1xUUx2VFg2bVdfdkpWRzJNS0JMT01KSW53aHkyR21EZWpvWExwdVFiZ18wR2dwalh1LXJfN1pLci1jajJ4UDZKSmoyeFp0Q0QwdjA?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFplZi1waXVFRzBpeFFoVmZzOVkzSm5Va0FPcnU3RDNJTjJiZG9uRjVuTFQxTENfaUhsR1B5OFJmNkdJZWtIZm9KMXVkbUIwR1hmd2VlQWhMc1ZjUl92dEhHTHhOLThiRVlvU20yUGhCa3gzUXlFdlhBdXg3UUNmbDVIeGh2eFI3NVYyeDJlVUlpSmZ4YTdnOTJnV0VibnZfSXRHcWFCRDhDZ2VrbkFQUDJhZEUzLVc3eGl4ODJTMHVZVlF0cjBIM3ZlMHdETG51?oc=5",
@@ -1130,16 +1180,6 @@
       "date": "2026-12-10T16:57:37+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHpTR2dzZklYMGhwRVdKZmhmNG5rVWpUWExSRUFGVjJjYXc1cUlGT21STFRGYVBxSmdRckNaZ013azJFUUlBTUpkb2V3emJpMWU5clpDSm1fcTN0R2xOT0VRaUcwUDA0TlgwUVZPWl9xRmtaZENxcld5bzJXLVF0NDFCejIxOUlWWm8tN05vT1o2U1RSd0pUTmJPcnZ1dE1MM2JubWxnYw?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20261739?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Analyysi: Putin ei jousta vaatimuksistaan – kynnyskysymys on nyt Donetsk",
-      "desc": "Venäjän presidentin vuoden lopun mediatapahtuma noudatti tuttua, ennaltakäsikirjoitettua kaavaa, Venäjän-kirjeenvaihtaja Mika Hentunen kertoo.",
-      "date": "2026-12-10T15:43:40+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261739?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnZwaFRnTnhucGhES183b3Y5UWN5TVBYaGJvWExBNU5iWmE0VU13bzhONFVIV3RtR3F3cjFpMjNHOFhJck8yRG1LRl9DblNmaThpTXVSc0lKanQ1RmFCVVREV1k4QTRRWmN3bDQ3ZG9KMmdOMFhPUnJwUzNZdnFweDNTQQ?oc=5",
@@ -1222,6 +1262,16 @@
       "url": "https://yle.fi/a/74-20261664?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pZ09yOWVqWWRUTjZUTVF1WHppNm5sNVhiVVZUQ3BhaXNJZmI0WExnVDVfUHRQZ2txUktjZUlrazdZUXcwNm1xNUFEWTNPRjItQkdtS2ZjVTNFdw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Tietoturva | Uskaltaako Muse-tekoälyavustajaa käyttää? Helsingin yliopiston professori vastaa - HS.fi",
+      "desc": "Tietoturva | Uskaltaako Muse-tekoälyavustajaa käyttää? Helsingin yliopiston professori vastaa &nbsp;&nbsp; HS.fi",
+      "date": "2026-12-10T11:32:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pZ09yOWVqWWRUTjZUTVF1WHppNm5sNVhiVVZUQ3BhaXNJZmI0WExnVDVfUHRQZ2txUktjZUlrazdZUXcwNm1xNUFEWTNPRjItQkdtS2ZjVTNFdw?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yUG5Lc1FXMmFUZUN0T1YzbHZVWGR2RDJ0b0p4UTc0aXE2bzF0NWVUQ1ZaM2x6Uk13S1ZWeVFraUkzbm9LVS1VWmwxODAySzIxQlF6MVNn?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1290,6 +1340,16 @@
       "date": "2026-12-10T09:02:19+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/10/hervantaan-kaukajarvelle-ja-peltolammille-ehdotettiin-lisaa"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BOVVfNWpQWHVYSFBhNWF0WWdsZHdqaV8zejBHSnlCREZvdFdRNkNRSVJJYndNb1gyQ3ZXOHJGWkotNnNIYm4xVFhqcC1NQTBaSWkxUEJNVEVUcGRRX0hoZnZvcmYzaGxnMDlSSmU3eG1rQWVvaWxYWg?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Jättitutkimus paljasti: Syöpäriski voi pienentyä jopa yli 90 prosenttia - Iltalehti",
+      "desc": "Jättitutkimus paljasti: Syöpäriski voi pienentyä jopa yli 90 prosenttia &nbsp;&nbsp; Iltalehti",
+      "date": "2026-12-10T06:54:28+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BOVVfNWpQWHVYSFBhNWF0WWdsZHdqaV8zejBHSnlCREZvdFdRNkNRSVJJYndNb1gyQ3ZXOHJGWkotNnNIYm4xVFhqcC1NQTBaSWkxUEJNVEVUcGRRX0hoZnZvcmYzaGxnMDlSSmU3eG1rQWVvaWxYWg?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBreVBmd2plTkRqcmVCOFRWLThneW0yT1BoYm44cndVQm5Xc1lqSnhkZGU2X2hHX0hWREd0bm9BU3hWN3MzbG5KZnRuQUt2OGNfT2RDNUlFN25vdFE?oc=5",
@@ -1912,16 +1972,6 @@
       "url": "https://yle.fi/a/74-20261041?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFRTbDBHaTZ0eE9JUUN4MFkyOVhYdFpXTUt4ck9QOXVWYUJYTDd0QzRKbC1MU3R1aXRGcl9aSU92VG9JUmNyZlcxdWxRSHZ6R2FYY2hBNE0yYUhOMEFfaTBpd1FVSHdfeEZ2NUpuUmxhR0NPTkJ6Zy1QY19WdEJLZXotTFRyUnRGUVZlS29n?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "AI might be skewing intelligence analysts’ thinking - The Conversation",
-      "desc": "AI might be skewing intelligence analysts’ thinking &nbsp;&nbsp; The Conversation",
-      "date": "2026-12-08T13:14:03+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFRTbDBHaTZ0eE9JUUN4MFkyOVhYdFpXTUt4ck9QOXVWYUJYTDd0QzRKbC1MU3R1aXRGcl9aSU92VG9JUmNyZlcxdWxRSHZ6R2FYY2hBNE0yYUhOMEFfaTBpd1FVSHdfeEZ2NUpuUmxhR0NPTkJ6Zy1QY19WdEJLZXotTFRyUnRGUVZlS29n?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/08/louhintatoita-rautatieasemalla",
       "cat": "Päätöksenteko",
       "icon": "🏛️",
@@ -1950,16 +2000,6 @@
       "date": "2026-12-08T10:29:17+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20261154?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20259981?origin=rss",
-      "cat": "Tampere",
-      "icon": "🏙️",
-      "title": "Ensimmäinen virallinen UMK Preparty järjestetään helmikuussa Tampereella – liput saataville torstaina 10. joulukuuta",
-      "desc": "Goldielocks, Antti Paalanen ja Sara Siipola ovat mukana UMK27-viikonlopun Preparty-tapahtumassa Tampereen Tullikamarilla perjantaina 19. helmikuuta 2027.",
-      "date": "2026-12-08T10:02:45+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20259981?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5",
@@ -2060,16 +2100,6 @@
       "date": "2026-12-08T04:32:38+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SRmJob0FVeHIwRjFwU2hoMEtJcVRTZV9ZeVVQbXMwVWRjeTRHblRiNzZQZGpwMjFld0N1dXF3eF9Rc3U5c1Vxb1VtRHFCc0tFNzI1TThKZEt1RjRVcFVDRUFsR0IwUHlUbE5JX1JuWHo4WGM2ekdKWk44SU82UQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14eVd4M0FKVm92U0hLTzRqQnUwWkd1SEpfWGpBV1BuYTltVHc3ZUQwU0tMdXFub2hQeHhOR2prUHpGdzR5UER2THJ4S0RaeVU?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Mikko yritti varastaa kaupasta kaljaa – tekoäly nappasi heti - Ilta-Sanomat",
-      "desc": "Mikko yritti varastaa kaupasta kaljaa – tekoäly nappasi heti &nbsp;&nbsp; Ilta-Sanomat",
-      "date": "2026-12-08T04:30:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14eVd4M0FKVm92U0hLTzRqQnUwWkd1SEpfWGpBV1BuYTltVHc3ZUQwU0tMdXFub2hQeHhOR2prUHpGdzR5UER2THJ4S0RaeVU?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeFBDRUhoRnZEbmZwMjdsZUo4UTZ5dG9lcWlXc1NSQUo5NXVaMTR3SlJZLV9WTm5FVHRLV0M0WlFHZnRsN1VPZFpWVGlCa01vN2pKRGlibDd3Z3ZzbUpMRV93?oc=5",
@@ -2422,16 +2452,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/taiteilijakummihaku-asumispalveluyksikoihin-vuosille-2027-2028-on"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnZZaWRFdUtSV0Etb0F2em94OWtnVEJVN21sQzdjX0JxcUZRYjJVSWZ2VU15dTJCbEdlM2xkV3E3SDVTMFVPT1dUUUJqdmZIU0V0d1pqODE0R0NXX2d6eEs1dVc1Zk16VTh4V2k3LVNQcEhYdGhpUVBDdmxlenBFRTgyWEJoclRYQkZ0c3ZoWUhBejJMazhQMnZaRFh5blFJd0hiYkFwb3NqbVV1c1Jrb1RZYUp4eXY5?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization | Artificial Intelligence - Amazon Web Services (AWS)",
-      "desc": "Monitor AWS Quick and Kiro usage and adoption across your organization | Artificial Intelligence &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "date": "2026-12-04T15:47:36+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnZZaWRFdUtSV0Etb0F2em94OWtnVEJVN21sQzdjX0JxcUZRYjJVSWZ2VU15dTJCbEdlM2xkV3E3SDVTMFVPT1dUUUJqdmZIU0V0d1pqODE0R0NXX2d6eEs1dVc1Zk16VTh4V2k3LVNQcEhYdGhpUVBDdmxlenBFRTgyWEJoclRYQkZ0c3ZoWUhBejJMazhQMnZaRFh5blFJd0hiYkFwb3NqbVV1c1Jrb1RZYUp4eXY5?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmxKRWpTNC1BTnFaQU81c0lSQ19QOFVJSjZyZ1VnckZtVjJEWEs1eTNlY2RrUEttNUhxVE45NlRmZEN0WTQtSGRTQ05oWUNwLTZ5X3lFck02ZGFybmdQVlM4MU5vbUROMmVBclFBcEtWNThEZlBNa2piY2hLdUVXdjNwZHd5aUU0ZGlHaXJCRkkzT2tDWkMwSkN4MWh4eHNqZ3pOMFFILUdLSGVCYlE?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
@@ -2480,26 +2500,6 @@
       "date": "2026-12-04T12:02:15+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/04/ilmoittautuminen-tyovaenopiston-kevatkauden-kursseille-on-alkanut"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94RGQ2Yzg2dDlVU3dHS1QxZDgzelJVX1lpTWFJb0lqeTR3NEs2QktRSnZqaWwxbEZiMlR1aUw3V1o?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Turussa pääsee luistelemaan vain yhdellä kentällä - ts.fi",
-      "desc": "Turussa pääsee luistelemaan vain yhdellä kentällä &nbsp;&nbsp; ts.fi",
-      "date": "2026-12-04T02:13:55+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94RGQ2Yzg2dDlVU3dHS1QxZDgzelJVX1lpTWFJb0lqeTR3NEs2QktRSnZqaWwxbEZiMlR1aUw3V1o?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWVJVDF6NWdSV2REMVhmRWxRbjV2OU1MbzdzSTl5NkwwbDMtbTVzdkRFbUxTQ291bHNyX0FiRE80eHg4R0N1Yk9iSVVkRkNuT2l1RFNzem9XZ29pV3J0Q0dSTWVVSmZ6VVNzRmswUEFNTy1VRHdYempEc20zNnVpdFlJaV8tLXdJellFdEc4OHNzbE1PNEtnTWptSlB3U0M4UlhINFRNQUMyZw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Systematic Review Finds Few Metabolic Syndrome Programs Target Sedentary Behavior - Bioengineer.org",
-      "desc": "Systematic Review Finds Few Metabolic Syndrome Programs Target Sedentary Behavior &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-12-03T21:12:17+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMWVJVDF6NWdSV2REMVhmRWxRbjV2OU1MbzdzSTl5NkwwbDMtbTVzdkRFbUxTQ291bHNyX0FiRE80eHg4R0N1Yk9iSVVkRkNuT2l1RFNzem9XZ29pV3J0Q0dSTWVVSmZ6VVNzRmswUEFNTy1VRHdYempEc20zNnVpdFlJaV8tLXdJellFdEc4OHNzbE1PNEtnTWptSlB3U0M4UlhINFRNQUMyZw?oc=5"
     }
   ],
   "sources": [
@@ -2591,7 +2591,7 @@
       "name": "Google Uutiset",
       "category": "Tutkimus",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "reason": ""
     },
     {
