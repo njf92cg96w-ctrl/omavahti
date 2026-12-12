@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-12T10:56:56.119787+00:00",
+  "updated": "2026-12-12T13:00:14.232652+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20260951?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Silmälasikarhu Tahvo sai Ähtäriin kauan odottamansa kaverin – näin pojat tutustuivat painimalla",
+      "desc": "Karhut ovat luonnossa yksineläjiä, mutta tarhaolosuhteissa kaverin saaminen voi aktivoida eläimen toimintaa.",
+      "date": "2026-12-12T14:31:36+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20260951?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262064?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Iskelmälaulaja Eila Pienimäki on kuollut",
+      "desc": "Eila Pienimäki kuoli Ikaalisissa 87-vuotiaana. Hän tuli tunnetuksi vuonna 1958 voitetun iskelmälaulukilpailun jälkeen.",
+      "date": "2026-12-12T13:16:53+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262064?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262067?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "McLarenin valitus hylättiin – tallilta meni 10 miljoonaa sivu suun",
+      "desc": "Red Bull säilytti valmistajien MM-sarjan kolmossijansa ennen McLarenia.",
+      "date": "2026-12-12T13:09:43+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262067?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262062?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Lauri Vuorinen ymmällään romahduksestaan – pitää nyt Rukan avautumista ”turhana kohuna”",
+      "desc": "Lauri Vuorinen jättää Davosin maailmancupin kesken, koska hän kokee olevansa kaukana omasta tasostaan. Vuorisen mukaan alkutalvi sujui vielä hyvin.",
+      "date": "2026-12-12T13:05:21+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262062?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUVhyRjdiWkQwZ0stMGt4anQ0REdEbE1aUWVQRVlXVWUySC1Ta0trYkZZRkdBT0pESHlCSGdMQnA5dmUyb2xtLV92SzF6Z3BGYUExUFh0YUFnTUhiSFFKVjJSb3Fqbk5fTmtKRnZJeHZDSW1xdFl0M3QzWlFEcXJvRk5uazQzNTNDUUdPekFsTkFpc002R0JBU3dlMzlFYU82UnVGMEJXc2hheUg3czREb1kwbWV2ZEJSMldzY1AtUW5TQUtUWG5PU0ZnYlNmcWdwU0N5VFV0NW85bE5yYzB4dUxqZG0zVmt1VktjNlhXb2RLWWdTWWYtZDJYUldQVzg?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Anthropicin tutkijat: nykytahdilla tekoäly ohittaa älykkäimmätkin ihmiset useimmissa kognitiivisissa tehtävissä vuoden 2028 loppuun mennessä - Mobiili.fi",
+      "desc": "Anthropicin tutkijat: nykytahdilla tekoäly ohittaa älykkäimmätkin ihmiset useimmissa kognitiivisissa tehtävissä vuoden 2028 loppuun mennessä &nbsp;&nbsp; Mobiili.fi",
+      "date": "2026-12-12T12:47:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUVhyRjdiWkQwZ0stMGt4anQ0REdEbE1aUWVQRVlXVWUySC1Ta0trYkZZRkdBT0pESHlCSGdMQnA5dmUyb2xtLV92SzF6Z3BGYUExUFh0YUFnTUhiSFFKVjJSb3Fqbk5fTmtKRnZJeHZDSW1xdFl0M3QzWlFEcXJvRk5uazQzNTNDUUdPekFsTkFpc002R0JBU3dlMzlFYU82UnVGMEJXc2hheUg3czREb1kwbWV2ZEJSMldzY1AtUW5TQUtUWG5PU0ZnYlNmcWdwU0N5VFV0NW85bE5yYzB4dUxqZG0zVmt1VktjNlhXb2RLWWdTWWYtZDJYUldQVzg?oc=5"
+    },
     {
       "id": "https://yle.fi/a/74-20261638?origin=rss",
       "cat": "Suomi ja maailma",
@@ -22,14 +72,24 @@
       "url": "https://yle.fi/a/74-20261651?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20261931?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Neljä datakeskushanketta neljässä kuukaudessa: 3 000 asukkaan Vetelistä on tullut alalla kuuma kohde",
-      "desc": "Samalle alueelle on suunnitteilla jo neljä eri datakeskusta. Kunnanjohtajan mukaan veteliläisissä ei ole noussut kapinahenkeä datakeskuksia vastaan.",
-      "date": "2026-12-12T12:04:06+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261931?origin=rss"
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWxZcWE2N05JOHM3bzc2T2Uzc08wd1NmWVAtbUlLZUhyU1dsUkg4bFNYbUtINndsbDM0SUtZbEVFLWxpMjdvTlgwUGJkblJnb2hsUnpscTJLZUY2WC1rTUhWcDRqdTdZc19WUExGSTUtenRWXzc5VlBZOFB3aW5HOTgyQXpkQm1V?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Härmänkylän nuorisoseuralla järjestetään tanssileiripäivä lapsille ja nuorille - Komiat",
+      "desc": "Härmänkylän nuorisoseuralla järjestetään tanssileiripäivä lapsille ja nuorille &nbsp;&nbsp; Komiat",
+      "date": "2026-12-12T12:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWxZcWE2N05JOHM3bzc2T2Uzc08wd1NmWVAtbUlLZUhyU1dsUkg4bFNYbUtINndsbDM0SUtZbEVFLWxpMjdvTlgwUGJkblJnb2hsUnpscTJLZUY2WC1rTUhWcDRqdTdZc19WUExGSTUtenRWXzc5VlBZOFB3aW5HOTgyQXpkQm1V?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPX1B3WWF2MkdQSlZWODA4WGRaaFpSb0IwUkxZWkhCNDJSSEFfRzVpWGhPaEZfaENXZVowR19SbzFCYzdyMlBYZjI1LUlDUC1fMThTVkVIM1BOTkZyQWNFbFZWcjcwNGY1S1F2NXpEUEJaTWd1R2pCTWFzWTZvX19pMm5acXlvaUdvQUJ2SDgtRjhwUTVuVTRjNzQxYU5HaFFnV0lORWlOdmQ3WFlWY2g1VUlWemhydkg4QUdRMHBfOEEyWG9tbWNQMkpLM0g1RXpVWTBqVHVVQmhHLWVfRFFRc1R4dE1IM3BsclJqOHhYS0NydXRMajAyaHpVZ2xTbktEbTVzWHpncnZlZlk?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Presentation to Laramie City Council highlights demand for recreation expansion - WyomingNews.com",
+      "desc": "Presentation to Laramie City Council highlights demand for recreation expansion &nbsp;&nbsp; WyomingNews.com",
+      "date": "2026-12-12T12:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPX1B3WWF2MkdQSlZWODA4WGRaaFpSb0IwUkxZWkhCNDJSSEFfRzVpWGhPaEZfaENXZVowR19SbzFCYzdyMlBYZjI1LUlDUC1fMThTVkVIM1BOTkZyQWNFbFZWcjcwNGY1S1F2NXpEUEJaTWd1R2pCTWFzWTZvX19pMm5acXlvaUdvQUJ2SDgtRjhwUTVuVTRjNzQxYU5HaFFnV0lORWlOdmQ3WFlWY2g1VUlWemhydkg4QUdRMHBfOEEyWG9tbWNQMkpLM0g1RXpVWTBqVHVVQmhHLWVfRFFRc1R4dE1IM3BsclJqOHhYS0NydXRMajAyaHpVZ2xTbktEbTVzWHpncnZlZlk?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20262060?origin=rss",
@@ -95,7 +155,7 @@
       "id": "https://yle.fi/a/74-20262050?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Ilkka Herolalta kelpo hyppy, Vilma Nissinen ja Lauri Vuorinen sivuun sprinteistä – Yle seuraa talvipäivää",
+      "title": "Ilkka Herola jahtaa kärkeä kiinni hiihto-osuudella, Ari Luusua avasi kauden suunnitelmiaan– Yle seuraa talvipäivää",
       "desc": "Yle Urheilu seuraa tässä artikkelissa lauantain talviurheilupäivää.",
       "date": "2026-12-12T09:26:17+02:00",
       "source": "Yle",
@@ -145,7 +205,7 @@
       "id": "https://yle.fi/a/74-20262047?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Valtava räjähdys serbialaisessa räjähdetehtaassa – useita kuolonuhreja, 700 loukkaantunutta",
+      "title": "Valtava räjähdys serbialaisessa räjähdetehtaassa – useita kuolonuhreja, 1 300 loukkaantunutta",
       "desc": "Tehtaan lähellä asuvat ihmiset on määrätty evakuoitavaksi.",
       "date": "2026-12-12T07:47:05+02:00",
       "source": "Yle",
@@ -280,26 +340,6 @@
       "date": "2026-12-12T02:27:17+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262037?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1QtTk5kakRrYWpUTjI3TkNTd1RZemtJbWRxb2xMLVJmVndWNERHVHNvZjJ5cEFOLXI2azNzdG84eTBjY3R2ejNyRFBBNmNkdlQ4ZjdLOW1ZbGRRQU1oSlFPNUJ1S3FUZnUxaU9QS0ZiNld4S3hzenpiUlBCSUNQVjgxUmh3WjVMQlVrTkZFa1o2SWhnQTA2RUN0RlAydHh6QlJfczRodWljY1VXbVpNeEVXODhYMDNEQUllMEhGS3ZRem4zYWlteUFtR29rb0p3VDQxY0dRVEdBbGt4bFRDdTdBSjVsZEJEb2I4bFI0TUNVY2FJLUxF?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Akku vs. diesel maanalaisessa liikenteessä, tekoäly ja paljon muuta | Studio Sandvik - Sandvik Group",
-      "desc": "Akku vs. diesel maanalaisessa liikenteessä, tekoäly ja paljon muuta | Studio Sandvik &nbsp;&nbsp; Sandvik Group",
-      "date": "2026-12-12T02:16:50+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1QtTk5kakRrYWpUTjI3TkNTd1RZemtJbWRxb2xMLVJmVndWNERHVHNvZjJ5cEFOLXI2azNzdG84eTBjY3R2ejNyRFBBNmNkdlQ4ZjdLOW1ZbGRRQU1oSlFPNUJ1S3FUZnUxaU9QS0ZiNld4S3hzenpiUlBCSUNQVjgxUmh3WjVMQlVrTkZFa1o2SWhnQTA2RUN0RlAydHh6QlJfczRodWljY1VXbVpNeEVXODhYMDNEQUllMEhGS3ZRem4zYWlteUFtR29rb0p3VDQxY0dRVEdBbGt4bFRDdTdBSjVsZEJEb2I4bFI0TUNVY2FJLUxF?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGt5VUZ6ZW5iLWQ5WHMzeXVsWlI5eXBzNUxOMnE2ZWFiT3hCdGJzRHFwR3B1Qm5icGRrZWcxTm1Qbng0b2RORjhkMlZmbWRCNUxkdlNEb0pJWF81X1czVTZUSTY1UEsyRVZVV19aLWRwenJMMDc3Z1JHUGo0R0h2amtTeElkNHpGckRMZmVXbmdic3NLeVo5Tw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Review Finds Possible Fitness Gains From Brief Exercise, With Caveats - Bioengineer.org",
-      "desc": "Review Finds Possible Fitness Gains From Brief Exercise, With Caveats &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-12-12T00:33:41+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGt5VUZ6ZW5iLWQ5WHMzeXVsWlI5eXBzNUxOMnE2ZWFiT3hCdGJzRHFwR3B1Qm5icGRrZWcxTm1Qbng0b2RORjhkMlZmbWRCNUxkdlNEb0pJWF81X1czVTZUSTY1UEsyRVZVV19aLWRwenJMMDc3Z1JHUGo0R0h2amtTeElkNHpGckRMZmVXbmdic3NLeVo5Tw?oc=5"
     },
     {
       "id": "https://arxiv.org/abs/2612.15599",
@@ -722,6 +762,16 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXdGdGFGdHRLd3JLWGFGYm1DNHNMT2JZMi1VVkRnbXdQNXJydUpSSlc0NEdnRWlNUnpDeXlvSEdkekZFY0s2bGR2NDlrN1MzUHU1SkJBS1JVTmx0Y3VzamhRQTh6alJ6REE5eFc4M0wxOTNjWGU0N0lJVDlFNUx4TVk4blg0TGNCRng5RVkwbTZwSy0zUjRPa2p2R1JTdw?oc=5"
     },
     {
+      "id": "https://yle.fi/a/74-20262015?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Rovaniemeläisessä iglukylässä meni pieleen kaikki – nyt puhuu yrityksen johto",
+      "desc": "Yrittäjä syyttää, että rakennuslupia hoitaneet tahot ovat johtaneet heitä harhaan.",
+      "date": "2026-12-11T20:59:29+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262015?origin=rss"
+    },
+    {
       "id": "https://yle.fi/a/74-20262030?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -785,7 +835,7 @@
       "id": "https://yle.fi/a/74-20261789?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Yle tapasi Tommy Karfin vankilassa – raivostui, kun kuuli lasten lähdöstä Suomeen",
+      "title": "Tommy Karf kertoo Ylelle, minkälaista perheen arki oli pakomatkalla",
       "desc": "Tommy Karf kritisoi Suomen viranomaisten lisäksi myös Norjaa, joka päästi hänen lapsensa pois maasta. Norjalaiset joutuvat vielä vastuuseen, hän sanoo Ylelle.",
       "date": "2026-12-11T18:36:18+02:00",
       "source": "Yle",
@@ -912,16 +962,6 @@
       "url": "https://yle.fi/a/74-20261987?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20261792?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "KalPalla on ollut vaikea alkukausi, mutta kannattajien usko ei lopu: ”Olemme tottuneet viime vuosina aika hyvään”",
-      "desc": "Toissa kauden suomenmestarin kotiotteluissa on riittänyt hyvin yleisöä, vaikka kauden alkupuolisko on ollut joukkueelle vaikea.",
-      "date": "2026-12-11T15:21:58+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20261792?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20261884?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -970,16 +1010,6 @@
       "date": "2026-12-11T13:59:14+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkVDFSRTJEYWFoUHlwM3M5aVNFSWtmcFdVbnZTd3FYaVc2d242RmxJajhmMzVRNmdyZ2RtUlp1QXJIQQ?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20258159?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Sofia Mattilan suvussa mäkihyppy kulkee veressä, mutta oma motivaatio oli välillä koetuksella",
-      "desc": "Sofia Mattila kuuluu Suomen mäkihyppylupauksiin, joka jo viime kaudella väläytteli muun muassa nuorten MM-mitalillaan.",
-      "date": "2026-12-11T13:55:38+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20258159?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHBQclpTT2VIaUptUnhtN1F5dVNmOF9FemVWX1dfYm9FSENGb1hhN3d3TFJtaG5TQjVCMmpnS2wtRUhkblQzZGVycGtWa1VRQWtHS0V5VjRDV0FPdkJaSG10RE1EMEhoZUhaeXRncUpVRFg3S0MzNXZDajE2Z0djSEpPLTZHZFhWeF9YQXpPQXVhWUZXSUZfcmtVOFU5OTQwbkE?oc=5",
@@ -1042,6 +1072,16 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeTJqdHBRVUF2N0Jid3ZHa2tDMzNsZGZOMElUbjBsMjVKUlI0aHRuMVdXN3FwNzNsM0VnQUNJTmlpQWpFN3NVVVNaNlpCcUczMjl6b2F2am1heGFmZGMtTi1IQmRfblJoSTVucktJbWFOOVlVS0ViSklhR0Vjd0pXdFF1NTdLQXJYTTY5TTFjMGxmdUpPbi1SVk9yNVAyVklwU2xzc2N3cUtZaXlTSkg5VUdJWUtrclBGd29KUWhBeUJxamVBSjc5Nm1KcC1VNG0z?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsLUVSUVlOUGpEbUtJVU8yWWIyUkVzX2tOQVRSa1piTGZxZGRsdlhxOVo2ZlVUOVc3b3NEVDV2Mms5QUFHZDZ0ZUxXelhlQUxUZ2p3UHUwTHZjanRzUzlMVklEVVNHa2xZd3gzcmNhWkt6T25W?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Anthropic nosti riskiluokitusta kylmäävästä uhasta - Tivi",
+      "desc": "Anthropic nosti riskiluokitusta kylmäävästä uhasta &nbsp;&nbsp; Tivi",
+      "date": "2026-12-11T09:07:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsLUVSUVlOUGpEbUtJVU8yWWIyUkVzX2tOQVRSa1piTGZxZGRsdlhxOVo2ZlVUOVc3b3NEVDV2Mms5QUFHZDZ0ZUxXelhlQUxUZ2p3UHUwTHZjanRzUzlMVklEVVNHa2xZd3gzcmNhWkt6T25W?oc=5"
+    },
+    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/11/joulupostia-ikaihmisille-kampanja-kerasi-yli-5500-joulukorttia",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -1060,26 +1100,6 @@
       "date": "2026-12-11T08:30:05+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hT1M0YUlQUk9sc1pFR2hCR2s4TzAwWDc2Qnd4bm1ZUFRwY1RReXFVR2FWbzJsUkNKSDNwZ2FMbnRWT2hHcDBHTGgzQVQ2akU3QkNkYlVEeWQ2VDZlZG4w?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUNkYndPS1JsQi1CREZqNzA0c0VQM01NeXJTTi13UXdXMzBFN3V5Y2VzN3JlRmVSY1ZPVjJ5VDUyeFlaRzBLX0E5b21ZbE9jdV9MdFhldmxfOWFPTVZINFRsQTMwNFpwcm50Mi1LOEtTUGhwRUFYS2ZpbmpYYkpvVmFqa1FOMHNQSGlXenJvUHpxNnBvcVBOZDZOLWpwWjQtMDFlRkpHT29tbk11Qm9GSEY2aGVJcl9IOVdBLXR0TGI3dWZDRmRnSEJNcw?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Ilmoittautuminen liikuntapalveluiden kevään 2027 ohjattuun toimintaan alkaa maanantaina 14.12.2026 klo 9.00 - Kirkkonummi",
-      "desc": "Ilmoittautuminen liikuntapalveluiden kevään 2027 ohjattuun toimintaan alkaa maanantaina 14.12.2026 klo 9.00 &nbsp;&nbsp; Kirkkonummi",
-      "date": "2026-12-11T06:49:16+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUNkYndPS1JsQi1CREZqNzA0c0VQM01NeXJTTi13UXdXMzBFN3V5Y2VzN3JlRmVSY1ZPVjJ5VDUyeFlaRzBLX0E5b21ZbE9jdV9MdFhldmxfOWFPTVZINFRsQTMwNFpwcm50Mi1LOEtTUGhwRUFYS2ZpbmpYYkpvVmFqa1FOMHNQSGlXenJvUHpxNnBvcVBOZDZOLWpwWjQtMDFlRkpHT29tbk11Qm9GSEY2aGVJcl9IOVdBLXR0TGI3dWZDRmRnSEJNcw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Tc0JxYWVaWVdvNGtraDhPZlFBVUQyQWtkXzlaMllfSEVPel9DaU9Ua2pkcXRBSGplb1dlajR5VjFjMFUydHU5b1BfV2NiSzlzV0MybGw3UVEwdFBMMHdHUEkxVVJtZW5iZk1lV0Z1NUZOOHhG?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Suomalaisjohdolla sokea piste tekoälyssä – Verrokkimaat kaukana edellä - Tivi",
-      "desc": "Suomalaisjohdolla sokea piste tekoälyssä – Verrokkimaat kaukana edellä &nbsp;&nbsp; Tivi",
-      "date": "2026-12-11T06:01:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Tc0JxYWVaWVdvNGtraDhPZlFBVUQyQWtkXzlaMllfSEVPel9DaU9Ua2pkcXRBSGplb1dlajR5VjFjMFUydHU5b1BfV2NiSzlzV0MybGw3UVEwdFBMMHdHUEkxVVJtZW5iZk1lV0Z1NUZOOHhG?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pc3dROHc5MGlIc21kRWs4WlpWcVJ4aDU5SlUtcUk4Mkh4YS1fSDJJR1Z4QUhnWE5NRXdEb3RJdlVMZ2tPczhXcGJvU1FyUVJBaWVDd2hwZTRoUkhk?oc=5",
@@ -1105,7 +1125,7 @@
       "id": "https://yle.fi/a/74-20261834?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Bussi suistui tieltä Vantaalla – Etelä-Suomeen tulee lisää lunta",
+      "title": "Bussi suistui tieltä Vantaalla – huono ajokeli paikoin Etelä- ja Keski-Suomessa",
       "desc": "Ajokeli on paikoin huono lumisateen, pöllyävän lumen ja liukkauden vuoksi. Seuraamme tilannetta tässä päivittyvässä artikkelissa.",
       "date": "2026-12-11T04:07:22+02:00",
       "source": "Yle",
@@ -1260,16 +1280,6 @@
       "date": "2026-12-10T17:09:29+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbm1Ha0FsNzRraHFfV0lWcGRQdndFQkRYOWxkbWxQT29MNTdULWpueUdnaVdxMjMtS2ZXRkJlU3RPS09HS2g4dEVnVGlURTc1a1ptQnFtZ3pMbEZ3d0RsTm5nZWJUUjJ4UTBxWWdIY3Ryc1gxeS1BVVVRM2tpel9GRWtmcFZxNEQwelctOFdQMzlQZGRZTDNTTjd0MlhFZElOdjFhWlgySWhZeWk5eGpCM254aw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHpTR2dzZklYMGhwRVdKZmhmNG5rVWpUWExSRUFGVjJjYXc1cUlGT21STFRGYVBxSmdRckNaZ013azJFUUlBTUpkb2V3emJpMWU5clpDSm1fcTN0R2xOT0VRaUcwUDA0TlgwUVZPWl9xRmtaZENxcld5bzJXLVF0NDFCejIxOUlWWm8tN05vT1o2U1RSd0pUTmJPcnZ1dE1MM2JubWxnYw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "The 10 Best Exercises for Diabetes - GoodRx",
-      "desc": "The 10 Best Exercises for Diabetes &nbsp;&nbsp; GoodRx",
-      "date": "2026-12-10T17:02:17+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHpTR2dzZklYMGhwRVdKZmhmNG5rVWpUWExSRUFGVjJjYXc1cUlGT21STFRGYVBxSmdRckNaZ013azJFUUlBTUpkb2V3emJpMWU5clpDSm1fcTN0R2xOT0VRaUcwUDA0TlgwUVZPWl9xRmtaZENxcld5bzJXLVF0NDFCejIxOUlWWm8tN05vT1o2U1RSd0pUTmJPcnZ1dE1MM2JubWxnYw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZnZwaFRnTnhucGhES183b3Y5UWN5TVBYaGJvWExBNU5iWmE0VU13bzhONFVIV3RtR3F3cjFpMjNHOFhJck8yRG1LRl9DblNmaThpTXVSc0lKanQ1RmFCVVREV1k4QTRRWmN3bDQ3ZG9KMmdOMFhPUnJwUzNZdnFweDNTQQ?oc=5",
@@ -1482,14 +1492,14 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbDNoWkV5VXFWN2pRQzFpcVhyek51ZENpcHVmWF8zb0Y1U3VwdkNqSjdJSVFDVlF1U0xnQWQ1a295aElpNlRHSUdzWTZYOVNGemlLdUJ6LXFlNlg4WXptN3k2Y281UW5WRjlUSDdBclpmeUplekNrNG9TcmxJVzFYdXNGT2trZw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ea2diU1hZaVN3alNBNVhrdjhOM01abVVuLUk0RWFVbGktblhDQXNjQWFlWm13RFlNSG5wZnZNUW5UblJqRzE0anBvRV9XZEkwQ1BEYjJxbDBrUlFaUXhsRlhCZw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNnA0NnNfV0E0NGlsV0VINUN6bExqSS1meXVMU3pNbmViLU02aWtVQ2FELVN2U2RIVHFIQi1JVWtjaEtkVDdhdzFzXzAxYjljMlZvcVQyeEpCQ2M3S1p3?oc=5",
       "cat": "Liikunta-ala",
       "icon": "🏟️",
       "title": "City Manager and Zipp Family Sports Park Win AACOG Awards - City of New Braunfels (TX) (.gov)",
       "desc": "City Manager and Zipp Family Sports Park Win AACOG Awards &nbsp;&nbsp; City of New Braunfels (TX) (.gov)",
       "date": "2026-12-09T22:28:27+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ea2diU1hZaVN3alNBNVhrdjhOM01abVVuLUk0RWFVbGktblhDQXNjQWFlWm13RFlNSG5wZnZNUW5UblJqRzE0anBvRV9XZEkwQ1BEYjJxbDBrUlFaUXhsRlhCZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNnA0NnNfV0E0NGlsV0VINUN6bExqSS1meXVMU3pNbmViLU02aWtVQ2FELVN2U2RIVHFIQi1JVWtjaEtkVDdhdzFzXzAxYjljMlZvcVQyeEpCQ2M3S1p3?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0ltU0tqMHBqUGs4VU1LVHllVGJrdm4yUElYZ3FubV9WMnpteG95VUpFWjEyQVZGUGZGYVZoRmVmcHJfeXo4X1h4SU5tNjA4a2I4TFpZNFpwTFVYNjVtd18zLW9TWHF3QlUxeTVuYTdCS3k3V1czSk1IWHh6QmdHRXZDY2hNN09aSEtKZmZpd0pzRGdHVnl2enloSkNkb282SENUcGhOc2ttdw?oc=5",
@@ -1642,6 +1652,16 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM2d1MEtlRHVhY0tjVkowN2MzRG5DWkM2WUtpU1AwVnR0UGN1RVdxQXV6MDQ0aS1Ga1RTNnRSc1JoZi1EVkpQcVZsOTNWNnRVcUppekJQUUVGVDAyUWlMbnBIV2VFVTZ5M3dDS185c0E0ZkxGTmZGcklzVmpfcEtvRWFmTUkxcGg0cUxvRUI3WlBZSGhKVnc?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0UxOWlQamNOdTZCTDJYdk9DeTdKV3V1cjVUWlpVNkhFSHB2X0twM3gtWFNKa3FlZ0JSWlhYU3ZPNXpQNzlJUExqdWVHbFJlM1MxdXBXS0theVZ0bThZQWxiOFlxUnR5YjhsREJwRktfZTRNMlRYZFRSN1B1ZmJmZTcyQmRWYjd6RjF0dFNKcy02c2k3NE9TYU82aDdlRHZoN3A5SWFsSGdUNUJMbUk0ZllVNzVJcGQ0elltZXMxaWNoTDVvazdVZA?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Söpö Meta-apuri saapui suomalaiskännyköihin – \"Uskon, että ongelmat tulevat eskaloitumaan\" - mtvuutiset.fi",
+      "desc": "Söpö Meta-apuri saapui suomalaiskännyköihin – \"Uskon, että ongelmat tulevat eskaloitumaan\" &nbsp;&nbsp; mtvuutiset.fi",
+      "date": "2026-12-09T15:23:29+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0UxOWlQamNOdTZCTDJYdk9DeTdKV3V1cjVUWlpVNkhFSHB2X0twM3gtWFNKa3FlZ0JSWlhYU3ZPNXpQNzlJUExqdWVHbFJlM1MxdXBXS0theVZ0bThZQWxiOFlxUnR5YjhsREJwRktfZTRNMlRYZFRSN1B1ZmJmZTcyQmRWYjd6RjF0dFNKcy02c2k3NE9TYU82aDdlRHZoN3A5SWFsSGdUNUJMbUk0ZllVNzVJcGQ0elltZXMxaWNoTDVvazdVZA?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20261342?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -1772,16 +1792,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/09/teiskontielle-suunnitellaan-uutta-alikulkua-kaupin-kampuksen"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DdVZUV3B4SnRfNUFjb0ZUUTZaNVdHVjNmSzB4RkJVY2I3VV9HRjItTmtuMFJ1MjBmbjc3S0Q2OEQzNUdkaXBVWi1lVThQM0xZRVBXS1pNY1gxZzBPY0dDYUtHckt4QVJOVzk4QmlabjFINzFqUjNMRQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "The AI Interview: Matt Weaver, OpenAI - AI Magazine",
-      "desc": "The AI Interview: Matt Weaver, OpenAI &nbsp;&nbsp; AI Magazine",
-      "date": "2026-12-09T08:30:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DdVZUV3B4SnRfNUFjb0ZUUTZaNVdHVjNmSzB4RkJVY2I3VV9HRjItTmtuMFJ1MjBmbjc3S0Q2OEQzNUdkaXBVWi1lVThQM0xZRVBXS1pNY1gxZzBPY0dDYUtHckt4QVJOVzk4QmlabjFINzFqUjNMRQ?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/09/tampereella-vahvistetaan-liito-oravien-elinymparistoja-yhdessa",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -1815,8 +1825,8 @@
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDBucE9UeFE1YmlYSFNieFJ4M3d3NllId2dXWHFDeDJzSGlVSlJlcEZXb3k1RkN1TU5kaG5DSkR5aldqcVNUVlUwdDlLUVBVYXdRQXRPRTdsd0wtdzNkSmVfVHQ2djROTEVuenpyQXEtcjZEZ3hOSlJRRUxrenBaM1BoRlBFVFYxM1d1am1GWjkwN3FJVG5fb0lJVC0xak1H?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "The ultimate Nano Banana 3 prompting guide - Google Cloud",
-      "desc": "The ultimate Nano Banana 3 prompting guide &nbsp;&nbsp; Google Cloud",
+      "title": "The ultimate Nano Banana prompting guide - Google Cloud",
+      "desc": "The ultimate Nano Banana prompting guide &nbsp;&nbsp; Google Cloud",
       "date": "2026-12-09T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDBucE9UeFE1YmlYSFNieFJ4M3d3NllId2dXWHFDeDJzSGlVSlJlcEZXb3k1RkN1TU5kaG5DSkR5aldqcVNUVlUwdDlLUVBVYXdRQXRPRTdsd0wtdzNkSmVfVHQ2djROTEVuenpyQXEtcjZEZ3hOSlJRRUxrenBaM1BoRlBFVFYxM1d1am1GWjkwN3FJVG5fb0lJVC0xak1H?oc=5"
@@ -1870,16 +1880,6 @@
       "date": "2026-12-09T05:39:26+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WOWxnYTNaYWpydXgwWFlQZ2JNWWFFMnBUVjQxRkFOZm9kQWNHMkVZbmpDbVF2M0dXZjJlUzBEWWNEUQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnZpMHBrRVB4OUdERnp5RWw5QlEyY3hKano3QWZMdFJaUmwzNEJfS2lKRnNiM0hNSDJOUy1NTktrTDdFaDF4ODgxRFdwMWY5N0tmUzNiTFpGMVVFSHRkTVYxQ25jdVNvamI2R0FkcXNSU0tUZEtrZFNEMEN2TmxkOHBnVThsaGpk?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Five Minutes of Breathless Daily Movement May Halve Dementia Risk - 조선일보",
-      "desc": "Five Minutes of Breathless Daily Movement May Halve Dementia Risk &nbsp;&nbsp; 조선일보",
-      "date": "2026-12-09T05:17:02+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMnZpMHBrRVB4OUdERnp5RWw5QlEyY3hKano3QWZMdFJaUmwzNEJfS2lKRnNiM0hNSDJOUy1NTktrTDdFaDF4ODgxRFdwMWY5N0tmUzNiTFpGMVVFSHRkTVYxQ25jdVNvamI2R0FkcXNSU0tUZEtrZFNEMEN2TmxkOHBnVThsaGpk?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wTWdxV1RhQ18yZnFNcl9xNmpKak1RTXdCTlNEenhib1F1bXRvZ2k2SEI5bm9yTFduQ3p0eXpMZ1ZVZw?oc=5",
@@ -2062,6 +2062,16 @@
       "url": "https://yle.fi/a/74-20258729?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeG9BU04xTUU2Z2pLQTk5WDR0RHFOSGhvOEluRVRrdmtWdVJVd2ZHTmE4d1lFX0pnMFdsOGtPVGMxQ2t2SWg0XzJUTXQxbTdQZVlmRjBTZUNNTWtfUjJzMkNCVXBGQmVQTmxkUjQxNWpEbFJJYU1mRnFGUFpGQ09yME1lOXpPQkUzRWlPNW5UdmpzM3h2ckFDYXdnS3YwUVk?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI Agent Group: 4 Backers, Anthropic and Google Out - shattered.io",
+      "desc": "AI Agent Group: 4 Backers, Anthropic and Google Out &nbsp;&nbsp; shattered.io",
+      "date": "2026-12-08T16:39:56+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeG9BU04xTUU2Z2pLQTk5WDR0RHFOSGhvOEluRVRrdmtWdVJVd2ZHTmE4d1lFX0pnMFdsOGtPVGMxQ2t2SWg0XzJUTXQxbTdQZVlmRjBTZUNNTWtfUjJzMkNCVXBGQmVQTmxkUjQxNWpEbFJJYU1mRnFGUFpGQ09yME1lOXpPQkUzRWlPNW5UdmpzM3h2ckFDYXdnS3YwUVk?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2160,16 +2170,6 @@
       "date": "2026-12-08T04:32:38+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SRmJob0FVeHIwRjFwU2hoMEtJcVRTZV9ZeVVQbXMwVWRjeTRHblRiNzZQZGpwMjFld0N1dXF3eF9Rc3U5c1Vxb1VtRHFCc0tFNzI1TThKZEt1RjRVcFVDRUFsR0IwUHlUbE5JX1JuWHo4WGM2ekdKWk44SU82UQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14eVd4M0FKVm92U0hLTzRqQnUwWkd1SEpfWGpBV1BuYTltVHc3ZUQwU0tMdXFub2hQeHhOR2prUHpGdzR5UER2THJ4S0RaeVU?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Mikko yritti varastaa kaupasta kaljaa – tekoäly nappasi heti - Ilta-Sanomat",
-      "desc": "Mikko yritti varastaa kaupasta kaljaa – tekoäly nappasi heti &nbsp;&nbsp; Ilta-Sanomat",
-      "date": "2026-12-08T04:30:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14eVd4M0FKVm92U0hLTzRqQnUwWkd1SEpfWGpBV1BuYTltVHc3ZUQwU0tMdXFub2hQeHhOR2prUHpGdzR5UER2THJ4S0RaeVU?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2thRUt6bGdLX0pFYTFseVFCUFlUZHhNN3o4cGdlTmZlc1BiZnBfSUl2T18xTHJkaUFrQnYwWVVNRXdiUm1OaW9acGJhd3FvZjl0RUljZkFTalktN3dOVV9jcHY1T2l4a2I1bDdJUjRkTXl5clhjeTd2b3lZTEJQa1UzajZrc19IMk0tYlJQUzVfaHloeUNJdlQ1aHR1OTRsZ2QtcktLZ1c1YVRiM25Z?oc=5",
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "reason": ""
     },
     {
