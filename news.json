@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-16T02:37:50.616147+00:00",
+  "updated": "2026-12-16T04:38:53.160683+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20262538?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Videot näyttävät Serbian räjähdyksen tuhovoiman",
+      "desc": "Ylen verifiointitiimi selvitti Serbian räjähdeturman laajuutta. Räjähdysalueen rakennuksista jäi jäljelle vain syviä monttuja.",
+      "date": "2026-12-16T06:33:19+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262538?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262600?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Keskiviikkona saa olla varovainen – ajokeli on huono ja jalkakäytävät liukkaita",
+      "desc": "Joka puolella Suomea vallitsee keskiviikkona huono liikenne- tai jalankulkusää.",
+      "date": "2026-12-16T06:19:39+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262600?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262378?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Tommi Miettinen sai HIFK:n lentoon, mutta lyhyt pesti vaikuttaa valmentamiseen: ”On asioita, miltä pitää ummistaa silmänsä”",
+      "desc": "Päävalmentaja Tommi Miettinen on saanut HIFK:n pelin toimimaan, mutta toistaiseksi vain yhdellä siivellä.",
+      "date": "2026-12-16T06:00:40+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262378?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20259931?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Työttömän mahdollisuudet saada töitä vaihtelevat suuresti – tarkista oman kuntasi tilanne Ylen koneesta",
+      "desc": "Tuore analyysi osoittaa, että työllistymisessä on suuria valtakunnallisia eroja. Katso oman paikkakuntasi tilanne Ylen koneesta.",
+      "date": "2026-12-16T06:00:35+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20259931?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt - Yle",
+      "desc": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt &nbsp;&nbsp; Yle",
+      "date": "2026-12-16T03:59:15+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5"
+    },
     {
       "id": "https://yle.fi/a/74-20262598?origin=rss",
       "cat": "Suomi ja maailma",
@@ -10,16 +60,6 @@
       "date": "2026-12-16T02:40:17+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262598?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt - Yle",
-      "desc": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt &nbsp;&nbsp; Yle",
-      "date": "2026-12-16T02:29:15+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20262595?origin=rss",
@@ -62,6 +102,16 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEdmNkeENNaHF3eDNKLWM4UHBJaDZTZlF2cXpGa0VBN2hKWE11TDc0UmlTU1huR0VKMll0dFVpeXJWanAtaTF4SFJVTVE5TlJGUVo3bWpNd2g3UFl4?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDVQemhydUNJZFZFSzJpNHVuQ2xNSThjT0dtQmRrb0tQRzNoUUU5bUZFVVZQUDZWSlhkWlJhMkc5Qnp4NkYzbFpsWjhWOXd5UExqWUNiY0wyYjVHY0RwZk04cWxfVklZU2J3aVoydS1hbDBBdGFCNURFeXRtWFFLQm9XdTZyNEw3clZ2T3REWlFYc1NoY2FSZEEzZTFMSlV6ZUpzR3J2eWlYQ1ll?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "What Student-Teachers Are Learning About Using AI in the Classroom - Education Week",
+      "desc": "What Student-Teachers Are Learning About Using AI in the Classroom &nbsp;&nbsp; Education Week",
+      "date": "2026-12-15T22:29:25+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDVQemhydUNJZFZFSzJpNHVuQ2xNSThjT0dtQmRrb0tQRzNoUUU5bUZFVVZQUDZWSlhkWlJhMkc5Qnp4NkYzbFpsWjhWOXd5UExqWUNiY0wyYjVHY0RwZk04cWxfVklZU2J3aVoydS1hbDBBdGFCNURFeXRtWFFLQm9XdTZyNEw3clZ2T3REWlFYc1NoY2FSZEEzZTFMSlV6ZUpzR3J2eWlYQ1ll?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20262578?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -102,6 +152,16 @@
       "url": "https://yle.fi/a/74-20261757?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazV4dFNBMzZhcmk1MjlBdkJiZ2JvSURBTmpKN2VIdGRESjgyRU9OTGNUcWFHRDBfV3dZTnNueU9rSXhPZ2ZidjlIT1lsNFBHTl96QUFNSGdCV0VoSnUxUUdZeVFuZG5MVGd6amFxSzVDZXNVd2JmaDlzZ3ItSVNnRGJCRGQyRGk1d1E?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI agents move into BI’s ad hoc query queue - TechTarget",
+      "desc": "AI agents move into BI’s ad hoc query queue &nbsp;&nbsp; TechTarget",
+      "date": "2026-12-15T21:41:15+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazV4dFNBMzZhcmk1MjlBdkJiZ2JvSURBTmpKN2VIdGRESjgyRU9OTGNUcWFHRDBfV3dZTnNueU9rSXhPZ2ZidjlIT1lsNFBHTl96QUFNSGdCV0VoSnUxUUdZeVFuZG5MVGd6amFxSzVDZXNVd2JmaDlzZ3ItSVNnRGJCRGQyRGk1d1E?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20262587?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -136,7 +196,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Videoanalyysi: Ukraina sai G20-kokouksesta puolustusvoiton",
-      "desc": "Venäjä sai G20-kokoukseen kutsun, mutta Ukraina ei.",
+      "desc": "Venäjä sai G20-kokoukseen kutsun, mutta Ukraina ei. Silti kokouksen loppu on Ukrainalle huojentava, sanoo Yhdysvaltain-kirjeenvaihtaja Ilmari Reunamäki.",
       "date": "2026-12-15T20:49:14+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262586?origin=rss"
@@ -160,16 +220,6 @@
       "date": "2026-12-15T20:32:33+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262294?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IbWJsX25xcVNZWlktZkI0Q3NnOWM0aVhFNXpQMXdRVFZHak9kYXBaejduaTBLRWZXYmdkRDdjMTgwWXhjbW5oRi1UZnY2c2ZKZy1TdWJhX21KZW55NE9xMlM2bi0xV3RFOXQ5ZWdB?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Redesign How Your Organization Thinks - Harvard Business Review",
-      "desc": "Redesign How Your Organization Thinks &nbsp;&nbsp; Harvard Business Review",
-      "date": "2026-12-15T20:22:32+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IbWJsX25xcVNZWlktZkI0Q3NnOWM0aVhFNXpQMXdRVFZHak9kYXBaejduaTBLRWZXYmdkRDdjMTgwWXhjbW5oRi1UZnY2c2ZKZy1TdWJhX21KZW55NE9xMlM2bi0xV3RFOXQ5ZWdB?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20261599?origin=rss",
@@ -240,16 +290,6 @@
       "date": "2026-12-15T19:23:03+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262274?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20262531?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Video näyttää, miten Kalasataman kerrostalopalo eteni – putkien lämpötila nousi yli 600 asteeseen",
-      "desc": "Palossa vältyttiin henkilövahingoilta, mutta yli 60 asuntoa vaurioitui. Korjaukset valmistuvat ensi keväänä.",
-      "date": "2026-12-15T19:16:05+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20262531?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94QWc0YVJVU3JqbWFBUkJmaWZ5TzlUV19GR3hWVDZmRW15czhLWmxrZUM4ZkthNFc3cU0ya09aWE9RUlRjSFlvQ0ZwNm5DRkFVY2RXVFBZRkM4eXBC?oc=5",
@@ -402,16 +442,6 @@
       "url": "https://yle.fi/a/74-20262558?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20262544?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "PAM pöyristyi uudesta Woltin työnantajamallista: Absurdi välimalli, aikoo viedä oikeuteen",
-      "desc": "Wolt alkaa maksaa lähettiensä työnantajamaksuja, vaikka sanoo heidän olevan yrittäjiä.",
-      "date": "2026-12-15T16:11:31+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20262544?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20262557?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -460,16 +490,6 @@
       "date": "2026-12-15T15:16:46+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262536?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjhGWndOOHZ2ZEpCa1R1TTRsZmpaRzNNMm40TkV1dHV5RnBwWjY4TE1zc1IzTXhOSlR0X090WGtuYlBkRS12aGlzak5xX1RFaGNpYTVYWXRER0Z6bERCY3Q0SVEwdFJOZnppY094R0hDc3VIZmNnbDhPYWFrSEZXYkJjWmNSMEhhSW9HWmQ3NGFuZW9RQnFCcS1ITTh6TVBlQmI5dHZR?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "New baseball field turf unveiled at Pharr Sports Complex - ValleyCentral.com",
-      "desc": "New baseball field turf unveiled at Pharr Sports Complex &nbsp;&nbsp; ValleyCentral.com",
-      "date": "2026-12-15T15:11:31+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjhGWndOOHZ2ZEpCa1R1TTRsZmpaRzNNMm40TkV1dHV5RnBwWjY4TE1zc1IzTXhOSlR0X090WGtuYlBkRS12aGlzak5xX1RFaGNpYTVYWXRER0Z6bERCY3Q0SVEwdFJOZnppY094R0hDc3VIZmNnbDhPYWFrSEZXYkJjWmNSMEhhSW9HWmQ3NGFuZW9RQnFCcS1ITTh6TVBlQmI5dHZR?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20262501?origin=rss",
@@ -730,6 +750,16 @@
       "date": "2026-12-15T05:15:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHRBNFk3SWNzQkpXSFQxdnBTOEd5ejhKRmZ2MndiUHc4VXpTR2xVRkFjdzJncUJDYmFQakQ5bll1LWZ3NllvVl84WlIzMkcwSTJkckhld1FPS3V5WFZyanNUQk9DSmdNMzUxUWhGSzFaSnpidFNMQi1uNE5GWFF1emg2TDBEaEhNS0FFdVJLa1Y3N3ZnSUZJLTZJQllheGktUlpzLTVjVVJraUx6M2pRYUtsVDMyNWU4RmlhaE1aSTVhSjN6?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFJZUTVhQ2ZyQ1NNOTdFNUFXc3pXMTMzclFBaUFYcloyNTFIaGI1YUQzSi1lRDJVMVN5NDUtUmxNTGUzM1o2OE96aTFNZF83NUtrdTh1Yk14ODNxNF91cHYzeEdRTzNYclkwRTRGdkI3Xzl2UjIzY2VZRjJNaV84eWRBSVFxdmxOc1dNVjltbDBVOE5JTVJrQ01Lc2I1aU1TczB0eXJ0WWFWMndtc2x4X1NyME93OUlrdmw4eWlvc2dsVGF5UWJMTFpn?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Scheels commits $350,000 to Rochester’s new sports complex in latest naming-rights agreement - Post Bulletin",
+      "desc": "Scheels commits $350,000 to Rochester’s new sports complex in latest naming-rights agreement &nbsp;&nbsp; Post Bulletin",
+      "date": "2026-12-15T01:02:25+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFJZUTVhQ2ZyQ1NNOTdFNUFXc3pXMTMzclFBaUFYcloyNTFIaGI1YUQzSi1lRDJVMVN5NDUtUmxNTGUzM1o2OE96aTFNZF83NUtrdTh1Yk14ODNxNF91cHYzeEdRTzNYclkwRTRGdkI3Xzl2UjIzY2VZRjJNaV84eWRBSVFxdmxOc1dNVjltbDBVOE5JTVJrQ01Lc2I1aU1TczB0eXJ0WWFWMndtc2x4X1NyME93OUlrdmw4eWlvc2dsVGF5UWJMTFpn?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20262380?origin=rss",
@@ -1162,16 +1192,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ0dOc0xpZUdCeDh6NnNkMVkxTVBFam5xX0N6UXR6d1cya0hybktqbTBWRVExek9SS2xHaHpDdVdIZElxZERXQUxxME0yd2VTTzBPa1B3UkNwM2dhMTZHQWd2MWhKUmF4RGZjVWZPT0RHM0g4djVZV1V2bVhIZkJkZXM4cVhjTGVuQ3ZLaF8tS21zaUVINmc?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20262371?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "EU:n pakotteet voivat työntää Venäjän urheilun Aasiaan",
-      "desc": "EU:n ulkoministerit vahvistivat Brysselissä 14. joulukuuta 2026, että venäläisurheilijat eivät saa edustaa Venäjää EU-alueella kolmeen vuoteen.",
-      "date": "2026-12-14T21:58:08+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20262371?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20262298?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -1180,16 +1200,6 @@
       "date": "2026-12-14T21:36:50+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262298?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20262373?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Stubb yhdysvaltalaismedioille: Ukraina on niskan päällä, Venäjä kärsii pahoja tappioita",
-      "desc": "Stubb osallistuu parhaillaan G20-maiden huippukokoukseen Floridassa.",
-      "date": "2026-12-14T20:30:01+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20262373?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QQmkwX3ZVWTZiRlNRSWpTbWpKc3JJanJpb1Q3MnptVng2ajFSS2xQZnhxVzdhTFpENFRsME44aGNUWkdFQ0pnVm42c0hadkpGNk0yeGVlbzM1THZPQU5KaA?oc=5",
@@ -1282,16 +1292,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbE10TE51SlRnVzJrcjBfdFlJRnByRTEtRkZ1c0RKNHNRWU5ac3hYbHlsZlNrUzNXZE9zQ3RzanJwaXVrU1hyR0Z4bVpIbXhTZ0JjalJqYkpFTWxIOFNoLUkwMUs4dF9vT3RPSlZFVFp1SlNod2plODE4b2l0d3VJTEdoOEJfWEVxSzVPOWw5U2dZN0M1VUhtTURQeERRQUE?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12ZFd5RVMwNGluelFEc1F2b3VNQTFkYmJ0UTJaci1Gd1gwSzl5X2gzZElBYy1xTGpLMkpieC1ZWERRT19YcFA4Z2x3UXFDWS05TFY2SHpTUmU0dkFR?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Vieraskynä | Tekoäly muuttaa yhteiskuntaa huomaamatta - HS.fi",
-      "desc": "Vieraskynä | Tekoäly muuttaa yhteiskuntaa huomaamatta &nbsp;&nbsp; HS.fi",
-      "date": "2026-12-14T17:15:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12ZFd5RVMwNGluelFEc1F2b3VNQTFkYmJ0UTJaci1Gd1gwSzl5X2gzZElBYy1xTGpLMkpieC1ZWERRT19YcFA4Z2x3UXFDWS05TFY2SHpTUmU0dkFR?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUpsb1Z0RFllQzNycGdySVprSVAzcmk1YVBrckktUmhnbmwyTWtiaEdVOFZRZWVseUpzbU95VFNVU0VtbnlvUzdRa0U4QWdTY2FyWDhjV0pXb1ZHSjFua3NzUHROU0ZLT0E0TDJjd3NWM0twVEtzOHlnYVROZkVyckljd1I3a2tvcjlxNDB0X013SWxXcjZ6MG44WjQ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1382,6 +1382,16 @@
       "url": "https://yle.fi/a/74-20262205?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Qk51cXZSYVFoZEpoN2gtZER3UkYtdktpcTZaLWhzLVZEU2NHTjJDM1E4a2ROYmRxY2IxY0J4QXRlSFcya1NnZ09OUkZjVzhxSkF5NzhIMzc1b1EyVktN?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence - Nature",
+      "desc": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence &nbsp;&nbsp; Nature",
+      "date": "2026-12-14T10:02:38+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Qk51cXZSYVFoZEpoN2gtZER3UkYtdktpcTZaLWhzLVZEU2NHTjJDM1E4a2ROYmRxY2IxY0J4QXRlSFcya1NnZ09OUkZjVzhxSkF5NzhIMzc1b1EyVktN?oc=5"
+    },
+    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/14/hangasniemeen-ja-kintulammin-kirkkokivelle-paasee-tulistelemaan",
       "cat": "Tampere",
       "icon": "🏛️",
@@ -1432,16 +1442,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVlhQ3NWSVg4d1c1Ny1WMWpFd1lmRXlsT2dEV21tZ3pKeHBjTjluTHJHejNTdEFjV3dzVF9UZERJSGozSGdiRjliMlpNYlNMMUJPb00xZ1ZfME5CeU9HZkVxaFNNUWh6WmhYTzljbEtUUFJYLUxkVVlaMk0wRXo4ek1RQmxsWXZKTXF3c0dlZw?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUmM5ZUpjWFhuOGdRemFYT1JLc216NDc3YXdvMG51X09COVFJajBfcjhVaGhzaXhYeGRRQjhkUXNaM2JKUk5IRkJSUWhWYURSRzdlenBseHlSa0J0Yk56ekNEa3BabS1zaWdmd3NiRGk?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Janakkalan kesän kenttävuoroista neuvotellaan tammikuussa - Janakkalan Sanomat",
-      "desc": "Janakkalan kesän kenttävuoroista neuvotellaan tammikuussa &nbsp;&nbsp; Janakkalan Sanomat",
-      "date": "2026-12-14T07:32:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZUmM5ZUpjWFhuOGdRemFYT1JLc216NDc3YXdvMG51X09COVFJajBfcjhVaGhzaXhYeGRRQjhkUXNaM2JKUk5IRkJSUWhWYURSRzdlenBseHlSa0J0Yk56ekNEa3BabS1zaWdmd3NiRGk?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNb0VYVjRLUjZYOENlMkozU1ZuZXJuY0tTc0xZQlE4UjVyMERVNmJ3UU1aa19WTGlQREdSTWxsWUZCTzdWa2w3NEhFalJfLUpTRThEeEJ0WVU4T2JyR0VWYVV3d2lwc08tTDEwNzhwa1lUdzl2U0ZBSm5CMG4zRUFHRXNKcHE1eVpXNU9rYVUwM0ZMb0ZSVF85ZXdYck9iWUh0bjVqSUxUeFRkbWlJTnQ4NXVLMHNEMS1DQmtVYTRGSHlyNzVHVVVHa3RlUWJ6cFNybHU5OHoyaVp6RUNlRmJCSmRsZU1VZzlhbElBaThxcWhHOTVPM1N1VHlIaElxcUpTdXJoekZQVWdNb01CMUVURlU0RzY1eE5sWUtRVUhlVUFHZVM4UVl3dg?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1490,6 +1490,16 @@
       "date": "2026-12-14T03:09:05+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Ybi1Na0c5QWdBUF9hVzYtdlExNEJBSWpIVUl4bDMycTVEMm9fVGhzVldDazdEOVdTLW9PYWsydno?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqdk43aG5SRDJVNmxHNUxqR2kyZVczSmlRbDFKRVZoSlpWdGN6ZkFPOXdpV2RxTjdCaXVaSlhVVFFFbTA4cEF6bF9GMjNiUVdQX19TMk5odVh6UQ?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Ura | Työelämän uusi supertaito on kyky ajatella ääneen - HS.fi",
+      "desc": "Ura | Työelämän uusi supertaito on kyky ajatella ääneen &nbsp;&nbsp; HS.fi",
+      "date": "2026-12-14T00:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqdk43aG5SRDJVNmxHNUxqR2kyZVczSmlRbDFKRVZoSlpWdGN6ZkFPOXdpV2RxTjdCaXVaSlhVVFFFbTA4cEF6bF9GMjNiUVdQX19TMk5odVh6UQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTG9wbnliV0gzVWYzQThLUmJ6eTdpcE5aRl8zUndpNmZoemZybDhJU2VxcmtnWXRtaDNPZXFITDN5cjNQeExGUS1XWXUxeEd5T0tGaHhBTWtkZmluNnhaWnNVN3NmXzFHUFRwbDBWVGJrNENLTE9WaTFyQ1hzQWNyWDNma0Vfa2hMbm1qaGhoSWZJUkJYRzMtZA?oc=5",
@@ -1582,16 +1592,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRTZZc0lYc19TNm1VUXozcXYtekRHMWFJNW11MFp3OW5uY19EWW1mLXl1U012eS14enZIaXpUdmxvZDZVN0VNYktJb3l5WWdjclZjb0tRY0VCMVBGTXZBTS1CSndJWnlkRGNkVlVZSnhFZ2hWOGdndmUyN3hXRGtpYnlxbWRYejRHRnE3RHFDbHBZc1ZIVW55Z19ucDlFLTRZemp6LXhGYXlKdjcyUHEybHV0YktkbnhkSVNqcUg0STZzTDNtc1lBS1hfZGtfOUpoeW9fNE9qbjhrYXNMXzJlcU9R?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1Fsdnlfb3dLbnJ4M3Yyc2h6NHVGVDRzbEd1NUUtdUM5enF3UHA5RWcxdUVuWVdSRTk2NV83elExNVZxWkZzNE0zR2p1SVQ4OUpxUzNNTkNYNExDSXRCTUxaOGJCTXlOdXR3al85aTBJMzVVamZjTGgyOFJQQ2VYT25DM2VOVi1zTE9KT1F0LWRnRVktODBnT3lUNkZKVjdn?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "AI Data Suppliers: 1,950 Links Tie OpenAI, Google - shattered.io",
-      "desc": "AI Data Suppliers: 1,950 Links Tie OpenAI, Google &nbsp;&nbsp; shattered.io",
-      "date": "2026-12-13T05:16:08+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1Fsdnlfb3dLbnJ4M3Yyc2h6NHVGVDRzbEd1NUUtdUM5enF3UHA5RWcxdUVuWVdSRTk2NV83elExNVZxWkZzNE0zR2p1SVQ4OUpxUzNNTkNYNExDSXRCTUxaOGJCTXlOdXR3al85aTBJMzVVamZjTGgyOFJQQ2VYT25DM2VOVi1zTE9KT1F0LWRnRVktODBnT3lUNkZKVjdn?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUVhyRjdiWkQwZ0stMGt4anQ0REdEbE1aUWVQRVlXVWUySC1Ta0trYkZZRkdBT0pESHlCSGdMQnA5dmUyb2xtLV92SzF6Z3BGYUExUFh0YUFnTUhiSFFKVjJSb3Fqbk5fTmtKRnZJeHZDSW1xdFl0M3QzWlFEcXJvRk5uazQzNTNDUUdPekFsTkFpc002R0JBU3dlMzlFYU82UnVGMEJXc2hheUg3czREb1kwbWV2ZEJSMldzY1AtUW5TQUtUWG5PU0ZnYlNmcWdwU0N5VFV0NW85bE5yYzB4dUxqZG0zVmt1VktjNlhXb2RLWWdTWWYtZDJYUldQVzg?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1650,26 +1650,6 @@
       "date": "2026-12-12T07:37:06+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xN0tyc3VKYjAtTWtWbWYyUUdTd0ZvUHdTeC1wRldNT1Q4dlFIV0RzeDZYbXA2bVZobEw0WDZPUzVCRnk0Y1o0RlJCLVlnSzBnRUhaQWRsZVV2cUlXd2Rv?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS2VqazMtWE5ROE1kb2s1OXNFR0lvaVJ2VDJSY3ZiQXg4VHFFdTFqMzVHNk1tU2FlRGVIemZ2YjEtOUpFdW42MG1ONFhXTHFmcmtqZG9sbGhDUlB5UlJj?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Health-related physical fitness response magnitude from exercise training in cancer survivors: an individual participant data meta-analysis - Nature",
-      "desc": "Health-related physical fitness response magnitude from exercise training in cancer survivors: an individual participant data meta-analysis &nbsp;&nbsp; Nature",
-      "date": "2026-12-12T07:37:05+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS2VqazMtWE5ROE1kb2s1OXNFR0lvaVJ2VDJSY3ZiQXg4VHFFdTFqMzVHNk1tU2FlRGVIemZ2YjEtOUpFdW42MG1ONFhXTHFmcmtqZG9sbGhDUlB5UlJj?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUVZYUM4UjUzS2FuRmRKUXkzM0NieDc3YmlqREUyWEVzSkxCalVRWnhCSnJ3TXF1N3AyQnR6U1RTVC0tazFqQ0lDaHpiVGZpdXlWdjZ5eUwtMnZEZ3YzbC1XYllXdzF6MF92aWkzaU9Id2FxLW04dDFLN01WUkY4YnhMelJGR0U3MkNOeFQ4TWxBdDlQOFBFaGV1WHo2WE9COFAw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Exercise Review Finds Possible Strength Gains in Sarcopenia, With Uncertainty - Bioengineer.org",
-      "desc": "Exercise Review Finds Possible Strength Gains in Sarcopenia, With Uncertainty &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-12-12T04:18:42+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUVZYUM4UjUzS2FuRmRKUXkzM0NieDc3YmlqREUyWEVzSkxCalVRWnhCSnJ3TXF1N3AyQnR6U1RTVC0tazFqQ0lDaHpiVGZpdXlWdjZ5eUwtMnZEZ3YzbC1XYllXdzF6MF92aWkzaU9Id2FxLW04dDFLN01WUkY4YnhMelJGR0U3MkNOeFQ4TWxBdDlQOFBFaGV1WHo2WE9COFAw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1QtTk5kakRrYWpUTjI3TkNTd1RZemtJbWRxb2xMLVJmVndWNERHVHNvZjJ5cEFOLXI2azNzdG84eTBjY3R2ejNyRFBBNmNkdlQ4ZjdLOW1ZbGRRQU1oSlFPNUJ1S3FUZnUxaU9QS0ZiNld4S3hzenpiUlBCSUNQVjgxUmh3WjVMQlVrTkZFa1o2SWhnQTA2RUN0RlAydHh6QlJfczRodWljY1VXbVpNeEVXODhYMDNEQUllMEhGS3ZRem4zYWlteUFtR29rb0p3VDQxY0dRVEdBbGt4bFRDdTdBSjVsZEJEb2I4bFI0TUNVY2FJLUxF?oc=5",
@@ -1792,14 +1772,14 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXBBNkhxc0F1MnplRGZ4U3JrTmRDNW4yR3NmaVNscWFpSHVMR1NmTGhVQ3c3eVQ5ZHYtRE9MelFsSmZOeXNYQ3RjX3hNSzFIR2c2TWN6UXRmak1BT3RzWWk0akRoX0J6a3JQYTZWYmhleUV0SkVwS25VdmswejdsZGxNUWk5bnhxTlFCbXBUVjl3RWNoM2JBcWlBaUZQQlJyTXc?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTF6aHNTMFltelNjNEt5UV9KXzJxTFh6bnh3NVkwQ3pRTVNtWm00Ukx1ZXdFZ2J3ODM5d2doaHEtTUpIM2JzTWdmMW9oWWhjUk5WOGFXRDNKMVNvZHh0YWUzYVFGYWhOZVRKYklEZkNmcl9tcGpRSHBVblVMeDJOX0xVRG1sckNOWFJfclhvVmtOVlJhTkNaWHpKYzhEd0ZtelMxMThaWWwxN09FZXZQeWdR?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "OpenAI’s ChatGPT Dots Are Learning To Make Phone Calls For You - Forbes",
-      "desc": "OpenAI’s ChatGPT Dots Are Learning To Make Phone Calls For You &nbsp;&nbsp; Forbes",
-      "date": "2026-12-11T07:37:49+00:00",
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qdDEyR20wUGVfdEpBdEZ4aDE5T2M1ZmljOGVLMzJBMzg0ZDFzY2RLQWNFdE9KNk1pVzdqdlJwMFd5a2NoMkdtZVBwTDI2RGRxbF9vNjhyZnNZeVYwdnF6MWNMWEdNYmZxdmNNRU1YYXl6eEdsSmpkMl8yeEw?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Buenos Aires - Urbanization, Immigration, Culture - Britannica",
+      "desc": "Buenos Aires - Urbanization, Immigration, Culture &nbsp;&nbsp; Britannica",
+      "date": "2026-12-11T08:00:00+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTF6aHNTMFltelNjNEt5UV9KXzJxTFh6bnh3NVkwQ3pRTVNtWm00Ukx1ZXdFZ2J3ODM5d2doaHEtTUpIM2JzTWdmMW9oWWhjUk5WOGFXRDNKMVNvZHh0YWUzYVFGYWhOZVRKYklEZkNmcl9tcGpRSHBVblVMeDJOX0xVRG1sckNOWFJfclhvVmtOVlJhTkNaWHpKYzhEd0ZtelMxMThaWWwxN09FZXZQeWdR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qdDEyR20wUGVfdEpBdEZ4aDE5T2M1ZmljOGVLMzJBMzg0ZDFzY2RLQWNFdE9KNk1pVzdqdlJwMFd5a2NoMkdtZVBwTDI2RGRxbF9vNjhyZnNZeVYwdnF6MWNMWEdNYmZxdmNNRU1YYXl6eEdsSmpkMl8yeEw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Cakhzbm1Ha051XzV6aEVqTHplUVphYkpNdnR3MnZyQjR6dnNac21yUjdOWDFvcmdsVEhqc0V4a1hCMjNtemdXaWgtVFc2U0FJeDRONkRLRXd1RjZKVHpR?oc=5",
@@ -1825,8 +1805,8 @@
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdMS1MtRV96T0FFcnRxcWx0MFg3VGl0TTRDS0VySC1GU1Fnb3djd3BTelNMd0l2djRNcXgwVkFGcHhLUVJGM252OUxlclp6aDlSNXdMSFlKVUJlanlBSnAzcEYtYmZfTUN1a3hnZHFGWE04OXU5S25iX2pRR05IM3BuR3M5dm15WEs4MU80RFcwVjdSUy1PSDZnYlJyU2d4N2t5RWp2TUNRblhoeW5QUzhZNGlpUQ?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services (AWS)",
-      "desc": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore | Amazon Web Services &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services",
+      "desc": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
       "date": "2026-12-10T22:29:27+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEdMS1MtRV96T0FFcnRxcWx0MFg3VGl0TTRDS0VySC1GU1Fnb3djd3BTelNMd0l2djRNcXgwVkFGcHhLUVJGM252OUxlclp6aDlSNXdMSFlKVUJlanlBSnAzcEYtYmZfTUN1a3hnZHFGWE04OXU5S25iX2pRR05IM3BuR3M5dm15WEs4MU80RFcwVjdSUy1PSDZnYlJyU2d4N2t5RWp2TUNRblhoeW5QUzhZNGlpUQ?oc=5"
@@ -2500,6 +2480,26 @@
       "date": "2026-12-03T11:58:15+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlgwZjJBOEZ0NjFiYnZvY0hyX01FLXNUMGJOU1hBa2lGVXBIdmZYODkxSmZjV0FrbnVmZGQ3WUQ5NHFxOVVNSjR4Uko3eUtsUE5nZU4za1NoWUFObU9seDBiRkFsa1RXcEIxQVJYNU1hcGgwcmsxRlJzSGhJeG1HRjBzZ3gzellPd2V0T2FEVWwtei1kOXdMR19fWTBHZw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather - weisradio.com",
+      "desc": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather &nbsp;&nbsp; weisradio.com",
+      "date": "2026-12-03T08:44:57+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVXRkSXJFUlFLYTVaT1NzU20tRm1qMzF5Y01yd2ZCZV9LZkdkMmZKanA2NUVjSWFXVFJJV2V4eXY4bnNCajNDa1lhY2s4eVZRcWxBTUYzcHZZQkliclVMajhPandfc09zUHhUWWExYw?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory - Science Daily",
+      "desc": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory &nbsp;&nbsp; Science Daily",
+      "date": "2026-12-03T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVXRkSXJFUlFLYTVaT1NzU20tRm1qMzF5Y01yd2ZCZV9LZkdkMmZKanA2NUVjSWFXVFJJV2V4eXY4bnNCajNDa1lhY2s4eVZRcWxBTUYzcHZZQkliclVMajhPandfc09zUHhUWWExYw?oc=5"
     }
   ],
   "sources": [
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "reason": ""
     },
     {
