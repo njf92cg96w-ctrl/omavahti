@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-16T00:58:11.050465+00:00",
+  "updated": "2026-12-16T02:37:50.616147+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20262598?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "HS-gallup: Perussuomalaiset ohitti pääministeripuolue kokoomuksen",
+      "desc": "SDP jatkaa suosituimpana puolueena 22,6 prosentin kannatuksella.",
+      "date": "2026-12-16T02:40:17+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262598?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt - Yle",
+      "desc": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt &nbsp;&nbsp; Yle",
+      "date": "2026-12-16T02:29:15+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262595?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Valkoisen talon julkaisemassa julkilausumassa ei mainita Ukrainaa",
+      "desc": "Ainakin Brasilian ulkoministeriö ilmoitti, ettei maa tukenut tukenut tekstiä, jossa ei käsitelty esimerkiksi ilmantonmuutosta ja uusiutuvaa energiaa.",
+      "date": "2026-12-16T00:38:33+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262595?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20262596?origin=rss",
       "cat": "Suomi ja maailma",
@@ -10,16 +40,6 @@
       "date": "2026-12-16T00:02:41+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262596?origin=rss"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt - Yle",
-      "desc": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt &nbsp;&nbsp; Yle",
-      "date": "2026-12-15T23:50:36+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWUlNWk1RQ2kzVG1RRTRYSlk3LW9sc1FMVDlIN2tGbnkwdTlwc0cySG8xZDN5eWRzcEszZl9fcW1yZw?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/15/tampereen-liikkuvan-nayttamon-uusi-esitys-tuo-teatterin-uusien",
@@ -110,16 +130,6 @@
       "date": "2026-12-15T20:50:29+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZFRjUS1OUDFpaHdQV0QwaEQwTlV1NDg4cXhkNjFRTEJlblVBRWRmTG5zR1pYa3RXdHp0NHMyZmNWcUFCcGM1ZWR1MmtEMkhUQVloVzk1alZTbDFGS1pqYnBEUFNLaE9VY1RCVEhPemJzZ0JISTI2clBqOHA4NlpOdDVpU2piR2ZRWkNoZ0EyRWlvZkpFbVFiNDh6WHYwMUwwNmtDWDZVRkR1VGxlbHdUNDQ1UTA2QWp4Rzh6em5OM1MzZkFieVE?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPcGY2UkJCdjNkcm0xd0J5UUw4b3Z2ZkZ4LWZXQVJpQkVISzdZRWwxXzRmOHFKNTd0SlZCa3JMVjJBcmtMWTdaeUhyTmM4azNnOG1wVEgyZEQ4Ymw3ekY0RWZpeUE0UkVVOFQtWWxIblBMY3I3VmNXMkVvSTNaUQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing - Business Insider",
-      "desc": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing &nbsp;&nbsp; Business Insider",
-      "date": "2026-12-15T20:50:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPcGY2UkJCdjNkcm0xd0J5UUw4b3Z2ZkZ4LWZXQVJpQkVISzdZRWwxXzRmOHFKNTd0SlZCa3JMVjJBcmtMWTdaeUhyTmM4azNnOG1wVEgyZEQ4Ymw3ekY0RWZpeUE0UkVVOFQtWWxIblBMY3I3VmNXMkVvSTNaUQ?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20262586?origin=rss",
@@ -1255,8 +1265,8 @@
       "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNzlDWmlzU2NWMW9QdVdHLVhpMTBNdm1aYUxZQ2NHZW9zalFPYU5fcWZfMFpiT0twczVMbHk3aW5zWEVnY25nUWNHdnA5VVpYUzFsaFk1aHYxMm9Hd01qeW1icVZhQjY5RmZpcUJPUUMtUU1UTGVXNEFTbHlNZ18xUmFpaEhIU3g5QzBjSE5VQ0xHdC1MbDZ6eVVFTFl6OUp2UXotSTVpZ3VwOTk1MTM3VHZwSnFYc2FwOFZhc1I4a3Z1YlRIbHdCQzAzbEZ2cG5IbFJ6Y25GbzFxSjI4ZGRuQ25UMA?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands - Amazon Web Services (AWS)",
-      "desc": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands - Amazon Web Services",
+      "desc": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands &nbsp;&nbsp; Amazon Web Services",
       "date": "2026-12-14T18:44:07+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNzlDWmlzU2NWMW9QdVdHLVhpMTBNdm1aYUxZQ2NHZW9zalFPYU5fcWZfMFpiT0twczVMbHk3aW5zWEVnY25nUWNHdnA5VVpYUzFsaFk1aHYxMm9Hd01qeW1icVZhQjY5RmZpcUJPUUMtUU1UTGVXNEFTbHlNZ18xUmFpaEhIU3g5QzBjSE5VQ0xHdC1MbDZ6eVVFTFl6OUp2UXotSTVpZ3VwOTk1MTM3VHZwSnFYc2FwOFZhc1I4a3Z1YlRIbHdCQzAzbEZ2cG5IbFJ6Y25GbzFxSjI4ZGRuQ25UMA?oc=5"
@@ -1492,6 +1502,16 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTG9wbnliV0gzVWYzQThLUmJ6eTdpcE5aRl8zUndpNmZoemZybDhJU2VxcmtnWXRtaDNPZXFITDN5cjNQeExGUS1XWXUxeEd5T0tGaHhBTWtkZmluNnhaWnNVN3NmXzFHUFRwbDBWVGJrNENLTE9WaTFyQ1hzQWNyWDNma0Vfa2hMbm1qaGhoSWZJUkJYRzMtZA?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2JwaHdRRGtqRl9qVmlLMC1LeTR5RHdPQ1BDV3hyS255YkZ3UDFJdTZ1SkpKcDkwOW54Z1pDY3FsODN0bmQzVmtDeURXRzZhdlA3cTJYeGdsakVuS3A4Y0xGUEd6cnpiaFEwdXhKRzdRVjdIRERiTm41bjJVVGtyMkNwazhZTWFj?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Tekoäly hiipii kirjoihin ja jakaa mielipiteitä – Oulun kirjastolle teokset kelpaavat - Kaleva",
+      "desc": "Tekoäly hiipii kirjoihin ja jakaa mielipiteitä – Oulun kirjastolle teokset kelpaavat &nbsp;&nbsp; Kaleva",
+      "date": "2026-12-13T18:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2JwaHdRRGtqRl9qVmlLMC1LeTR5RHdPQ1BDV3hyS255YkZ3UDFJdTZ1SkpKcDkwOW54Z1pDY3FsODN0bmQzVmtDeURXRzZhdlA3cTJYeGdsakVuS3A4Y0xGUEd6cnpiaFEwdXhKRzdRVjdIRERiTm41bjJVVGtyMkNwazhZTWFj?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTN3SFV5ZUpjcERQdjUxbUNvc1gtWDZZTDIzN1U3WlFsNmRYZEhmMG9hdDlDZXZKWmJLd1dJTDBPaXdqNmI2OU1NRmFMLVNKYlplOXFHeHVOU3cwYVlvRXpCaEI3ZkI0bDFJSWRybTZ4Z25jTWRXeEpOdXV2WUZRbUhhTl90eUVPVVVEQWFqZzZYRFY1cG9BTUFVU2lYYTJaaXRSTF9hSmZNaUE?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1712,6 +1732,16 @@
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkVDFSRTJEYWFoUHlwM3M5aVNFSWtmcFdVbnZTd3FYaVc2d242RmxJajhmMzVRNmdyZ2RtUlp1QXJIQQ?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHBQclpTT2VIaUptUnhtN1F5dVNmOF9FemVWX1dfYm9FSENGb1hhN3d3TFJtaG5TQjVCMmpnS2wtRUhkblQzZGVycGtWa1VRQWtHS0V5VjRDV0FPdkJaSG10RE1EMEhoZUhaeXRncUpVRFg3S0MzNXZDajE2Z0djSEpPLTZHZFhWeF9YQXpPQXVhWUZXSUZfcmtVOFU5OTQwbkE?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI's growing pull on business Internet requirements - Light Reading",
+      "desc": "AI's growing pull on business Internet requirements &nbsp;&nbsp; Light Reading",
+      "date": "2026-12-11T13:30:43+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdHBQclpTT2VIaUptUnhtN1F5dVNmOF9FemVWX1dfYm9FSENGb1hhN3d3TFJtaG5TQjVCMmpnS2wtRUhkblQzZGVycGtWa1VRQWtHS0V5VjRDV0FPdkJaSG10RE1EMEhoZUhaeXRncUpVRFg3S0MzNXZDajE2Z0djSEpPLTZHZFhWeF9YQXpPQXVhWUZXSUZfcmtVOFU5OTQwbkE?oc=5"
+    },
+    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/11/myllypuron-vaiheasemakaavan-ja-ikurin-vanhan-kaatopaikan-asemakaavan",
       "cat": "Päätöksenteko",
       "icon": "🏛️",
@@ -1730,6 +1760,16 @@
       "date": "2026-12-11T10:03:20+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMFpiaXhxZHhCdHFtUnVHWDNiUmZ5VE9GTHY4alNueWZPS0VzZ2FFNExBb3RiWnNkeWY2RGtDUGJRMkNfZnhKbGlmeVVUU2JrVGtRaDg2LTFOckpIV2pzSXJyWUJWanNVOVlWRTZvaHJDcTZCQ1RPS2QwTWxYMnp5S3F3UDVwNG1HUHNLSWZVRVVqVy1xcXMtZjltbExvQVBMbHdiTDk3ZE4xTUJ3Tzdhemh6MEVUMnRPYzVwdXkzajhBUEowdVJ6VkJRQTBWbWpnYWNDRmVJUmN3Zw?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtNGM2ZHhsOU5hT2FVd2ljaDdVblFSR203QmN6Snc0cldCT1pzamNLZ0xUb2tONjFIZ081czUwSld1cFdVV0hBc21vcWp2UTZfZGV1ZWlweXNTRVV2X3Zn?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Practical guidance for multi-omics machine learning modelling - Nature",
+      "desc": "Practical guidance for multi-omics machine learning modelling &nbsp;&nbsp; Nature",
+      "date": "2026-12-11T09:49:41+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtNGM2ZHhsOU5hT2FVd2ljaDdVblFSR203QmN6Snc0cldCT1pzamNLZ0xUb2tONjFIZ081czUwSld1cFdVV0hBc21vcWp2UTZfZGV1ZWlweXNTRVV2X3Zn?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/11/joulupostia-ikaihmisille-kampanja-kerasi-yli-5500-joulukorttia",
@@ -1810,16 +1850,6 @@
       "date": "2026-12-10T19:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObU9sZWZBYUpGeVE4U3ZySFF0UE9SUTc2V0JnWWw4M2huUVZDcjh6ODJoT2t4X2lDNjBQN0tRZUVadkNwdG1DSVJuLThvSFdRd0dKSEhBaEg1c1BtMTdySXZoUm9XWENLWnBjQzJ6YjVjMnA0WXdmeDNXbUZMeW5jN0g0TE12cjJCMFVKdkhTdTN2Skx5SGpkZmNYMjlUd21NazBzRHJ3cGZJRUV2SWtmck8wS2llT2laaXdGc3BGbnIxa2JNSHRr?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1BQOHFSbkwtaHN5dTl2UDQ1djVqeDVrei1IckNzRDBRc2xNck9KWEFNS0tibkhRS2Q4Mjk5QWtYSms4aDBoV2VMa3gyN01xMmpib2J3Qk5TdnZWQXAzMUlseGhabG91TWFmdVVWb1pCOU1BODdxQi11MUYzblR6SXFGV0VXSlVTZkxQMXIwWnJTZ0FYSFhhSzB0N05DdHli?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Expanding the human frontier: As machine intelligence becomes more abundant, business leaders have an opportunity - Fortune",
-      "desc": "Expanding the human frontier: As machine intelligence becomes more abundant, business leaders have an opportunity &nbsp;&nbsp; Fortune",
-      "date": "2026-12-10T18:14:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1BQOHFSbkwtaHN5dTl2UDQ1djVqeDVrei1IckNzRDBRc2xNck9KWEFNS0tibkhRS2Q4Mjk5QWtYSms4aDBoV2VMa3gyN01xMmpib2J3Qk5TdnZWQXAzMUlseGhabG91TWFmdVVWb1pCOU1BODdxQi11MUYzblR6SXFGV0VXSlVTZkxQMXIwWnJTZ0FYSFhhSzB0N05DdHli?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUlBHeWpsU2FQY1JZam9maGdxR3NRNEdUb1RCUE9jNDlORXNMOWlCRnZhWU45UThSRnlYR0VxYkExMWVCal9ka1BCNk9ocEJEdHJ6dFd6Q3ZHRE9hUUVnN2hXVF9yWnpMV0I2eUd4bHFuTG52bWlyUmo4RFI4M0FkUTl6VzVLZlFHSmttLWxvSVZkZw?oc=5",
@@ -1980,6 +2010,16 @@
       "date": "2026-12-10T04:00:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNXUkc0SGtmTVRhY0RmMGR2WjA5ZEQwVEMyNGdSOU83SXNFRmN6TEpBLTVCcVZSdTZ0NGJsUTV6U09Mb2N6X2NVRVgwT2tucTJERUk1TnVjWnRVNFF3WWExdzRyQ2duNzVlWGE0QXhiU3N5WjUyUWQyVE4zcnZILWg0VjlrenhZTkJrdGtrdmhtdkthRHIyX0l6WXZCdHk4ZXc0bDE0bDZLQmxWeFU5U3owTzJfNDM0U0VGSWdWVWJzVV9sY2s0?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNnA0NnNfV0E0NGlsV0VINUN6bExqSS1meXVMU3pNbmViLU02aWtVQ2FELVN2U2RIVHFIQi1JVWtjaEtkVDdhdzFzXzAxYjljMlZvcVQyeEpCQ2M3S1p3?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "City Manager and Zipp Family Sports Park Win AACOG Awards - City of New Braunfels (TX) (.gov)",
+      "desc": "City Manager and Zipp Family Sports Park Win AACOG Awards &nbsp;&nbsp; City of New Braunfels (TX) (.gov)",
+      "date": "2026-12-09T22:28:27+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNnA0NnNfV0E0NGlsV0VINUN6bExqSS1meXVMU3pNbmViLU02aWtVQ2FELVN2U2RIVHFIQi1JVWtjaEtkVDdhdzFzXzAxYjljMlZvcVQyeEpCQ2M3S1p3?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16VEJFMXZWbjFQOXppWVk4bmVOR3dYSVVDQmpfSHZmQ2ZJNDg3N2VGOFcwUTVpQTJjWnM0cmdUWS00UQ?oc=5",
@@ -2292,16 +2332,6 @@
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9vRk5GaXFMV1p1UVAybUtpbG9ObFBUdzlvVGxwTkJFWGJoVEJ3OE9RZVdOM3dRZWdyWnd1NU5RV0w?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXNMTFZXQ0Z5ZlYxNkxqaFdNVU1xUGk1d05HU2FHbUF6cDVDWS1BdnNwODYyb3VWejliaElEbUdyaHZYSnMwMERhTWlxM1U0MVRlVDZnUTdqUFI5UkpHbDFGRXhGWEF4MHZsUm9tZUctRC1NVF9EbmdPenR6R2tXelFJUElwdzRkSi10ejZYSzh2V3ZjMkhJRkR0dTNBWDlEMl9sb3F0NE9zUG9ONVJrY04wTDBldW5fWTJDWmZua1JNZlNSSWRN?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Suvereeni tekoäly: miten organisaatio säilyttää päätösvallan omissa käsissään? - Deloitte",
-      "desc": "Suvereeni tekoäly: miten organisaatio säilyttää päätösvallan omissa käsissään? &nbsp;&nbsp; Deloitte",
-      "date": "2026-12-09T01:15:53+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaXNMTFZXQ0Z5ZlYxNkxqaFdNVU1xUGk1d05HU2FHbUF6cDVDWS1BdnNwODYyb3VWejliaElEbUdyaHZYSnMwMERhTWlxM1U0MVRlVDZnUTdqUFI5UkpHbDFGRXhGWEF4MHZsUm9tZUctRC1NVF9EbmdPenR6R2tXelFJUElwdzRkSi10ejZYSzh2V3ZjMkhJRkR0dTNBWDlEMl9sb3F0NE9zUG9ONVJrY04wTDBldW5fWTJDWmZua1JNZlNSSWRN?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tT1JobVZOTVZKWXBZNjVTYXczc1VTY2FOYl9XZU5fMDA5X1BsNjNrVHNpV25LbjZ1RnJSOW1qUlY0dw?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2470,36 +2500,6 @@
       "date": "2026-12-03T11:58:15+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlgwZjJBOEZ0NjFiYnZvY0hyX01FLXNUMGJOU1hBa2lGVXBIdmZYODkxSmZjV0FrbnVmZGQ3WUQ5NHFxOVVNSjR4Uko3eUtsUE5nZU4za1NoWUFObU9seDBiRkFsa1RXcEIxQVJYNU1hcGgwcmsxRlJzSGhJeG1HRjBzZ3gzellPd2V0T2FEVWwtei1kOXdMR19fWTBHZw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather - weisradio.com",
-      "desc": "Christmas Classic Basketball Brings Centre and Rainbow City Together - WEIS | Local & Area News, Sports, & Weather &nbsp;&nbsp; weisradio.com",
-      "date": "2026-12-03T08:44:57+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1pxNzBhS1Z2U0RxZzFuY19zeXN0eWdSbjJpWlZWYWp4YXlfb2o5Nkc0anF1MEk2NkRIYnN2STJXTThSNWFwVWV2N0FWbzZva3MwMWVtaW1tSy1rNndRVERaTVR4cHphbGVvM3BNdGZySndhSVpxRkpCQ1JxVnk3al9lSUUtcmFXMFFIS2NzSlB0Z01xWDZSM1pqOGpaajRzTFVsSWJOSWxQUUdDYmhVVUtJcFJtVHM2UW4wMDNqdm1JYzdMa0NJcGUwdUtRckotTHNGTlZoYjN2WVdyNmpVNWlmU0R6bGg1a2hrN2ZDbE9zTUtsbzZnYXpacXFWSFNVYVZtWmFWNjRHN2RGNWc?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVXRkSXJFUlFLYTVaT1NzU20tRm1qMzF5Y01yd2ZCZV9LZkdkMmZKanA2NUVjSWFXVFJJV2V4eXY4bnNCajNDa1lhY2s4eVZRcWxBTUYzcHZZQkliclVMajhPandfc09zUHhUWWExYw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory - Science Daily",
-      "desc": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory &nbsp;&nbsp; Science Daily",
-      "date": "2026-12-03T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVXRkSXJFUlFLYTVaT1NzU20tRm1qMzF5Y01yd2ZCZV9LZkdkMmZKanA2NUVjSWFXVFJJV2V4eXY4bnNCajNDa1lhY2s4eVZRcWxBTUYzcHZZQkliclVMajhPandfc09zUHhUWWExYw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rN0c2VnVJTDZqQllLcEpBM1JTVGZKMndiQUV5cVhWcC1fZWt4ekRWX3p2MEVlOVoyQ3NEdHJlbGdIbjNvYTg2SlNiTUNaVnl4TXZzRmFqZ0wxM0NuQVhha1FueTU1ZDRYNWVnVElVZw?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Scientists discover a hidden brain circuit that makes exercise more effective - Science Daily",
-      "desc": "Scientists discover a hidden brain circuit that makes exercise more effective &nbsp;&nbsp; Science Daily",
-      "date": "2026-12-03T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rN0c2VnVJTDZqQllLcEpBM1JTVGZKMndiQUV5cVhWcC1fZWt4ekRWX3p2MEVlOVoyQ3NEdHJlbGdIbjNvYTg2SlNiTUNaVnl4TXZzRmFqZ0wxM0NuQVhha1FueTU1ZDRYNWVnVElVZw?oc=5"
     }
   ],
   "sources": [
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "reason": ""
     },
     {
