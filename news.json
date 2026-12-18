@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-18T20:27:53.953566+00:00",
+  "updated": "2026-12-18T22:25:49.920463+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20263272?origin=rss",
+      "cat": "Tampere",
+      "icon": "🏙️",
+      "title": "Ihminen raahautui bussin alla pitkän matkan Tampereella, loukkaantui vakavasti",
+      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
+      "date": "2026-12-19T00:17:42+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263272?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263216?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Luigi Mangione on tuomittu yli 35 vuodeksi vankeuteen Brian Thompsonin murhasta",
+      "desc": "Mangionen oikeustapaus on ollut poikkeuksellinen, sillä hän on saanut myös tukijoita, jotka sanovat ymmärtävänsä hänen motiivejaan.",
+      "date": "2026-12-18T23:27:08+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263216?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20263269?origin=rss",
       "cat": "Suomi ja maailma",
@@ -92,6 +112,16 @@
       "url": "https://yle.fi/a/74-20263262?origin=rss"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services",
+      "desc": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
+      "date": "2026-12-18T19:10:24+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5"
+    },
+    {
       "id": "https://yle.fi/a/74-20261937?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -150,6 +180,16 @@
       "date": "2026-12-18T17:04:59+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263150?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer - Google Research",
+      "desc": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer &nbsp;&nbsp; Google Research",
+      "date": "2026-12-18T16:56:43+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUllOODlNcmN0Y1pPYzlZeVZYVWtucUtUNWhkOXFBTTU4OXpQbG9uTlRYb0xyT1A2eTBHWmp1akgzMU5UREdJaTVVeFgtSWNBdVE4bmRxajRFb0FGRW9INDl2XzRQOVRnNEU4QVdlVGxUSUVQQm0zdmlCVU5XY0tNeC1hOV9iZEs2d2lPZGRWcXlXYmJueF8zREpvdw?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20263230?origin=rss",
@@ -382,16 +422,6 @@
       "url": "https://yle.fi/a/74-20263127?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20263106?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Osa oppilaista näki tapaturmatilanteen",
-      "desc": "Hyvinvointialue on järjestänyt kriisiapua koululla. Tapaturma tapahtui aamulla yhdeksältä. Poliisi selvittää onnettomuutta edeltäneitä tapahtumia.",
-      "date": "2026-12-18T10:46:16+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263106?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20263036?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -560,16 +590,6 @@
       "date": "2026-12-18T01:43:26+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263045?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263042?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "SpaceX:ää vastaan kanne: Grok-tekoälyn väitetään neuvoneen miehen ottamaan velkaa ja tekemään itsemurhan",
-      "desc": "SpaceX:ää vastaan on nostettu liittovaltion tuomioistuimessa ainakin 20 kannetta. Myös Open AI:tä ja Googlea vastaan on nostettua useita kanteita.",
-      "date": "2026-12-18T00:55:53+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263042?origin=rss"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMC1ubXZlaGJRRGZOajJDVl91bHhBeUUwX3NMZDJtUmd1R0phcjhaNjhidGt2RDJJT3J5eDh2clQ2bThkLTlJYmRZckR6MkFLcWwwYTUxQ3dxMm90V2VCT3dfQTBEZmFla0FjcjVnWjlBR3FmNmxEMzZtWS1CaEFSV18xLTJ5V0dGTUxBM2ZlSndOVTYweHRfNXdESTRSdw?oc=5",
@@ -1042,16 +1062,6 @@
       "url": "https://yle.fi/a/74-20262877?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmlZXzFHNjJaTVNobHJrQXM4UjhQenYzRWNoXzZ6SGZ1OHVSR2l3V3N4aDdJek5Sa2oyYnZlLW9tVFRwWjFnWHdWQVhWaW5MOEp2T3lDbUZpZDNGaE04R1FQelFnb2Z2M0tyb0lpUXdpTWxvSmE3WElqUFRzRXNoQWpSUTZOTUVYVFhLSTJnSk5fc1RrTHBWaS1ZZUhYWTUybEZaUUZDNVNDZ3p3aWlLZGtsYnpaRUdVa2FBMTFtVG10S1BJX2dubDk4SjFudw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer - Amazon Web Services (AWS)",
-      "desc": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "date": "2026-12-17T16:02:12+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmlZXzFHNjJaTVNobHJrQXM4UjhQenYzRWNoXzZ6SGZ1OHVSR2l3V3N4aDdJek5Sa2oyYnZlLW9tVFRwWjFnWHdWQVhWaW5MOEp2T3lDbUZpZDNGaE04R1FQelFnb2Z2M0tyb0lpUXdpTWxvSmE3WElqUFRzRXNoQWpSUTZOTUVYVFhLSTJnSk5fc1RrTHBWaS1ZZUhYWTUybEZaUUZDNVNDZ3p3aWlLZGtsYnpaRUdVa2FBMTFtVG10S1BJX2dubDk4SjFudw?oc=5"
-    },
-    {
       "id": "https://yle.fi/a/74-20262965?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -1090,6 +1100,26 @@
       "date": "2026-12-17T15:39:25+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262866?origin=rss"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPcDFqeWtpYWpXOFBQZnM4N1FTVUxJRTJEUlg3T2h2LU0yXzQ5OU52aDJ6c0xlLUU2V1NZRkZOX1dUdUlXNGhQT1MzTUpFTG5kZHppT21CZVN6cVdFNkY1OVBQNUFiYzFfUGVkay0ta2pHWnk2RHdfbC1IZWtzRTZlUkxOUlUtLVRYbmxvVnJERE5vVXZCVllMTGV2NjRYeU9lQkk4V3NyWXJiQlR5Rm9NWEVVRWRHUFRWeHhSVkRrTmRSSlpuMWdTaFJsclhYcXFraXhUU0t3WmpkM3ZWZ0tpNGZLUDR6RXhiLWZodERKdjFackE0ekZPRURpNm9xQkJzbG90OUdwUzdfdHktaE91UEVSVWk2RWwwXzVwZDY1SVFLcjFoRlFRZmxPM0NKMmtz?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Comparative Effectiveness of Cognitive Functional Therapy, Exercise, and Multimodal Rehabilitation for Chronic Low Back Pain: A Systematic Review and Network Meta-Analysis - Cureus",
+      "desc": "Comparative Effectiveness of Cognitive Functional Therapy, Exercise, and Multimodal Rehabilitation for Chronic Low Back Pain: A Systematic Review and Network Meta-Analysis &nbsp;&nbsp; Cureus",
+      "date": "2026-12-17T15:04:51+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPcDFqeWtpYWpXOFBQZnM4N1FTVUxJRTJEUlg3T2h2LU0yXzQ5OU52aDJ6c0xlLUU2V1NZRkZOX1dUdUlXNGhQT1MzTUpFTG5kZHppT21CZVN6cVdFNkY1OVBQNUFiYzFfUGVkay0ta2pHWnk2RHdfbC1IZWtzRTZlUkxOUlUtLVRYbmxvVnJERE5vVXZCVllMTGV2NjRYeU9lQkk4V3NyWXJiQlR5Rm9NWEVVRWRHUFRWeHhSVkRrTmRSSlpuMWdTaFJsclhYcXFraXhUU0t3WmpkM3ZWZ0tpNGZLUDR6RXhiLWZodERKdjFackE0ekZPRURpNm9xQkJzbG90OUdwUzdfdHktaE91UEVSVWk2RWwwXzVwZDY1SVFLcjFoRlFRZmxPM0NKMmtz?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42RlB0am44NUlZakQ2ZUt4U1VURnV1SURnY2RWcGVWSGw4V2N4YW5EdjNSMzVuQk1EdFJubENjdW8tVXBaUmVkUVd1WkJwemFycmE5SjRpdEhmNWtaTENqVnkyZTR0YnZaMkNwbmZpdw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "AI Is Rewriting the Economics of Fraud - Harvard Business Review",
+      "desc": "AI Is Rewriting the Economics of Fraud &nbsp;&nbsp; Harvard Business Review",
+      "date": "2026-12-17T14:08:50+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42RlB0am44NUlZakQ2ZUt4U1VURnV1SURnY2RWcGVWSGw4V2N4YW5EdjNSMzVuQk1EdFJubENjdW8tVXBaUmVkUVd1WkJwemFycmE5SjRpdEhmNWtaTENqVnkyZTR0YnZaMkNwbmZpdw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQmhfYk9CendFdi1Pc1piN3BxQ2d5blJiNG9TVEdURXAyR2hMR2kzRktLeFhEZlpFbmg0V3JtVXB5Z3I3OURQOTZXZmFUNWc4MWZCblpvMDRKSWd1RDVNZ2FxNlNlV0xlTmRLTjVzcFhwYm5Wd0JoS0xUUThYR010TGJ0UFJCR3NnT1djdjdOdk1qSmJLclpmYm9ENWEzWFA1Z05IT2Rvd2VPc2M?oc=5",
@@ -1332,26 +1362,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEdqelk2dW5vSF9xZG1RMmFyaFpndXB5ekl4RS1veExST1I2M0lzdW94aGphU2xlbEdDUmJXWWNpSmNSTEExV1BIWHQwTzRITjNaZFZxd2JyVVlIZk13QXdXVDU0aV9HQ2lDR3RHRk9YQ3hTZjNDbWVQcEhYUDJnMEdubWR4dEVSS2FBbklvb2RVSlFRdzViY2I4LVpwdm45VjdB?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUGZlS1htTk9jMW95aThzY1BfdTc4VWZxNHJIOS1tUWZOVHVkUjhzM25ndzUxV3hMa1paVzBzbDVLVHZLd3ZXVmVuR0NBY296ZEh5ZjRIQTlkemhQVkh1SVNTRWxUOHN0V000eU1xVWFTNHQ4UVNTYmNkUUlVTFBZSU1sb0cyY3B4Y1BlRzdXOUZEM19qYXhEcTRpazhFLVFFalkzZWxISVVMZDQ5TE1lRkFLa0hpRWpwTW1V?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs - Amazon Web Services (AWS)",
-      "desc": "Build agentic customer research workflows with AWS Quick and Listen Labs &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "date": "2026-12-16T20:36:31+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUGZlS1htTk9jMW95aThzY1BfdTc4VWZxNHJIOS1tUWZOVHVkUjhzM25ndzUxV3hMa1paVzBzbDVLVHZLd3ZXVmVuR0NBY296ZEh5ZjRIQTlkemhQVkh1SVNTRWxUOHN0V000eU1xVWFTNHQ4UVNTYmNkUUlVTFBZSU1sb0cyY3B4Y1BlRzdXOUZEM19qYXhEcTRpazhFLVFFalkzZWxISVVMZDQ5TE1lRkFLa0hpRWpwTW1V?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUXdoSDZaTDhVLWRacmJldEFQUjdKU25MV2NVTC10N3Fjbi16aDRPaHhJbW95cXlLOHN3RHk5cXVxdnNsUWM3WEJXcHJpOUJZVGlOZ2t1eFRBbXl6a3lwdXJHcUU2OU9FNkRqSTJnLXlQZ2hLRklNcm8zYnJkTGRCeDBpQXA2NUcyUUtRYUo4dzE1bFNQblhYVmt0dVpvallKNXhUbjFkOEpDRUlHUERtOFdXaHVYc21peG9vaXFTVHIxMGJyQUpiV2pQS2pwc1NlMy1GR2FrQXRoSW5OangybS10clc4Y2tfbmtxWjFCeEk?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027 - New Mexico State University",
-      "desc": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027 &nbsp;&nbsp; New Mexico State University",
-      "date": "2026-12-16T19:19:36+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUXdoSDZaTDhVLWRacmJldEFQUjdKU25MV2NVTC10N3Fjbi16aDRPaHhJbW95cXlLOHN3RHk5cXVxdnNsUWM3WEJXcHJpOUJZVGlOZ2t1eFRBbXl6a3lwdXJHcUU2OU9FNkRqSTJnLXlQZ2hLRklNcm8zYnJkTGRCeDBpQXA2NUcyUUtRYUo4dzE1bFNQblhYVmt0dVpvallKNXhUbjFkOEpDRUlHUERtOFdXaHVYc21peG9vaXFTVHIxMGJyQUpiV2pQS2pwc1NlMy1GR2FrQXRoSW5OangybS10clc4Y2tfbmtxWjFCeEk?oc=5"
-    },
-    {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/16/tampere-tavoittelee-230-pitkaaikaistyottoman-tyollistamista-vuonna",
       "cat": "Päätöksenteko",
       "icon": "🏛️",
@@ -1392,14 +1402,14 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/16/tammerkosken-valiaikainen-silta-suljetaan-toistaiseksi"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW9rYldZVzZ5VUU0YmxGRmFKejRpQzMzZlVNb052VEY5MW1qendDc0FyUDRicTVsN0JmYWlPME9GZUl5VHpSaVh1UHBOQ2JwSjJuUlZjeDliNUQzMUZrTlZXcURzSXVGd1Z5U1N2MlduRXJEcWFWYkNnZFY2MzV2Xzhzb3VqaHVRZkRF?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1PUXN0dWRsT0pBNXk5WWVsVEhmV0c5SVBqdHBVaE5qSWFpQUZWSE82OHRNZksweU1CZ1VUNDVpR0VDVDFlV0psTHUydVl2V2xrZ194WlZEd3VoVW1qWGdPZ0xGaVI5eVF2V1IzUE9IOEJCYnVxakdFcFNNWWdha250VC00WEJwYlZBZ1ZTTkZkMUk4S19iTU1R?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "The Comments on Your Social Media Ads Are Costing You Money - Harvard Business Review",
-      "desc": "The Comments on Your Social Media Ads Are Costing You Money &nbsp;&nbsp; Harvard Business Review",
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized. - Harvard Business Review",
+      "desc": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized. &nbsp;&nbsp; Harvard Business Review",
       "date": "2026-12-16T17:50:05+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW9rYldZVzZ5VUU0YmxGRmFKejRpQzMzZlVNb052VEY5MW1qendDc0FyUDRicTVsN0JmYWlPME9GZUl5VHpSaVh1UHBOQ2JwSjJuUlZjeDliNUQzMUZrTlZXcURzSXVGd1Z5U1N2MlduRXJEcWFWYkNnZFY2MzV2Xzhzb3VqaHVRZkRF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1PUXN0dWRsT0pBNXk5WWVsVEhmV0c5SVBqdHBVaE5qSWFpQUZWSE82OHRNZksweU1CZ1VUNDVpR0VDVDFlV0psTHUydVl2V2xrZ194WlZEd3VoVW1qWGdPZ0xGaVI5eVF2V1IzUE9IOEJCYnVxakdFcFNNWWdha250VC00WEJwYlZBZ1ZTTkZkMUk4S19iTU1R?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVh0cEpSbkUzS2kzbmFWVHlWWXJDckh5SHpSODA2X3JvU0stTTBUWUoxVHlQZF9uaWxQRVNOaGdDc3BGZTY3a3l6OUh5bE1vckZTSjl4RHJSMmkyRFdnbW0xanhqZEtOeTNxdUpSWG1MVzVOemFWRnJMV1pjUENoTUJrdV9SV21tWFdLaUt4RVlsV3hEMEFYV3FuUEZMUXRvMEhn?oc=5",
@@ -1410,6 +1420,16 @@
       "date": "2026-12-16T17:45:06+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdVh0cEpSbkUzS2kzbmFWVHlWWXJDckh5SHpSODA2X3JvU0stTTBUWUoxVHlQZF9uaWxQRVNOaGdDc3BGZTY3a3l6OUh5bE1vckZTSjl4RHJSMmkyRFdnbW0xanhqZEtOeTNxdUpSWG1MVzVOemFWRnJMV1pjUENoTUJrdV9SV21tWFdLaUt4RVlsV3hEMEFYV3FuUEZMUXRvMEhn?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times",
+      "desc": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. &nbsp;&nbsp; The New York Times",
+      "date": "2026-12-16T17:16:36+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MUU9PNGdzZ3JsR2VqVjlacmtUVDhZZ1p2cDZKSmpBQW1sY0h3WlEwS0VhaWVSZ1RiVlpEZHhfR0hLZ0xCTllzTTVkMVRhQ1RNdFlyelpyVnlwRE44M0h2RDVmUFhPSWJkTzRsMXlTV1g2dw?oc=5",
@@ -1482,6 +1502,16 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXNILTQweWNBdS16dGFqWkJVb1N0YTUzVTcwdFF0dWhJaExITWFhQ0hON0JNYmsyV1h2R1JaNjNTaWp2LVN1alpQbFRlaGZ0dk93dHo1TFNXUmVVN0NWMDNJazJ0Y1NpM3g4a2NxNUhnRzZBRE16VUs1MkRackpuMU9oLVJTMHNoMTB4YzVuWVRWMnVXZ1FJ?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Lukijalta | Vertaisohjaajia kiitettiin arvokkaasta työstä - Loimaan Lehti",
+      "desc": "Lukijalta | Vertaisohjaajia kiitettiin arvokkaasta työstä &nbsp;&nbsp; Loimaan Lehti",
+      "date": "2026-12-16T14:39:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXNILTQweWNBdS16dGFqWkJVb1N0YTUzVTcwdFF0dWhJaExITWFhQ0hON0JNYmsyV1h2R1JaNjNTaWp2LVN1alpQbFRlaGZ0dk93dHo1TFNXUmVVN0NWMDNJazJ0Y1NpM3g4a2NxNUhnRzZBRE16VUs1MkRackpuMU9oLVJTMHNoMTB4YzVuWVRWMnVXZ1FJ?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjE3UjRQcXBKSk13MTJ4VVh0NzBlQ0o3eHhJbkdnbWtoYmxTVl9EUS12bXhQNzdNcWdRckwxZ1dMdGY0VG1lM19pYzdWVUw0bXpSRDF5Sl9nRVVVbXJmY09DMTZTMXN0WWtQejlva0htREhEazh3V1hWQWJkWFBIakRlLVhBYWNXdFFrNUx2dnE4SDd5dk5BR0NlQnhJTUNrTFVMUmttQlZRbDJqdjdrVlZEUmJCOU1R0gHAAUFVX3lxTFB0Z1BtU0N5ZGl0cE9zcjI1bDBacDdlVkpkV0c0NXB4VUpCVnpCbms3T0RVb05HQk1VSEMyMlhaUVRRYjVJcEJqRGZWV24xVVZZMWkzRjlOMmtaZExSc2hGMnlUNE5HaHplSE9lM200TU9RcG55VWlaVS1rMzRDeGtqd3FlVDBaaHgxX2N5aVN0MzVlOHJiQlR4TURsNlZvRkY4TVA4UWVwSmRRYzRwOUNqcFA4LWRSU01NcmpwSlJ1Vg?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1552,16 +1582,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWGtrVUI3Y3JyZmVQcGlhenBuc1dmZFBFMTVvZlBuQU1FN2IzRTY4aG1Zc01yMGIwQUVxWEhVRnpxTjNpS210S21VSXpmV1hLWWFsaC1NYnVwNG9NXzBnbzdGWjVHT3BPZWVlNDh4YmY0dmdrdUU3Q3RRczlNRnhUeXFaMHByR3U3RUxqYjRNb085dVBVYjVQYW5pMjA1SmJqVC1IOEotamRMUkU4cFVEZmt3?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
-      "desc": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ &nbsp;&nbsp; The New York Times",
-      "date": "2026-12-16T11:37:56+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5"
-    },
-    {
       "id": "https://yle.fi/a/74-20262400?origin=rss",
       "cat": "Tampere",
       "icon": "🏙️",
@@ -1630,16 +1650,6 @@
       "date": "2026-12-16T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXZMV1B0Xy1BazFQZllETnhpc2h0R1BEUkF4amxGcTh6NzlXTWFENFk4d3ZTS3RRbXJ5V0NoRWpiTUNzX3ktUVo3c3VXbWtBRDB2QnNUWC1OVHFYMXpfbEtXV2FrUTBRTS01Z2hqYUN5cmtMMnFVbjM3ZkV1dUxUeUs1eHRZOGswM2RqVFRZT2xqenViY2FDZTNuR2NyTzVGcl9XS2lGbjMyUGc?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbnVnVWFra000dkQtM3BfMFlqZy1RcGtXYnJBcUFDcGdYTDg0aVJtM2ZvZDRiTFEtcnMzcnRwWER0clpEY0RrNm1WVUlRUThnNHFBeXh1cjY1OE95RVdOS19pXzd1VHVDeHhqRmQ4MHM?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "More than exercise: social identity and loneliness as hypothesized pathways linking group-based sport to quality of life in older adults - Frontiers",
-      "desc": "More than exercise: social identity and loneliness as hypothesized pathways linking group-based sport to quality of life in older adults &nbsp;&nbsp; Frontiers",
-      "date": "2026-12-16T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbnVnVWFra000dkQtM3BfMFlqZy1RcGtXYnJBcUFDcGdYTDg0aVJtM2ZvZDRiTFEtcnMzcnRwWER0clpEY0RrNm1WVUlRUThnNHFBeXh1cjY1OE95RVdOS19pXzd1VHVDeHhqRmQ4MHM?oc=5"
     },
     {
       "id": "https://yle.fi/a/74-20262286?origin=rss",
@@ -1792,16 +1802,6 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/15/vammaisneuvoston-esteettomyyspalkinto-mikko-ala-kapeelle-ja"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjhGWndOOHZ2ZEpCa1R1TTRsZmpaRzNNMm40TkV1dHV5RnBwWjY4TE1zc1IzTXhOSlR0X090WGtuYlBkRS12aGlzak5xX1RFaGNpYTVYWXRER0Z6bERCY3Q0SVEwdFJOZnppY094R0hDc3VIZmNnbDhPYWFrSEZXYkJjWmNSMEhhSW9HWmQ3NGFuZW9RQnFCcS1ITTh6TVBlQmI5dHZR?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "New baseball field turf unveiled at Pharr Sports Complex - ValleyCentral.com",
-      "desc": "New baseball field turf unveiled at Pharr Sports Complex &nbsp;&nbsp; ValleyCentral.com",
-      "date": "2026-12-15T15:11:31+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjhGWndOOHZ2ZEpCa1R1TTRsZmpaRzNNMm40TkV1dHV5RnBwWjY4TE1zc1IzTXhOSlR0X090WGtuYlBkRS12aGlzak5xX1RFaGNpYTVYWXRER0Z6bERCY3Q0SVEwdFJOZnppY094R0hDc3VIZmNnbDhPYWFrSEZXYkJjWmNSMEhhSW9HWmQ3NGFuZW9RQnFCcS1ITTh6TVBlQmI5dHZR?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGQ2R2xxZUhxSGZlQjJfbWJLOFdvcmVJV0JEREd3NUFtNzl1OXRLTG5NUXA0bHB3eW9tMFVSeXJwOGFsdE44UHV1MF8yLUFjWDB2VG5KN0QwdXhtZ2IzcnA2N2tmX2dzS3V0NFFhVTBMN2thSVpKcFNDazFJaWV3LS10eU5MNjlzM0FqM3ZIVldUUk91LU1qYkZJZ0lxUlZQZV80eWxyZXM5dw?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1892,6 +1892,16 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHRBNFk3SWNzQkpXSFQxdnBTOEd5ejhKRmZ2MndiUHc4VXpTR2xVRkFjdzJncUJDYmFQakQ5bll1LWZ3NllvVl84WlIzMkcwSTJkckhld1FPS3V5WFZyanNUQk9DSmdNMzUxUWhGSzFaSnpidFNMQi1uNE5GWFF1emg2TDBEaEhNS0FFdVJLa1Y3N3ZnSUZJLTZJQllheGktUlpzLTVjVVJraUx6M2pRYUtsVDMyNWU4RmlhaE1aSTVhSjN6?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFJZUTVhQ2ZyQ1NNOTdFNUFXc3pXMTMzclFBaUFYcloyNTFIaGI1YUQzSi1lRDJVMVN5NDUtUmxNTGUzM1o2OE96aTFNZF83NUtrdTh1Yk14ODNxNF91cHYzeEdRTzNYclkwRTRGdkI3Xzl2UjIzY2VZRjJNaV84eWRBSVFxdmxOc1dNVjltbDBVOE5JTVJrQ01Lc2I1aU1TczB0eXJ0WWFWMndtc2x4X1NyME93OUlrdmw4eWlvc2dsVGF5UWJMTFpn?oc=5",
+      "cat": "Liikunta-ala",
+      "icon": "🏟️",
+      "title": "Scheels commits $350,000 to Rochester’s new sports complex in latest naming-rights agreement - Post Bulletin",
+      "desc": "Scheels commits $350,000 to Rochester’s new sports complex in latest naming-rights agreement &nbsp;&nbsp; Post Bulletin",
+      "date": "2026-12-15T01:02:25+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFJZUTVhQ2ZyQ1NNOTdFNUFXc3pXMTMzclFBaUFYcloyNTFIaGI1YUQzSi1lRDJVMVN5NDUtUmxNTGUzM1o2OE96aTFNZF83NUtrdTh1Yk14ODNxNF91cHYzeEdRTzNYclkwRTRGdkI3Xzl2UjIzY2VZRjJNaV84eWRBSVFxdmxOc1dNVjltbDBVOE5JTVJrQ01Lc2I1aU1TczB0eXJ0WWFWMndtc2x4X1NyME93OUlrdmw4eWlvc2dsVGF5UWJMTFpn?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc2ZaZC1LQm12S3l1UTkzV1B2N3pXNzVoV1NpOGdNeXlfSlFmVHFFWTBUdjJUVS1mcGI4TW9aVVNpcEViXzdvMkRRVXJteEhlcDhXUkFMRGhubldGajFNY0hQME5FOEtiWGJicHRJSXhaU1JZYVZrS3RkOVpkR0U1SWNISjJPN2VHZ0pUbWFNN3RCbVhoMWtBdnJyLVdOSkE5T3BxblNhTVFMUG1UOUxpNDRGbnB6QnFua1BfdDhodFljalRZRDRF?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1960,6 +1970,16 @@
       "date": "2026-12-14T14:20:06+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5NbXNtalJ1U0RHNlUxd3EyZWQ5R2dSa0pMc2xWWG1jNVhWVGpxVXdfZkM4NUtsWTA2VzV5bUxqMTd0UQ?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekZUNHZ0T1NRdmVYRnZpVzg3a2NaZEpIc1BSLWJBT193cnVSVW1MbnNFdUM4OF9TUUdqam40eEZqT1JvNTRtZEY3cmEyLWtjbzljQ2Y0bnJrMkZOcVA4SUhvcnRFdVNJcWxTR1ppQlBuZDl5U2JseUtpWW5BZk1aVXl5SzlUQjRwTUxsWjlxNXh2N0cxSi1oTktaa1dpdDBYczFGb0VkYTlndXlJWEJFUHF6SXd4M29B?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Lauri Suomela: Tekoäly haastaa perinteiset menetelmät robottien navigoinnissa - www.tuni.fi",
+      "desc": "Lauri Suomela: Tekoäly haastaa perinteiset menetelmät robottien navigoinnissa &nbsp;&nbsp; www.tuni.fi",
+      "date": "2026-12-14T13:37:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekZUNHZ0T1NRdmVYRnZpVzg3a2NaZEpIc1BSLWJBT193cnVSVW1MbnNFdUM4OF9TUUdqam40eEZqT1JvNTRtZEY3cmEyLWtjbzljQ2Y0bnJrMkZOcVA4SUhvcnRFdVNJcWxTR1ppQlBuZDl5U2JseUtpWW5BZk1aVXl5SzlUQjRwTUxsWjlxNXh2N0cxSi1oTktaa1dpdDBYczFGb0VkYTlndXlJWEJFUHF6SXd4M29B?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/14/liikennevalot-kayttoon-hatanpaan-valtatien-ja-jokikadun-risteyksessa",
@@ -2170,16 +2190,6 @@
       "date": "2026-12-13T05:48:12+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxVzVvMXdHZ0xGNFVlRkZFUjNFeWV2VWt6NU9OR3Nla1JDdFFMLWcwZF8ybnBTdE1sTXFIVEhGRDZ0Y0s3UEhhZzdpa09SQXc2YVl0NEg2R2sybE9jWVJqU21RbkpzVXljX0hmaFMzdw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUVhyRjdiWkQwZ0stMGt4anQ0REdEbE1aUWVQRVlXVWUySC1Ta0trYkZZRkdBT0pESHlCSGdMQnA5dmUyb2xtLV92SzF6Z3BGYUExUFh0YUFnTUhiSFFKVjJSb3Fqbk5fTmtKRnZJeHZDSW1xdFl0M3QzWlFEcXJvRk5uazQzNTNDUUdPekFsTkFpc002R0JBU3dlMzlFYU82UnVGMEJXc2hheUg3czREb1kwbWV2ZEJSMldzY1AtUW5TQUtUWG5PU0ZnYlNmcWdwU0N5VFV0NW85bE5yYzB4dUxqZG0zVmt1VktjNlhXb2RLWWdTWWYtZDJYUldQVzg?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Anthropicin tutkijat: nykytahdilla tekoäly ohittaa älykkäimmätkin ihmiset useimmissa kognitiivisissa tehtävissä vuoden 2028 loppuun mennessä - Mobiili.fi",
-      "desc": "Anthropicin tutkijat: nykytahdilla tekoäly ohittaa älykkäimmätkin ihmiset useimmissa kognitiivisissa tehtävissä vuoden 2028 loppuun mennessä &nbsp;&nbsp; Mobiili.fi",
-      "date": "2026-12-12T12:47:00+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUVhyRjdiWkQwZ0stMGt4anQ0REdEbE1aUWVQRVlXVWUySC1Ta0trYkZZRkdBT0pESHlCSGdMQnA5dmUyb2xtLV92SzF6Z3BGYUExUFh0YUFnTUhiSFFKVjJSb3Fqbk5fTmtKRnZJeHZDSW1xdFl0M3QzWlFEcXJvRk5uazQzNTNDUUdPekFsTkFpc002R0JBU3dlMzlFYU82UnVGMEJXc2hheUg3czREb1kwbWV2ZEJSMldzY1AtUW5TQUtUWG5PU0ZnYlNmcWdwU0N5VFV0NW85bE5yYzB4dUxqZG0zVmt1VktjNlhXb2RLWWdTWWYtZDJYUldQVzg?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWxZcWE2N05JOHM3bzc2T2Uzc08wd1NmWVAtbUlLZUhyU1dsUkg4bFNYbUtINndsbDM0SUtZbEVFLWxpMjdvTlgwUGJkblJnb2hsUnpscTJLZUY2WC1rTUhWcDRqdTdZc19WUExGSTUtenRWXzc5VlBZOFB3aW5HOTgyQXpkQm1V?oc=5",
@@ -2490,16 +2500,6 @@
       "date": "2026-12-08T19:08:12+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFV2Ylkxa1VKVGQzTWJsMlREckktU2g2Skg2RE5IZFdyMG9sM1dhQ2w0eUN2WUxUdGttTGN4c1FGbk9qaWZ2NkhVM01EQ0xUZGk1b24zalJfS2RieTBmQVFEeVQ4TjY1TTVWWWVhTWRTc0RVbFlXQVdTUGRmaTl1WDM5aUoyLS1TdURXYw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmVCQ0VBemJONWxYYzQwS3JxVGEtTk1sdUxkdF95STlPWTBnSjNrRnV2MlBqR0Y0c1hYeHpxUC1Ed05UWWhGUXZhT2pkc3o2Mnh2NThjYWxhaGpOUDZXSFRxWjYtV0ZPZkdLUzJZamgyVXdBWTRSYmlRa29nalBTZGFRRnhQRFJWcUNXaVhVZmQzQQ?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "SOCCER 5 KICKS OFF IN FORT WORTH - EVERMAN, TEXAS - Yahoo Finance",
-      "desc": "SOCCER 5 KICKS OFF IN FORT WORTH - EVERMAN, TEXAS &nbsp;&nbsp; Yahoo Finance",
-      "date": "2026-12-08T19:08:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmVCQ0VBemJONWxYYzQwS3JxVGEtTk1sdUxkdF95STlPWTBnSjNrRnV2MlBqR0Y0c1hYeHpxUC1Ed05UWWhGUXZhT2pkc3o2Mnh2NThjYWxhaGpOUDZXSFRxWjYtV0ZPZkdLUzJZamgyVXdBWTRSYmlRa29nalBTZGFRRnhQRFJWcUNXaVhVZmQzQQ?oc=5"
     }
   ],
   "sources": [
@@ -2521,7 +2521,7 @@
       "name": "Yle",
       "category": "Tampere",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "reason": ""
     },
     {
@@ -2563,7 +2563,7 @@
       "name": "Google Uutiset",
       "category": "Liikunta-ala",
       "ok": true,
-      "count": 16,
+      "count": 18,
       "reason": ""
     },
     {
