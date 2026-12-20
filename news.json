@@ -1,11 +1,71 @@
 {
-  "updated": "2026-12-20T18:39:56.313872+00:00",
+  "updated": "2026-12-20T20:43:36.003620+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20263378?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Dallas Starsin Mikko Rantanen on vähintään viikon sivussa",
+      "desc": "Rantanen loukkaantui ottelussa Winnipegiä vastaan.",
+      "date": "2026-12-20T22:39:54+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263378?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263373?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "TPS, HIFK ja Kiekko-Espoo ovat varmoja siitä, että uusi sarja alkaa jo ensi vuonna: ”Emme näe sille mitään estettä”",
+      "desc": "Uuden sarjamallin kanssa ulos tulleet jääkiekkoseurat kertovat, miksi he pistäisivät kotimaisen pääsarjajääkiekon kokonaan uusiksi.",
+      "date": "2026-12-20T22:19:48+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263373?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263376?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Kommentti: Vielä ei kannata varailla uuteen liigaan kausikortteja",
+      "desc": "SM-liigan kapinalliset ovat oikealla asialla, mutta toteutukseen on pitkä matka, uskoo Yle Urheilun jääkiekkotoimittaja Tommi Seppälä.",
+      "date": "2026-12-20T21:29:53+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263376?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263377?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "SpaceX yrittää saada koko kantoraketin talteen",
+      "desc": "Kantoraketin talteenottoa oli tarkoitus yrittää myös edellisellä koelennolla, mutta suunnitelma hylättiin.",
+      "date": "2026-12-20T21:29:42+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263377?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263374?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "SM-liigan puheenjohtaja pettyneenä uuden sarjan suunnitelmista: ”Kunnioitus sitten kesti näin pitkään”",
+      "desc": "Kuuden SM-liigaseuran ilmoitus käynnisti jälleen repivän keskustelun sarjajärjestelmän tulevaisuudesta. Asia tuli usealle seuralle täytenä yllätyksenä.",
+      "date": "2026-12-20T21:20:52+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263374?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263375?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Manchester United valahti jumbosijalle Valioliigassa – sarjakärki Arsenal juhli voittoa",
+      "desc": "Unitedilla on koossa 11 pistettä, kun sen yläpuolella Ipswich ja Palace ovat 12 pisteessä.",
+      "date": "2026-12-20T21:09:44+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263375?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20263361?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Etelä-Suomeen tulee harmaa joulu, pohjoisessa lumipeite vahvistuu",
+      "title": "Etelä-Suomi jää ilman valkeaa joulua – lauha ja pilvinen sää voi jatkua viikkokausia",
       "desc": "Etelä-Suomessa joulua vietetään harmaassa kelissä. Pohjois-Suomessa lunta voi sataa alkuviikosta jopa 10 senttimetriä.",
       "date": "2026-12-20T20:17:05+02:00",
       "source": "Yle",
@@ -25,7 +85,7 @@
       "id": "https://yle.fi/a/74-20262248?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
-      "title": "Löysitkö villasukat pysäkiltä? Se saattoi olla lahja tuntemattomalta",
+      "title": "Maalatut kivet saivat seuraajan: nyt bongaillaan kätkettyjä neuleita",
       "desc": "Huippusuosittu kivien piilottelu on saanut rinnalleen pehmeämmän version.",
       "date": "2026-12-20T19:58:57+02:00",
       "source": "Yle",
@@ -83,8 +143,8 @@
     },
     {
       "id": "https://yle.fi/a/74-20263369?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
+      "cat": "Urheilu",
+      "icon": "🏒",
       "title": "Jääkiekon sarjauudistuksessa kuohuu taas: kuusi SM-liigaseuraa ilmoitti rakentavansa oman uuden sarjan",
       "desc": "HIFK, Jokerit, Kiekko-Espoo, Tappara, TPS ja JYP tiedottivat sunnuntaina, että he ovat mukana syksyllä 2027 alkavassa uudessa sarjassa.",
       "date": "2026-12-20T18:16:58+02:00",
@@ -352,16 +412,6 @@
       "url": "https://yle.fi/a/74-20263251?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20263331?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Mikko Rantanen loukkaantui – McDavid 1 300 tehopisteen rajapyykkiin",
-      "desc": "Dallas Starsin suomalaispelaajat kokivat synkän illan Winnipegin vieraspelissä. Montreal Canadiens puolestaan taikoi Minnesotassa varhaisen jouluihmeen.",
-      "date": "2026-12-20T06:56:04+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263331?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20261902?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -432,36 +482,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZnhhemhzakJ6akhlQ0FYSlR2czY1WG9FRXZSU0tMa1V5VEtCSWtKdElRc0J0aWxmdHJjX25ESXlMS0tadTJYM0lBMnJwS1AyVUxQUWoyUHB1QQ?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20263326?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Florida voitti Calgaryn – Anton Lundell pudotti hanskat",
-      "desc": "Aleksander Barkov syötti Floridan neljännen maalin. Florida voitti Calgaryn lukemin 4–1.",
-      "date": "2026-12-19T23:05:45+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263326?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263325?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Alisa Vainio kommentoi valmennuskuvioitaan ja kiitteli entistä valmentajaansa Jarmo Viskaria",
-      "desc": "Vainio kirjoitti, että hän vastaa omasta harjoittelukokonaisuudestaan yhdessä ympärillä olevan tiiminsä tukemana.",
-      "date": "2026-12-19T22:45:45+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263325?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263322?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Erling Haaland osui kahdesti Cityn voitossa – Liverpool voitti Tottenhamin Cody Gakpon maaleilla",
-      "desc": "Manchester City voitti Hullin 2–1. Liverpool voitti Tottenhamin samoin lukemin.",
-      "date": "2026-12-19T21:27:44+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263322?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20263321?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -500,16 +520,6 @@
       "date": "2026-12-19T20:05:02+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20262469?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263320?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Lukko voitti Ilveksen kärkikamppailussa – suihkukomennus toisessa erässä oli ratkaisevassa roolissa",
-      "desc": "Lukon Felix Robert teki ottelussa kaksi maalia. Ässät taipui kotonaan Kiekko-Espoolle maalein 1–3.",
-      "date": "2026-12-19T19:51:14+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263320?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20263152?origin=rss",
@@ -622,16 +632,6 @@
       "url": "https://yle.fi/a/74-20263074?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20263292?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Dyyni: Osa kolme -elokuvan ensi-iltanäytökset Kiinassa peruttu – syynä mahdollisesti dalai-laman innoittama asu",
-      "desc": "Avaa alkuperäinen julkaisu lukeaksesi lisää.",
-      "date": "2026-12-19T10:18:37+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263292?origin=rss"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR1ZmbmctTERZNVhRYUcxdnBLdDVybWFvQVBkOGRHLUVrbXhSLUc2WTQwMjhmbGh2OExSZlF0Y3YtNVFwNmxodk9oXzBZZ296blV5aURsbTEzN2NZT2VDdUtsRDFkd0RvSUx4WWJjZmNlbzVFSndIR05nUXByaF9ySXJoWW5CNmE1V0U1bDhDR3ZFRWlaWHc?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -650,6 +650,16 @@
       "date": "2026-12-19T08:08:17+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WVEhvRl9vZzF6aURRdzM5MG9UOFV1OFJvV3FsUGpzWno5YlZTeHQyM1BZV0FueXdWWEdtY2hITkJmQQ?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Someöyhöttäjät tarttuvat Venäjän syöttiin – tekoälyllä voi olla karmeita seurauksia - Yle",
+      "desc": "Someöyhöttäjät tarttuvat Venäjän syöttiin – tekoälyllä voi olla karmeita seurauksia &nbsp;&nbsp; Yle",
+      "date": "2026-12-19T06:30:35+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WVEhvRl9vZzF6aURRdzM5MG9UOFV1OFJvV3FsUGpzWno5YlZTeHQyM1BZV0FueXdWWEdtY2hITkJmQQ?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
@@ -1132,14 +1142,14 @@
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/16/tammerkosken-valiaikainen-silta-suljetaan-toistaiseksi"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW9rYldZVzZ5VUU0YmxGRmFKejRpQzMzZlVNb052VEY5MW1qendDc0FyUDRicTVsN0JmYWlPME9GZUl5VHpSaVh1UHBOQ2JwSjJuUlZjeDliNUQzMUZrTlZXcURzSXVGd1Z5U1N2MlduRXJEcWFWYkNnZFY2MzV2Xzhzb3VqaHVRZkRF?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1PUXN0dWRsT0pBNXk5WWVsVEhmV0c5SVBqdHBVaE5qSWFpQUZWSE82OHRNZksweU1CZ1VUNDVpR0VDVDFlV0psTHUydVl2V2xrZ194WlZEd3VoVW1qWGdPZ0xGaVI5eVF2V1IzUE9IOEJCYnVxakdFcFNNWWdha250VC00WEJwYlZBZ1ZTTkZkMUk4S19iTU1R?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
-      "title": "The Comments on Your Social Media Ads Are Costing You Money - Harvard Business Review",
-      "desc": "The Comments on Your Social Media Ads Are Costing You Money &nbsp;&nbsp; Harvard Business Review",
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized. - Harvard Business Review",
+      "desc": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized. &nbsp;&nbsp; Harvard Business Review",
       "date": "2026-12-16T17:50:05+00:00",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQW9rYldZVzZ5VUU0YmxGRmFKejRpQzMzZlVNb052VEY5MW1qendDc0FyUDRicTVsN0JmYWlPME9GZUl5VHpSaVh1UHBOQ2JwSjJuUlZjeDliNUQzMUZrTlZXcURzSXVGd1Z5U1N2MlduRXJEcWFWYkNnZFY2MzV2Xzhzb3VqaHVRZkRF?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONG1PUXN0dWRsT0pBNXk5WWVsVEhmV0c5SVBqdHBVaE5qSWFpQUZWSE82OHRNZksweU1CZ1VUNDVpR0VDVDFlV0psTHUydVl2V2xrZ194WlZEd3VoVW1qWGdPZ0xGaVI5eVF2V1IzUE9IOEJCYnVxakdFcFNNWWdha250VC00WEJwYlZBZ1ZTTkZkMUk4S19iTU1R?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXlpT0Z3eE5lSWJ3d3hqQWpsbmFYVE9aMEhxcl9DeGJDTmQ5LVFTWTBqeDVYcDNGSWZtWDRXSmlOZ280Zl9Fd2JpTml2QWY2Q01xX3JaNFQ3SnhGbUNMTDhYTC1rNjQxQmJkVWF6T1RlcVE5N2NlQnZ2cGxGQS1qVGJYbGNkOXhSdlFleWlUekcyZWxCc05uTmNJUEdTd1d0OHJCaGFVa0gxSzlZMkdUWWVxUDZQbklzOEZpNDVB?oc=5",
@@ -1160,16 +1170,6 @@
       "date": "2026-12-16T15:40:10+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MUU9PNGdzZ3JsR2VqVjlacmtUVDhZZ1p2cDZKSmpBQW1sY0h3WlEwS0VhaWVSZ1RiVlpEZHhfR0hLZ0xCTllzTTVkMVRhQ1RNdFlyelpyVnlwRE44M0h2RDVmUFhPSWJkTzRsMXlTV1g2dw?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWtvSWpzSl9XUEZTU0xKSHptWEJOaUxWcU9ORFo0RE1NWndMVG9BekEwc21HN2k2bGpLWllJQmZvSHZ1enF6REhBMXRJNjZjQmlvdGN0VlNqYWJJOU1JRFpQUDFCMUhtdHQ4NFVwUjZneWM3QUZNeXh4bnVra0phSzdKVGpjZTduWHRpOEVuSEJEMW9BZ3NWOE51YmVrYldlZHc?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts - Fierce Biotech",
-      "desc": "Nvidia-backed Terray pulls in $157M series C to fuel AI drug discovery efforts &nbsp;&nbsp; Fierce Biotech",
-      "date": "2026-12-16T15:30:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWtvSWpzSl9XUEZTU0xKSHptWEJOaUxWcU9ORFo0RE1NWndMVG9BekEwc21HN2k2bGpLWllJQmZvSHZ1enF6REhBMXRJNjZjQmlvdGN0VlNqYWJJOU1JRFpQUDFCMUhtdHQ4NFVwUjZneWM3QUZNeXh4bnVra0phSzdKVGpjZTduWHRpOEVuSEJEMW9BZ3NWOE51YmVrYldlZHc?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmhDOFpkNEJnaG9WMFk4aWxmUnVpTl9OZjNTU3R4TVZad3g4WW5HREgxcVNTbWdRb05haFFPNGp5QVF1ZVQzdVZNTkpaZkxjUHFOTF9TRVQtWFBjT0NTMEZhR2hiTWZlUGwxTGt2SDZUQ2Q1UGxqdWVxRFNFcGM4NWxYdkJWSlpxd1JWUjc1Vk1LVk1HeXV3Vw?oc=5",
@@ -1280,16 +1280,6 @@
       "date": "2026-12-16T13:00:03+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2xWaFpqWlE4cVFIYVlmX2dhVlJJbFB1dmJNWW8xR2FtcFNkVEh2alZ1VVhTXzRRckJkaktUZzd1MzJVRUdUUHpibEIyRUxCZXB2QURpcFg3NFlVSk1IZzlfdGdtS1VvRnVMZ0ZqOFl0ajFMVEs1TVZJR3JkNlJId2YxVGNvX0c0N2k0NW5wTQ?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWGtrVUI3Y3JyZmVQcGlhenBuc1dmZFBFMTVvZlBuQU1FN2IzRTY4aG1Zc01yMGIwQUVxWEhVRnpxTjNpS210S21VSXpmV1hLWWFsaC1NYnVwNG9NXzBnbzdGWjVHT3BPZWVlNDh4YmY0dmdrdUU3Q3RRczlNRnhUeXFaMHByR3U3RUxqYjRNb085dVBVYjVQYW5pMjA1SmJqVC1IOEotamRMUkU4cFVEZmt3?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Tehostaako tekoäly luovaa työtä vai uhkaako se työn merkityksellisyyttä? - www.tuni.fi",
-      "desc": "Tehostaako tekoäly luovaa työtä vai uhkaako se työn merkityksellisyyttä? &nbsp;&nbsp; www.tuni.fi",
-      "date": "2026-12-16T12:06:06+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWGtrVUI3Y3JyZmVQcGlhenBuc1dmZFBFMTVvZlBuQU1FN2IzRTY4aG1Zc01yMGIwQUVxWEhVRnpxTjNpS210S21VSXpmV1hLWWFsaC1NYnVwNG9NXzBnbzdGWjVHT3BPZWVlNDh4YmY0dmdrdUU3Q3RRczlNRnhUeXFaMHByR3U3RUxqYjRNb085dVBVYjVQYW5pMjA1SmJqVC1IOEotamRMUkU4cFVEZmt3?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aV3B5dHpacEs2X0ZuTEdxX251LUxjM1Z0eFh3OXJnR0ZRSDZYblJVaGNoWHdkYi1nSG5TLUZ0U3hpR25qM1JVdXQwdUNaU0FjbksybzNTSUtLWUZUek1v?oc=5",
@@ -1452,16 +1442,6 @@
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4tc2p0aEZGUTZSWXZhOEtMb0QxWmFGNkRhUkFVYlI2cjgwMzFjSTdLcUpINjNnZWlaV2gxV3Bfb3JhUQ?oc=5"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EZUFGVEFuTEstcjlQeGdrWS1WVDM4S0pEbl8taUdzMEc1elpZTmVZTno4YTlrOG5oV0J0aTlYbzJwQQ?oc=5",
-      "cat": "Tekoäly",
-      "icon": "🤖",
-      "title": "Professori ihmettelee Stubbin puheita tekoälykatastrofista - Yle",
-      "desc": "Professori ihmettelee Stubbin puheita tekoälykatastrofista &nbsp;&nbsp; Yle",
-      "date": "2026-12-15T17:46:51+00:00",
-      "source": "Google Uutiset",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1EZUFGVEFuTEstcjlQeGdrWS1WVDM4S0pEbl8taUdzMEc1elpZTmVZTno4YTlrOG5oV0J0aTlYbzJwQQ?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA2bDA3cjRxQ1hEcy0xb0tTb01VbUhiZGRYWUdaVUVwcUxITXVEaGtkbXlVQVJHZldmTXZRd0FQNDlWZw?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -1570,6 +1550,16 @@
       "date": "2026-12-15T05:15:00+00:00",
       "source": "Google Uutiset",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaHRBNFk3SWNzQkpXSFQxdnBTOEd5ejhKRmZ2MndiUHc4VXpTR2xVRkFjdzJncUJDYmFQakQ5bll1LWZ3NllvVl84WlIzMkcwSTJkckhld1FPS3V5WFZyanNUQk9DSmdNMzUxUWhGSzFaSnpidFNMQi1uNE5GWFF1emg2TDBEaEhNS0FFdVJLa1Y3N3ZnSUZJLTZJQllheGktUlpzLTVjVVJraUx6M2pRYUtsVDMyNWU4RmlhaE1aSTVhSjN6?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84LVlaX3pXMlNEd1hOemJIakRVWk5uUGk0UF94YnE0YkxLUTV0R3UwQXZYeWhlUmxYSllqMnJaelRVNlc4aUVKal8tMV80NjJLbmlGNVYyN20?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Tekoäly hallitsee pörssejä myös ensi vuonna – \"Sama asia kuin sähkö olisi keksitty uudestaan\" - Keskisuomalainen",
+      "desc": "Tekoäly hallitsee pörssejä myös ensi vuonna – \"Sama asia kuin sähkö olisi keksitty uudestaan\" &nbsp;&nbsp; Keskisuomalainen",
+      "date": "2026-12-15T03:00:00+00:00",
+      "source": "Google Uutiset",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84LVlaX3pXMlNEd1hOemJIakRVWk5uUGk0UF94YnE0YkxLUTV0R3UwQXZYeWhlUmxYSllqMnJaelRVNlc4aUVKal8tMV80NjJLbmlGNVYyN20?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFJZUTVhQ2ZyQ1NNOTdFNUFXc3pXMTMzclFBaUFYcloyNTFIaGI1YUQzSi1lRDJVMVN5NDUtUmxNTGUzM1o2OE96aTFNZF83NUtrdTh1Yk14ODNxNF91cHYzeEdRTzNYclkwRTRGdkI3Xzl2UjIzY2VZRjJNaV84eWRBSVFxdmxOc1dNVjltbDBVOE5JTVJrQ01Lc2I1aU1TczB0eXJ0WWFWMndtc2x4X1NyME93OUlrdmw4eWlvc2dsVGF5UWJMTFpn?oc=5",
@@ -1700,6 +1690,16 @@
       "date": "2026-12-14T11:25:19+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/14/haku-kulttuurin-valitiloihin-aukeaa-maanantaina-1412"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTkIzRnBiWEYyVnBxWWVyTmpoUEtYNm5aSl92SFN2aHZxSmxuQ3RNbkhhdGhNV0dtQ2NVTnBOa0I3aFVxM1RfVS0zeVVqX1FkamM4SlhuUEdvX250cWRSblNSU21yTVMtMWFOQnJ0b0l6WkgwZFhIRTVIVGpabE5kSWNYZ0N0R1k?oc=5",
+      "cat": "Tekoäly",
+      "icon": "🤖",
+      "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. - The New York Times",
+      "desc": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. &nbsp;&nbsp; The New York Times",
+      "date": "2026-12-14T10:03:39+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTkIzRnBiWEYyVnBxWWVyTmpoUEtYNm5aSl92SFN2aHZxSmxuQ3RNbkhhdGhNV0dtQ2NVTnBOa0I3aFVxM1RfVS0zeVVqX1FkamM4SlhuUEdvX250cWRSblNSU21yTVMtMWFOQnJ0b0l6WkgwZFhIRTVIVGpabE5kSWNYZ0N0R1k?oc=5"
     },
     {
       "id": "https://www.tampere.fi/ajankohtaista/2026/12/14/hangasniemeen-ja-kintulammin-kirkkokivelle-paasee-tulistelemaan",
