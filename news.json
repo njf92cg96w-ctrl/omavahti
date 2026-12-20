@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-20T16:47:42.414876+00:00",
+  "updated": "2026-12-20T18:39:56.313872+00:00",
   "items": [
+    {
+      "id": "https://yle.fi/a/74-20263361?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Etelä-Suomeen tulee harmaa joulu, pohjoisessa lumipeite vahvistuu",
+      "desc": "Etelä-Suomessa joulua vietetään harmaassa kelissä. Pohjois-Suomessa lunta voi sataa alkuviikosta jopa 10 senttimetriä.",
+      "date": "2026-12-20T20:17:05+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263361?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263364?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Janna Jyrkinen, 19, säteili onnesta taitoluistelun SM-kisoissa ja muisteli vaikeuksiaan: ”En ollut missään”",
+      "desc": "Suomalaisia sykähdyttänyt Janna Jyrkinen on palannut upeasti huipulle. Suomi lähettää taitoluistelun EM-kisoihin iskukykyisen joukkueen.",
+      "date": "2026-12-20T20:14:07+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263364?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20262248?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Löysitkö villasukat pysäkiltä? Se saattoi olla lahja tuntemattomalta",
+      "desc": "Huippusuosittu kivien piilottelu on saanut rinnalleen pehmeämmän version.",
+      "date": "2026-12-20T19:58:57+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20262248?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263310?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Riikka Räisänen oli tienraivaaja, joka rikkoi lasikattoja ja uudisti journalismia",
+      "desc": "Torstaina menehtyneen Ylen päätoimittajan kädenjälki näkyy vahvasti suomalaisessa uutisjournalismissa. Hän toimi myös esikuvana monille journalisteille.",
+      "date": "2026-12-20T19:31:16+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263310?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263372?origin=rss",
+      "cat": "Suomi ja maailma",
+      "icon": "🌍",
+      "title": "Avengers: Doomsday rikkoo ennätyksiä kehnoista arvioista huolimatta",
+      "desc": "Elokuva on saanut vahvan avauksen Suomessakin.",
+      "date": "2026-12-20T19:30:59+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263372?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20247439?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Eero Hirvonen piilotti olympiamitalinsa laatikkoon – kahdeksan vuoden korpivaellus opetti jotain tärkeää",
+      "desc": "Eero Hirvoselle menestys tuli mahdolliseksi vasta, kun hän oppi päästämään irti tulospaineista. Nyt hän on kaksinkertainen olympiamitalisti.",
+      "date": "2026-12-20T19:05:34+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20247439?origin=rss"
+    },
+    {
+      "id": "https://yle.fi/a/74-20263371?origin=rss",
+      "cat": "Urheilu",
+      "icon": "🏒",
+      "title": "Eduard Hallbergille kauden ensimmäinen podium todella yllättävällä tavalla – kilpakumppani luopui kakkossijastaan",
+      "desc": "Antoine Azzolin ilmoitti FIS:lle luopuvansa kakkossijastaan. Näin Hallberg nousi kolmanneksi.",
+      "date": "2026-12-20T18:55:50+02:00",
+      "source": "Yle",
+      "url": "https://yle.fi/a/74-20263371?origin=rss"
+    },
     {
       "id": "https://yle.fi/a/74-20261760?origin=rss",
       "cat": "Suomi ja maailma",
@@ -16,7 +86,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Jääkiekon sarjauudistuksessa kuohuu taas: kuusi SM-liigaseuraa ilmoitti rakentavansa oman uuden sarjan",
-      "desc": "HIFK, Jokerit, Kiekko-Espoo, Tappara, TPS ja JYP tiedottivat sunnuntaina, että he ovat mukana vuonna 2027 alkavassa uudessa sarjassa.",
+      "desc": "HIFK, Jokerit, Kiekko-Espoo, Tappara, TPS ja JYP tiedottivat sunnuntaina, että he ovat mukana syksyllä 2027 alkavassa uudessa sarjassa.",
       "date": "2026-12-20T18:16:58+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263369?origin=rss"
@@ -30,16 +100,6 @@
       "date": "2026-12-20T17:59:17+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263061?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263359?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Suomen tuulivoima takkuaa nyt, kun lavat jäätyvät – kestoa on vaikeaa ennustaa",
-      "desc": "Turbiinien lapoihin kertyvä jää voi hidastaa tai jopa pysäyttää turbiinin tuotannon.",
-      "date": "2026-12-20T17:30:26+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263359?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20257755?origin=rss",
@@ -73,23 +133,13 @@
     },
     {
       "id": "https://yle.fi/a/74-20263366?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
+      "cat": "Urheilu",
+      "icon": "🏒",
       "title": "MTV: Antti Niemi kuoli tapaturman seurauksena",
       "desc": "Antti Niemi menehtyi tapaturmaisesti Vantaan kodissaan.",
       "date": "2026-12-20T16:23:48+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263366?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263358?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Naruton luoja palaa piirtämään mangaa 12 vuoden tauon jälkeen",
-      "desc": "Hollywood-elokuvan valmistelu innosti Masashi Kishimoton palaamaan sarjan pariin.",
-      "date": "2026-12-20T15:51:55+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263358?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20263357?origin=rss",
@@ -122,16 +172,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RUWJXY182OVpjeUU4Q3pXdUN6d200MnMxX3hoMmptYlYwenVsX1dwYU8tTFNrbEJxdUdFbDRZcHhCazg4eU1qQ1NISlR4b1lhRUxVRW5uRi1WZzNOenc?oc=5"
     },
     {
-      "id": "https://yle.fi/a/74-20260033?origin=rss",
-      "cat": "Suomi ja maailma",
-      "icon": "🌍",
-      "title": "Pahvilaatikoissa lojui vuosikymmenten ajan ainutlaatuista tietoa Alvar Aallon valaisimista",
-      "desc": "Metalliseppämestari Viljo Hirvosen merkitys Alvar Aallon valaisinbrändin syntymiselle on ollut valtava. Miesten yhteistyö oli kunnioittavaa ja jopa veljellistä.",
-      "date": "2026-12-20T14:59:45+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20260033?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20263333?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
@@ -146,7 +186,7 @@
       "cat": "Suomi ja maailma",
       "icon": "🌍",
       "title": "Itävallasta tuli oikeutta pakoilevien ukrainalaisten turvasatama – tutkija: ”Pidän halveksittavana”",
-      "desc": "Itävallasta on tullut Ukrainasta paenneiden oligarkkien ja poliitikkojen turvasatama.",
+      "desc": "Itävallasta on tullut Ukrainasta paenneiden oligarkkien ja poliitikkojen turvasatama. Ylen haastatteleman tutkija pitää asiaa ongelmallisena.",
       "date": "2026-12-20T13:58:27+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263343?origin=rss"
@@ -195,8 +235,8 @@
       "id": "https://yle.fi/a/74-20263345?origin=rss",
       "cat": "Urheilu",
       "icon": "🏒",
-      "title": "Iida Karhunen luisteli mestariksi, Antti Aalto toiselle kierrokselle suurmäessä – seuraa suorana miesten mäkihyppyä",
-      "desc": "Yle seuraa sunnuntain talviurheilupäivän tapahtumia tässä artikkelissa.",
+      "title": "Iida Karhunen luisteli mestariksi, Antti Aalto oli 28:s mäkihypyn suurmäessä",
+      "desc": "Yle seurasi sunnuntain talviurheilupäivän tapahtumia tässä artikkelissa.",
       "date": "2026-12-20T11:15:37+02:00",
       "source": "Yle",
       "url": "https://yle.fi/a/74-20263345?origin=rss"
@@ -512,26 +552,6 @@
       "url": "https://yle.fi/a/74-20263316?origin=rss"
     },
     {
-      "id": "https://yle.fi/a/74-20263313?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Huuhkajissakin nähty Diogo Tomas ei jatka AIK:ssa – myös joukkueen päävalmentaja vaihtuu",
-      "desc": "AIK:n kausi oli Ruotsin Allsvenskanissa nihkeähkö, sillä seura jäi yhdeksänneksi.",
-      "date": "2026-12-19T16:37:14+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263313?origin=rss"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263309?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Jesper Pohjolainen säväytti taas – voiton jälkeen myös toinen sija Eurooppa-cupin pujottelussa",
-      "desc": "Jesper Pohjolainen ylsi taas palkintokorokesijoille alppihiihdon Eurooppa-cupissa.",
-      "date": "2026-12-19T15:32:46+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263309?origin=rss"
-    },
-    {
       "id": "https://yle.fi/a/74-20263306?origin=rss",
       "cat": "Suomi ja maailma",
       "icon": "🌍",
@@ -550,16 +570,6 @@
       "date": "2026-12-19T13:39:22+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGpTNzV1QjZ6MlZwUF9vM3pmYktfeXVpQnNMbFFuOVFjWjVhMVVURzlzT0hxQ1RaQWUyUlJRWU5fX2JmWUZYbVVZMThPNkM1dlkyaWxFOHZqZEV3RDhQRF9EN2NFeDJsbkRleGo3cTNDSnBnRDhTRm8zUkN5cU5iSFk5SklocnlG?oc=5"
-    },
-    {
-      "id": "https://yle.fi/a/74-20263296?origin=rss",
-      "cat": "Urheilu",
-      "icon": "🏒",
-      "title": "Olisiko Eduard Hallberg kuulunut palkintokorokkeelle? Suomen päävalmentaja tulistui: ”Huijaamista tapahtui”",
-      "desc": "Ranskan sensaation Antoine Azzolinin epäillään menneen portin väärältä puolelta viime viikonloppuna, mutta siitä ei voi tehdä enää protestia.",
-      "date": "2026-12-19T12:48:47+02:00",
-      "source": "Yle",
-      "url": "https://yle.fi/a/74-20263296?origin=rss"
     },
     {
       "id": "https://yle.fi/a/74-20263301?origin=rss",
@@ -662,16 +672,6 @@
       "url": "https://yle.fi/a/74-20263272?origin=rss"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ2JTS0dKckRNWkZXYnp3T1gyMmFIdUNWaXlQblBQaDgzaVdEcUdwN2lyTkwwUGlYVW9CQ2ZPQWVnaDZhbXZkMEUyZTlRS0cyTDVURW1na0RmdzdJN1pPOFBJZTZocEVpNEI2cWlpcXFrRGp2TFFRR19VckdfZGRmYW5xb3hqWmZKaEw3aEs0c2p0RWRjcTU4VUhpMTN3Wi1aWFh2X3EzYnp6S2gtLWMxc1B3LWJuRk1SYzNjMzNJeDVyWFFBWkRPdG9pTDdjbndWdnFXbVltYXkwNld4di1mUFNoc1d6Nkp4V3JuZHZYQ01teTRz?oc=5",
-      "cat": "Liikunta-ala",
-      "icon": "🏟️",
-      "title": "Summerville moves forward with revised agreement for sports complex - Post and Courier",
-      "desc": "Summerville moves forward with revised agreement for sports complex &nbsp;&nbsp; Post and Courier",
-      "date": "2026-12-18T21:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ2JTS0dKckRNWkZXYnp3T1gyMmFIdUNWaXlQblBQaDgzaVdEcUdwN2lyTkwwUGlYVW9CQ2ZPQWVnaDZhbXZkMEUyZTlRS0cyTDVURW1na0RmdzdJN1pPOFBJZTZocEVpNEI2cWlpcXFrRGp2TFFRR19VckdfZGRmYW5xb3hqWmZKaEw3aEs0c2p0RWRjcTU4VUhpMTN3Wi1aWFh2X3EzYnp6S2gtLWMxc1B3LWJuRk1SYzNjMzNJeDVyWFFBWkRPdG9pTDdjbndWdnFXbVltYXkwNld4di1mUFNoc1d6Nkp4V3JuZHZYQ01teTRz?oc=5"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
       "cat": "Tekoäly",
       "icon": "🤖",
@@ -770,16 +770,6 @@
       "date": "2026-12-18T12:47:07+02:00",
       "source": "Tampereen kaupunki",
       "url": "https://www.tampere.fi/ajankohtaista/2026/12/18/tampereen-joulutori-palvelee-viela-joulun-alla-keskustorin"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkpLTFBPZUFLdDBjaTlVa2ZBZE5mUWt4dmZXMndEYmhxS0RrcmtCdkpSWThhSE5hcW5qZE5QWGRfdThUdWdBX2M2emlheHpRYzRvNFlPN1N5amQ2WjdqQkdOcU9NYjNQcFBuOTBET0Q5Ti0yV0VuMTNhVGJfWjVwcVFFSU1jWmZqZ1lfSXpPdFUzaXJrNk9Hbjh5NUNybTBVcnc?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Small Review Finds Limited Evidence for Exercise Snacks in Cancer Survivors - Bioengineer.org",
-      "desc": "Small Review Finds Limited Evidence for Exercise Snacks in Cancer Survivors &nbsp;&nbsp; Bioengineer.org",
-      "date": "2026-12-18T10:36:19+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkpLTFBPZUFLdDBjaTlVa2ZBZE5mUWt4dmZXMndEYmhxS0RrcmtCdkpSWThhSE5hcW5qZE5QWGRfdThUdWdBX2M2emlheHpRYzRvNFlPN1N5amQ2WjdqQkdOcU9NYjNQcFBuOTBET0Q5Ti0yV0VuMTNhVGJfWjVwcVFFSU1jWmZqZ1lfSXpPdFUzaXJrNk9Hbjh5NUNybTBVcnc?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU1XekNjYTVfeGp3U3lIdkMwN1RTMkxxalF2VXVDWEk3V1lpaURtdmNxdHMyMHpkbWdwRllPMUhFOWhESW5hbVRVc0pDS09sUGZqQUNQd1oyM1RlcHBiWk5XS1h5aXhkMjVKdDRGQkdtcEhvNTBKeTExMDFkRnBJbkR0S0haYm5ZVGJpbzdMYXFjRjJCeGN1ZmpqOXFnU2hnQTVDeFprTThadw?oc=5",
@@ -1340,6 +1330,16 @@
       "date": "2026-12-16T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbnVnVWFra000dkQtM3BfMFlqZy1RcGtXYnJBcUFDcGdYTDg0aVJtM2ZvZDRiTFEtcnMzcnRwWER0clpEY0RrNm1WVUlRUThnNHFBeXh1cjY1OE95RVdOS19pXzd1VHVDeHhqRmQ4MHM?oc=5"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1J2dm4xdHdNTnl6V1VmdXRpQlFwNmlicFBqdmNiWDg1clhQVEhDbFlObnlSZXh5eXFDdGthaDM3WTVTbzFGY2hsXzlvNHJ0ZmFCeXlqYnA0WHlzWnZPODluQkY3QldPRy1UdHIzWC1INFRpMTFQYkloY0VQUXFGRHhpS2lvR0NjY3hOUWNueHFRY3hNeEE?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Sleep health as a central pathway linking physical activity, sedentary behaviour and occupational wellness and safety: a mini narrative review - Frontiers",
+      "desc": "Sleep health as a central pathway linking physical activity, sedentary behaviour and occupational wellness and safety: a mini narrative review &nbsp;&nbsp; Frontiers",
+      "date": "2026-12-16T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1J2dm4xdHdNTnl6V1VmdXRpQlFwNmlicFBqdmNiWDg1clhQVEhDbFlObnlSZXh5eXFDdGthaDM3WTVTbzFGY2hsXzlvNHJ0ZmFCeXlqYnA0WHlzWnZPODluQkY3QldPRy1UdHIzWC1INFRpMTFQYkloY0VQUXFGRHhpS2lvR0NjY3hOUWNueHFRY3hNeEE?oc=5"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQampWX0czcjRZdC02TktwQlRBaUdEbGRtQ2dCaFl5S3lEMW02YUpLWm9MZXVuT0FCSTRGVmdPV1pydzJ6R29NTnNMcEc3blZfME9oNWc3ZE5hZ0NiMTdkVUVweGhFVzg5czhBX3l0RHJRbXVQNEhic0h6b0FnQXpnLVZhTmZwMng0RVd4S0VHRlprTm8?oc=5",
@@ -2032,6 +2032,16 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TZDFBd212Z2RDU3RWM0lnZk14ZUMzU0JDTzdvRmxnM1VCdlN3clhNVzMwb21VZEo0VTRXYVlwMUlLb2JNeno4RklUZzdMM0w3RDVlcDNNMG9taDRJQUgzRDFoS2ZSX0w2bGFwUWdtNnQxQVFIaV9iSWVDdzU?oc=5"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbFg4eXI0cm1rZUVfRjBJZVBBSGx3djlKZW1zR29razNvcnphb1JQU0RlNG9MR2VHU2NFNjg0MC0wcEZpNE8tN0ptY3UwcDItQ2tqcFAyUUlIUXZUR21xb25qWHg1VmJCMG9yVUFLbHhnRVJacDVHUTFHM1gtMnlUQVdYZUEyUEdyOGVGdzNTdXA0WjA3SnI4VDBvODd5azVQYnR1UXUyRQ?oc=5",
+      "cat": "Tutkimus",
+      "icon": "🔬",
+      "title": "Physical Inactivity in the Third Trimester and Perinatal Outcomes - Cureus",
+      "desc": "Physical Inactivity in the Third Trimester and Perinatal Outcomes &nbsp;&nbsp; Cureus",
+      "date": "2026-12-10T08:00:00+00:00",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbFg4eXI0cm1rZUVfRjBJZVBBSGx3djlKZW1zR29razNvcnphb1JQU0RlNG9MR2VHU2NFNjg0MC0wcEZpNE8tN0ptY3UwcDItQ2tqcFAyUUlIUXZUR21xb25qWHg1VmJCMG9yVUFLbHhnRVJacDVHUTFHM1gtMnlUQVdYZUEyUEdyOGVGdzNTdXA0WjA3SnI4VDBvODd5azVQYnR1UXUyRQ?oc=5"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2pvSnZJMktRdXhTbnZWRlRhZ0wyRVNEVF9nZUhaZ0thX2wwenI2Q0g2cktncTkwQ2g4Q3JlN0x1S1UwdUFWN1VNdEp0VXFWeG5ZYUxSdkJkcXZRa2lSMkpadHZjdGw2dGktZVJCdy1pVjk4bEFBWDcyVFYxR3Z2eThHY0NvOGZ0T2xkdHE4b1AyWUNFcHk2X3diMmNCQ3Frd1M0REhhSlRlN2Yx?oc=5",
       "cat": "Tutkimus",
       "icon": "🔬",
@@ -2490,16 +2500,6 @@
       "date": "2026-12-01T08:00:00+00:00",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0laR1JhbXNCc0otNTQ4OWVrbF9iaVZpcWE3aE1yVlRwTng3RkpnX1hWYkV0YlBBSTdnSW03UTBoSTZHb0djakFtNWlaMWJ0OUxjajNtNll5Q2MwYXdMYXptUzBxMUVFbzF5YTVtTk96VFZUVC01QTZ4ZEJjUWZLYWF0Y3lEbTB4UFRPQ0lMLVVUNFRyRG5hcA?oc=5"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40V0JvSTVDU2lWVlRSR2xrak5Vc2RObkJ5Z0J2dXpIVVpqRV9hbG85QXJ5TzFtYlNOdEFNeTNmRWo3STI5M3VnOHpYdWg2MkpGZ0FGSkloajJ5ZHl5QlZpVGgzMDduNC10OGc?oc=5",
-      "cat": "Tutkimus",
-      "icon": "🔬",
-      "title": "Exercise or Diet? One Is More Important for Living Longer, New Research Finds - Health.com",
-      "desc": "Exercise or Diet? One Is More Important for Living Longer, New Research Finds &nbsp;&nbsp; Health.com",
-      "date": "2026-11-30T08:00:00+00:00",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40V0JvSTVDU2lWVlRSR2xrak5Vc2RObkJ5Z0J2dXpIVVpqRV9hbG85QXJ5TzFtYlNOdEFNeTNmRWo3STI5M3VnOHpYdWg2MkpGZ0FGSkloajJ5ZHl5QlZpVGgzMDduNC10OGc?oc=5"
     }
   ],
   "sources": [
@@ -2507,7 +2507,7 @@
       "name": "Yle",
       "category": "Suomi ja maailma",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "reason": ""
     },
     {
